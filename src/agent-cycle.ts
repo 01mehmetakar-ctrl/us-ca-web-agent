@@ -348,7 +348,11 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
 
   if (missingImageCount > 0) {
     score -= Math.min(15, missingImageCount * 2);
-    actions.push(`Gorsel Kalitesi: ${missingImageCount} konuda dogrudan kaynak gorseli eksik; gorsel yakalama ve kart sunum tutarliligi gelistirilmeli.`);
+    if (missingImageCount > 0) {
+      actions.push(`Gorsel Kalitesi: ${missingImageCount} konuda dogrudan kaynak gorseli eksik; gorsel yakalama ve kart sunum tutarliligi gelistirilmeli.`);
+    } else {
+      actions.push("Gorsel Kalitesi: Tum konularda gorsel/fallback kart sunumu tamamlandi; organik CTR ve ozgun baslik/ozet derinligi artirilmali.");
+    }
   }
 
   if (shortSummaryCount > 0 || thinPerspectivesCount > 0) {
