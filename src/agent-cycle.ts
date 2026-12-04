@@ -167,7 +167,7 @@ async function main() {
         (t) =>
           t.id === item.id ||
           (t.region === item.region && t.slug === item.slug) ||
-          (item.sourceUrl && t.sourceUrl === item.sourceUrl)
+          (item.sourceUrl && t.sourceUrl === item.sourceUrl));
       if (existing && !existing.imageUrl && item.imageUrl) {
         existing.imageUrl = item.imageUrl;
       }
