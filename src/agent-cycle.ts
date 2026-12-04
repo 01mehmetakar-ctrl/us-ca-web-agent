@@ -141,7 +141,6 @@ async function main() {
         t.id === item.id ||
         (t.region === item.region && t.slug === item.slug) ||
         (item.sourceUrl && t.sourceUrl === item.sourceUrl)
-    );
 
     if (!alreadyExists) {
       state.topics.unshift({
@@ -169,7 +168,6 @@ async function main() {
           t.id === item.id ||
           (t.region === item.region && t.slug === item.slug) ||
           (item.sourceUrl && t.sourceUrl === item.sourceUrl)
-      );
       if (existing && !existing.imageUrl && item.imageUrl) {
         existing.imageUrl = item.imageUrl;
       }
@@ -200,8 +198,6 @@ async function main() {
       topic.updatedAt = now;
       topic.perspectives = (topic.perspectives || []).filter((p: string) => !/^Refresh note\b/i.test(String(p || "").trim()));
       topic.perspectives.push(`Refresh note (${now.slice(0, 10)}): Updated search angle and debate framing for ${topic.region.toUpperCase()} readers.`);
-        );
-      }
     }
 
     totalViews += topic.views;
@@ -459,7 +455,6 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
         `Self-Critique Score: ${critique.score}/100`,
         `Verdict: ${critique.verdict}`,
         ...(Array.isArray(critique.actions) ? critique.actions.map((a, idx) => `Action ${idx + 1}: ${a}`) : [String(critique.actions || "Action 1: Review content and free traffic channels.")])
-  );
 }
 
 main();
