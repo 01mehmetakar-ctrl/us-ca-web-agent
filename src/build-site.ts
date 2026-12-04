@@ -123,16 +123,40 @@ function makeFallbackSvgDataUri(topic: Topic): string {
   return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
 }
 
+function pickStockPhotoUrl(topic: Topic): string {
+  const text = `${topic.title} ${topic.summary} ${(topic.tags || []).join(" ")}`.toLowerCase();
+
+  if (/\b(court|supreme|law|judge|prison|sentenc|crime|police|legal|security)\b/.test(text)) {
+    return "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=80";
+  }
+  if (/\b(russia|ukraine|war|military|nato|diplomacy|summit|border|tariff|trade|foreign)\b/.test(text)) {
+    return "https://images.unsplash.com/photo-1526470608268-f674ce90ebd4?auto=format&fit=crop&w=900&q=80";
+  }
+  if (/\b(economy|market|inflation|bank|rate|oil|gas|energy|power|grid|housing|strike|union|airline)\b/.test(text)) {
+    return "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=80";
+  }
+  if (/\b(health|hospital|care|climate|tech|ai|data|science)\b/.test(text)) {
+    return "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80";
+  }
+
+  return topic.region === "us"
+    ? "https://images.unsplash.com/photo-1501466044931-626978124377?auto=format&fit=crop&w=900&q=80"
+    : "https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=900&q=80";
+}
+
 function renderCardMedia(topic: Topic): string {
-  const fallback = makeFallbackSvgDataUri(topic);
-  const src = topic.imageUrl && /^https?:\/\//i.test(topic.imageUrl)
-    ? escapeHtml(topic.imageUrl)
-    : fallback;
+  const svgFallback = makeFallbackSvgDataUri(topic);
+  const hasTopicImage = Boolean(topic.imageUrl && /^https?:\/\//i.test(topic.imageUrl));
+  const stockPhoto = pickStockPhotoUrl(topic);
+  const primarySrc = hasTopicImage ? escapeHtml(topic.imageUrl!) : escapeHtml(stockPhoto);
+  const fallbackSrc = hasTopicImage
+    ? escapeHtml(stockPhoto)
+    : svgFallback.replaceAll("'", "%27");
   const alt = escapeHtml(topic.title);
 
   return `
     <div class="card-media">
-      <img src="${src}" alt="${alt}" loading="lazy" onerror="this.onerror=null;this.src='${fallback.replaceAll("'", "%27")}';" />
+      <img src="${primarySrc}" alt="${alt}" loading="lazy" onerror="this.onerror=null;this.src='${fallbackSrc}';" />
     </div>
   `;
 }
