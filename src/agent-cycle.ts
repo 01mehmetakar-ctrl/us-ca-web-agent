@@ -75,14 +75,26 @@ function applySeoAutoOptimization(state: any, critique: any): string[] {
     applied.push("SEO genisleme: Yuksek kalite skorunda kontrollu reklam genisletmesi aktif.");
   }
   const items = Array.isArray(state?.topics) ? state.topics : Array.isArray(state?.articles) ? state.articles : [];
+  const cleanCopy = (txt: string) =>
+    txt.replace(/\s+/g, " ").replace(/\s+([.,!?;:])/g, "$1").trim();
+  const cutAtWord = (txt: string, maxLen: number) => {
+    const cleaned = cleanCopy(txt);
+    if (cleaned.length <= maxLen) return cleaned;
+    const sliced = cleaned.slice(0, maxLen - 3).replace(/\s+\S*$/, "").trim();
+    const withoutTrailingPrep = sliced.replace(/\b(to|for|with|in|on|at|of|and|or|the|a|an)$/i, "").trim();
+    return (withoutTrailingPrep.length >= 28 ? withoutTrailingPrep : sliced) + "...";
+  };
   let trimmedTitles = 0;
   for (const item of items) {
-    if (item && typeof item.title === "string" && item.title.length > 72) {
-      item.title = item.title.slice(0, 69).replace(/\s+\S*$/, "").trim() + "...";
-      trimmedTitles++;
+    if (item && typeof item.title === "string") {
+      const nextTitle = cutAtWord(item.title, 70);
+      if (nextTitle !== cleanCopy(item.title)) {
+        item.title = nextTitle;
+        trimmedTitles++;
+      }
     }
-    if (item && typeof item.summary === "string" && item.summary.length > 165) {
-      item.summary = item.summary.slice(0, 162).replace(/\s+\S*$/, "").trim() + "...";
+    if (item && typeof item.summary === "string") {
+      item.summary = cutAtWord(item.summary, 158);
     }
   }
   if (trimmedTitles > 0) {

@@ -536,13 +536,15 @@ function writeFeedAndOutreachPack(topics: Topic[]) {
     const rawTitle = sanitizePlainText(t.title).replace(/^(US Pulse|Canada Watch):\s*/i, "").trim();
     const cleanTitle = fitByWord(rawTitle, 95);
     const cleanSummary = fitByWord(t.summary || "", 210);
-    const hookLine = `What is your take on "${fitByWord(cleanTitle, 65)}"?`;
-    const shareLine = `${cleanTitle} — ${url}`;
+    const tagsList = Array.isArray(t.tags) && t.tags.length ? t.tags.slice(0, 4).join(", ") : `${regionTag}, Policy, Economy`;
+    const hookLine = `Key question (${regionTag}): ${fitByWord(cleanTitle, 68)} — what are the practical trade-offs?`;
+    const shareLine = `[${regionTag}] ${cleanTitle} | ${fitByWord(cleanSummary, 110)} -> ${url}`;
 
     outreachLines.push(`${idx + 1}. [${regionTag}] ${cleanTitle}`);
     if (cleanSummary && cleanSummary.toLowerCase() !== cleanTitle.toLowerCase()) {
       outreachLines.push(`   Brief: ${cleanSummary}`);
     }
+    outreachLines.push(`   Tags: ${tagsList}`);
     outreachLines.push(`   Hook: ${hookLine}`);
     outreachLines.push(`   Share: ${shareLine}`);
     outreachLines.push(`   Link: ${url}`);
