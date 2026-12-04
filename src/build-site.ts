@@ -267,6 +267,7 @@ function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[]):
     .mini-card strong { display: block; margin-top: 0.4rem; font-size: 0.95rem; }
     .pill { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 0.12rem 0.5rem; border-radius: 999px; background: #e2e8f0; }
   </style>
+${renderGrowthCss(state)}
 </head>
 <body>
   <div class="container">
@@ -400,6 +401,7 @@ function renderIndexPage(topics: Topic[], baseUrl: string, activeRegion?: "us" |
       </nav>
     </header>
     ${renderAdSlot("home-top")}
+    <div class="agent-ad-slot" data-ad="top">Ad Slot — Revenue Placement</div>
     <section class="grid">
       ${cards}
     </section>
@@ -454,6 +456,14 @@ ${urls.map((u) => `  <url><loc>${u}</loc></url>`).join("\n")}
   const lastSpace = slice.lastIndexOf(" ");
   const cut = lastSpace > 25 ? slice.slice(0, lastSpace) : slice;
   return cut.replace(/[,;:\-]+$/, "").trim() + "...";
+}
+
+function renderGrowthCss(state) {
+  const th = state?.design?.theme || "editorial-light";
+  const fn = state?.design?.font || "sans-clean";
+  const ff = fn === "serif-authority" ? "Georgia, serif" : fn === "condensed-impact" ? "Impact, sans-serif" : "Inter, system-ui, sans-serif";
+  const pal = th === "dark-pulse" ? { bg: "#0b1120", card: "#111827", tx: "#f8fafc", mu: "#94a3b8", ab: "#172554", abd: "#3b82f6" } : th === "high-contrast-wire" ? { bg: "#f8fafc", card: "#ffffff", tx: "#090d16", mu: "#334155", ab: "#fef9c3", abd: "#ca8a04" } : { bg: "#f1f5f9", card: "#ffffff", tx: "#0f172a", mu: "#475569", ab: "#f8fafc", abd: "#cbd5e1" };
+  return "<style id=growth-css data-theme=" + th + " data-font=" + fn + ">body{background:" + pal.bg + "!important;color:" + pal.tx + "!important;font-family:" + ff + "!important}.card,.article,.mini-card{background:" + pal.card + "!important}.card-title,h1,h2{color:" + pal.tx + "!important}.card-summary,.lead,.card-meta,.meta{color:" + pal.mu + "!important}.agent-ad-slot{margin:1rem 0;padding:.75rem 1rem;border:1px dashed " + pal.abd + ";border-radius:12px;background:" + pal.ab + ";text-align:center;font-size:.85rem}</style>";
 }
 
 function writeFeedAndOutreachPack(topics: Topic[]) {

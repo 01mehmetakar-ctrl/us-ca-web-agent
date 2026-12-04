@@ -197,6 +197,30 @@ function applySelfTreatment(state: AgentState, critique: SelfCritiqueResult): nu
   return healed;
 }
 
+const THEMES = ["editorial-light", "high-contrast-wire", "dark-pulse"];
+const FONTS = ["sans-clean", "serif-authority", "condensed-impact"];
+function runGrowthEngine(st, cr) {
+  if (!st.sitePurpose) st.sitePurpose = { model: "ad-monetization", goal: "Maximize views, clicks, CTR, and ad revenue" };
+  if (!st.design) st.design = { theme: "editorial-light", font: "sans-clean" };
+  if (!st.prevSnap) st.prevSnap = { views: Number(st.summary?.totalViews || 0), clicks: Number(st.summary?.totalClicks || 0), rev: Number(st.summary?.totalAdRevenueUsd || 0) };
+  const v = Number(st.summary?.totalViews || 0), c = Number(st.summary?.totalClicks || 0), r = Number(st.summary?.totalAdRevenueUsd || 0);
+  const dv = v - st.prevSnap.views, dc = c - st.prevSnap.clicks, dr = r - st.prevSnap.rev, out = [];
+  if ((v === 0 || c === 0 || (cr?.score ?? 100) < 70) && dv <= 0 && dc <= 0 && dr <= 0) {
+    st.design.theme = THEMES[(THEMES.indexOf(st.design.theme) + 1) % THEMES.length];
+    st.design.font = FONTS[(FONTS.indexOf(st.design.font) + 1) % FONTS.length];
+    out.push("Auto-switched Theme=" + st.design.theme + ", Font=" + st.design.font + " (Ad-CTR push)");
+  }
+  st.prevSnap = { views: v, clicks: c, rev: r };
+  if (dv > 0 || dc > 0 || dr > 0) {
+    const w = [];
+    if (dv > 0) w.push("+" + dv + " views");
+    if (dc > 0) w.push("+" + dc + " clicks");
+    if (dr > 0) w.push("+$" + dr.toFixed(2) + " revenue");
+    out.push("CELEBRATION: Growth (" + w.join(", ") + ") on " + st.design.theme + "/" + st.design.font);
+  }
+  return out;
+}
+
 function runSelfCritique(state: AgentState): SelfCritiqueResult {
   const topics = state.topics || [];
   const total = topics.length;
@@ -259,6 +283,7 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
 }
 
   const critique = runSelfCritique(state);
+  const growthLogs = runGrowthEngine(state, critique);
   const healedCount = applySelfTreatment(state, critique);
   fs.writeFileSync(DATA_PATH, JSON.stringify(state, null, 2), "utf8");
   const tgToken = process.env.TELEGRAM_BOT_TOKEN?.trim();
