@@ -27,12 +27,12 @@ jobs:
       - name: Run agent cycle & build site
         run: npx tsx src/agent-cycle.ts && npx tsx src/build-site.ts
 
-      - name: Ensure Cloudflare Pages project exists
+      - name: Create Cloudflare Pages project
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages project create us-ca-agenda --production-branch=main || true
+          command: pages project create us-ca-agenda --production-branch=main
 
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
