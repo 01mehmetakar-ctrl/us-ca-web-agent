@@ -237,10 +237,10 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
         `Revenue: $${state.summary.totalAdRevenueUsd}`,
         `Self-Critique Score: ${critique.score}/100`,
         `Verdict: ${critique.verdict}`,
-        ...critique.actions.map((a, idx) => `Action ${idx + 1}: ${a}`)
+        ...(Array.isArray(critique.actions) ? critique.actions.map((a, idx) => `Action ${idx + 1}: ${a}`) : [String(critique.actions || "Action 1: Review content and free traffic channels.")])
         `Self-Critique Score: ${critique.score}/100`,
         `Verdict: ${critique.verdict}`,
-        ...critique.actions.map((a, i) => `Action ${i + 1}: ${a}`)
+        ...(Array.isArray(critique.actions) ? critique.actions.map((a, idx) => `Action ${idx + 1}: ${a}`) : [String(critique.actions || "Action 1: Review content and free traffic channels.")])
       ];
       const res = await fetch(`https://api.telegram.org/bot${tgToken}/sendMessage`, {
         method: "POST",
@@ -267,7 +267,7 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
         `Revenue: $${state.summary.totalAdRevenueUsd}`,
         `Self-Critique Score: ${critique.score}/100`,
         `Verdict: ${critique.verdict}`,
-        ...critique.actions.map((a, idx) => `Action ${idx + 1}: ${a}`)
+        ...(Array.isArray(critique.actions) ? critique.actions.map((a, idx) => `Action ${idx + 1}: ${a}`) : [String(critique.actions || "Action 1: Review content and free traffic channels.")])
   );
 }
 
