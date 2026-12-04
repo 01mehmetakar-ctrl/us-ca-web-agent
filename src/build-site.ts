@@ -47,7 +47,6 @@ function decodeHtmlEntities(input: string): string {
 function sanitizePlainText(input?: string): string {
   if (!input) return "";
   let text = decodeHtmlEntities(input);
-  // Ham HTML etiketlerini veya bozuk <a href=... kalıntılarını temizle
   text = text.replace(/<[^>]+>/g, " ");
   text = text.replace(/<a\b[^>]*>?/gi, " ");
   text = text.replace(/<\/a>/gi, " ");
@@ -63,14 +62,49 @@ function escapeHtml(input: string): string {
     .replaceAll('"', "&quot;");
 }
 
+function splitTitleToTwoLines(title: string, maxCharsPerLine = 38): [string, string] {
+  const clean = sanitizePlainText(title);
+  const words = clean.split(/\s+/).filter(Boolean);
+  let line1 = "";
+  let line2 = "";
+  let idx = 0;
+
+  while (idx < words.length) {
+    const next = line1 ? `${line1} ${words[idx]}` : words[idx];
+    if (next.length <= maxCharsPerLine || !line1) {
+      line1 = next;
+      idx++;
+    } else {
+      break;
+    }
+  }
+
+  while (idx < words.length) {
+    const next = line2 ? `${line2} ${words[idx]}` : words[idx];
+    if (next.length <= maxCharsPerLine || !line2) {
+      line2 = next;
+      idx++;
+    } else {
+      line2 = `${line2.slice(0, Math.max(0, maxCharsPerLine - 1)).trim()}…`;
+      break;
+    }
+  }
+
+  if (idx < words.length && line2 && !line2.endsWith("…")) {
+    line2 = `${line2.slice(0, Math.max(0, maxCharsPerLine - 1)).trim()}…`;
+  }
+
+  return [escapeHtml(line1), escapeHtml(line2)];
+}
+
 function makeFallbackSvgDataUri(topic: Topic): string {
   const isUs = topic.region === "us";
   const c1 = isUs ? "#0f172a" : "#1e1b4b";
   const c2 = isUs ? "#1d4ed8" : "#b91c1c";
   const accent = isUs ? "#60a5fa" : "#fca5a5";
   const regionCode = isUs ? "UNITED STATES" : "CANADA";
-  const label = escapeHtml((topic.tags?.[0] || topic.sourceName || "AGENDA BRIEF").slice(0, 26).toUpperCase());
-  const shortTitle = escapeHtml(topic.title.slice(0, 56));
+  const label = escapeHtml((topic.tags?.[0] || topic.sourceName || "AGENDA BRIEF").slice(0, 28).toUpperCase());
+  const [line1, line2] = splitTitleToTwoLines(topic.title, 38);
 
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
     <defs>
@@ -85,7 +119,8 @@ function makeFallbackSvgDataUri(topic: Topic): string {
     <rect x="44" y="42" width="176" height="32" rx="16" fill="#ffffff" opacity="0.14"/>
     <text x="132" y="63" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1.2">${regionCode}</text>
     <text x="44" y="114" fill="${accent}" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" letter-spacing="0.8">${label}</text>
-    <text x="44" y="175" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">${shortTitle}</text>
+    <text x="44" y="172" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">${line1}</text>
+    ${line2 ? `<text x="44" y="214" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">${line2}</text>` : ""}
     <line x1="44" y1="355" x2="756" y2="355" stroke="#ffffff" stroke-opacity="0.18"/>
     <text x="44" y="384" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="14">US &amp; CA Debate &amp; Policy Monitor</text>
   </svg>`;

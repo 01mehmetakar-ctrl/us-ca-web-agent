@@ -97,6 +97,35 @@ function extractImageUrl(itemXml: string): string | undefined {
   return undefined;
 }
 
+async function fetchOgImage(pageUrl: string): Promise<string | undefined> {
+  if (!pageUrl || pageUrl.includes("news.google.com") || pageUrl.includes("x.com/")) {
+    return undefined;
+  }
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 3500);
+  try {
+    const res = await fetch(pageUrl, {
+      signal: controller.signal,
+      headers: {
+        "User-Agent": "Mozilla/5.0 (compatible; AgendaBriefBot/1.0)"
+      }
+    });
+    if (!res.ok) return undefined;
+    const html = (await res.text()).slice(0, 60000);
+    const ogMatch = html.match(/<meta[^>]+(?:property=["']og:image["']|name=["']twitter:image["'])[^>]*\bcontent=["']([^"']+)["'][^>]*>/i)
+      || html.match(/<meta[^>]+content=["']([^"']+)["'][^>]*(?:property=["']og:image["']|name=["']twitter:image["'])[^>]*>/i);
+    if (ogMatch && ogMatch[1]) {
+      const candidate = decodeEntities(ogMatch[1]).trim();
+      if (/^https?:\/\//i.test(candidate)) return candidate;
+    }
+    return undefined;
+  } catch {
+    return undefined;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 function toSlug(title: string): string {
   return title
     .toLowerCase()
@@ -174,9 +203,13 @@ async function fetchSingleFeed(source: FeedSource, limitPerFeed = 3): Promise<Fe
       const link = extractTag(itemXml, "link");
       const rawDesc = extractTag(itemXml, "description");
       const pubDateRaw = extractTag(itemXml, "pubDate");
-      const imageUrl = extractImageUrl(itemXml);
+      let imageUrl = extractImageUrl(itemXml);
 
       if (!title || title.length < 15 || !link) continue;
+
+      if (!imageUrl) {
+        imageUrl = await fetchOgImage(link);
+      }
 
       const slug = toSlug(title);
       if (!slug) continue;
