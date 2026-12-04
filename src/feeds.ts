@@ -20,7 +20,6 @@ interface FeedSource {
 }
 
 const FEED_SOURCES: FeedSource[] = [
-  // US News & Debate
   { name: "NPR Politics", region: "us", channel: "news", url: "https://feeds.npr.org/1014/rss.xml" },
   { name: "PBS NewsHour Politics", region: "us", channel: "news", url: "https://www.pbs.org/newshour/feeds/rss/politics" },
   {
@@ -35,8 +34,6 @@ const FEED_SOURCES: FeedSource[] = [
     channel: "x-debate",
     url: "https://news.google.com/rss/search?q=site:x.com+(US+OR+Congress+OR+economy+OR+AI)+when:3d&hl=en-US&gl=US&ceid=US:en"
   },
-
-  // Canada News & Debate
   { name: "CBC Top Stories", region: "ca", channel: "news", url: "https://www.cbc.ca/webfeed/rss/rss-topstories" },
   { name: "CBC Politics", region: "ca", channel: "news", url: "https://www.cbc.ca/webfeed/rss/rss-politics" },
   { name: "Global News Canada", region: "ca", channel: "news", url: "https://globalnews.ca/canada/feed/" },
@@ -73,13 +70,16 @@ function stripCdataAndTags(raw: string): string {
 }
 
 function extractTag(block: string, tagName: string): string {
-  const regex = new RegExp(`<${tagName}[^>]*>([\\s\\S]*?)<\\/${tagName}>`, "i");
+  const openTag = "<" + tagName + "[^>]*>";
+  const closeTag = "</" + tagName + ">";
+  const regex = new RegExp(openTag + "([\\s\\S]*?)" + closeTag, "i");
   const match = block.match(regex);
   return match ? stripCdataAndTags(match[1]) : "";
 }
 
 function extractImageUrl(itemXml: string): string | undefined {
-  const mediaMatch = itemXml.match(/<(?:media:content|media:thumbnail|enclosure)[^>]*\burl=["']([^"']+)["'][^>]*>/i);
+  const mediaRegex = /<(?:media:content|media:thumbnail|enclosure)[^>]*\burl=["']([^"']+)["'][^>]*>/i;
+  const mediaMatch = itemXml.match(mediaRegex);
   if (mediaMatch && mediaMatch[1]) {
     const url = decodeEntities(mediaMatch[1]).trim();
     if (/^https?:\/\//i.test(url)) return url;
@@ -87,7 +87,8 @@ function extractImageUrl(itemXml: string): string | undefined {
 
   const cdataMatch = itemXml.match(/<!\[CDATA\[([\s\S]*?)\]\]>/i);
   const rawContent = cdataMatch ? cdataMatch[1] : itemXml;
-  const imgMatch = rawContent.match(/<img[^>]*\bsrc=["']([^"']+)["'][^>]*>/i);
+  const imgRegex = /<img[^>]*\bsrc=["']([^"']+)["'][^>]*>/i;
+  const imgMatch = rawContent.match(imgRegex);
   if (imgMatch && imgMatch[1]) {
     const url = decodeEntities(imgMatch[1]).trim();
     if (/^https?:\/\//i.test(url)) return url;
@@ -140,9 +141,9 @@ function buildPerspectives(
       : "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.";
 
   return [
-    `Core brief: ${summary}`,
+    "Core brief: " + summary,
     conversationNote,
-    `Stakeholder tension across ${scope} contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses.`
+    "Stakeholder tension across " + scope + " contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses."
   ];
 }
 
@@ -159,10 +160,37 @@ async function fetchSingleFeed(source: FeedSource, limitPerFeed = 3): Promise<Fe
       }
     });
     if (!res.ok) {
-      console.warn(`[Feed skip] ${source.name} returned HTTP ${res.status}`); return []; }  const xml = await res.text(); const itemMatches = xml.match(/<item\b[\s\S]*?<\/item>/gi) \vert{}\vert{} []; const results: FeedTopicCandidate[] = [];  for (const itemXml of itemMatches.slice(0, limitPerFeed)) { const rawTitle = extractTag(itemXml, "title"); const title = rawTitle.replace(/\s+-\s+[^-]+$/, "").trim(); const link = extractTag(itemXml, "link"); const rawDesc = extractTag(itemXml, "description"); const pubDateRaw = extractTag(itemXml, "pubDate"); const imageUrl = extractImageUrl(itemXml);  if (!title \vert{}\vert{} title.length < 15 \vert{}\vert{} !link) continue;  const slug = toSlug(title); if (!slug) continue;  const publishedAt = pubDateRaw && !Number.isNaN(Date.parse(pubDateRaw)) ? new Date(pubDateRaw).toISOString() : new Date().toISOString();  const summary = rawDesc && rawDesc.length > 25 ? rawDesc.slice(0, 260) : `Ongoing ${source.region === "us" ? "U.S." : "Canadian"} discussion and debate around: ${title}.`;
+      console.warn("[Feed skip] " + source.name + " returned HTTP " + res.status);
+      return [];
+    }
+
+    const xml = await res.text();
+    const itemMatches = xml.match(/<item\b[\s\S]*?<\/item>/gi) || [];
+    const results: FeedTopicCandidate[] = [];
+
+    for (const itemXml of itemMatches.slice(0, limitPerFeed)) {
+      const rawTitle = extractTag(itemXml, "title");
+      const title = rawTitle.replace(/\s+-\s+[^-]+$/, "").trim();
+      const link = extractTag(itemXml, "link");
+      const rawDesc = extractTag(itemXml, "description");
+      const pubDateRaw = extractTag(itemXml, "pubDate");
+      const imageUrl = extractImageUrl(itemXml);
+
+      if (!title || title.length < 15 || !link) continue;
+
+      const slug = toSlug(title);
+      if (!slug) continue;
+
+      const publishedAt = pubDateRaw && !Number.isNaN(Date.parse(pubDateRaw))
+        ? new Date(pubDateRaw).toISOString()
+        : new Date().toISOString();
+
+      const summary = rawDesc && rawDesc.length > 25
+        ? rawDesc.slice(0, 260)
+        : "Ongoing " + (source.region === "us" ? "U.S." : "Canadian") + " discussion and debate around: " + title + ".";
 
       results.push({
-        id: `${source.region}-${slug}`,
+        id: source.region + "-" + slug,
         region: source.region,
         slug,
         title,
@@ -178,7 +206,7 @@ async function fetchSingleFeed(source: FeedSource, limitPerFeed = 3): Promise<Fe
 
     return results;
   } catch (err) {
-    console.warn(`[Feed error] ${source.name}:${(err as Error).message}`);
+    console.warn("[Feed error] " + source.name + ": " + (err as Error).message);
     return [];
   } finally {
     clearTimeout(timer);
