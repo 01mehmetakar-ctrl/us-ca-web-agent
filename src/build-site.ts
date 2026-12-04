@@ -285,6 +285,24 @@ function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[]):
         </div>
         <h1>${escapeHtml(topic.title)}</h1>
         <p class="lead">${escapeHtml(topic.summary)}</p>
+      <div class="share-box" style="margin:1rem 0;padding:0.85rem 1rem;border:1px solid #cbd5e1;border-radius:12px;background:#f8fafc;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem;">
+        <span style="font-size:0.9rem;color:#334155;"><strong>Share this brief:</strong> Copy title &amp; link for communities or discussions.</span>
+        <button type="button" id="copy-share-btn" style="padding:0.45rem 0.85rem;border:0;border-radius:8px;background:#0f172a;color:#ffffff;font-weight:600;cursor:pointer;">Copy Share Brief</button>
+      </div>
+      <script>
+        (function(){
+          var btn = document.getElementById("copy-share-btn");
+          if (!btn) return;
+          btn.addEventListener("click", function(){
+            var txt = document.title + " - " + window.location.href;
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(txt).catch(function(){});
+            }
+            btn.textContent = "Copied!";
+            setTimeout(function(){ btn.textContent = "Copy Share Brief"; }, 1800);
+          });
+        })();
+      </script>
         <div class="tags">${tagChips}</div>
         ${renderAdSlot("top-banner")}
         <h2>Key Perspectives</h2>
