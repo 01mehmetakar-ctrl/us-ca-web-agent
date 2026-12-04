@@ -25,6 +25,9 @@ jobs:
         run: npm ci
 
       - name: Run agent cycle & build site
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: npx tsx src/agent-cycle.ts && npx tsx src/build-site.ts
 
       - name: Deploy to Cloudflare Pages
