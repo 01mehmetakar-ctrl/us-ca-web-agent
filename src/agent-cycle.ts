@@ -198,10 +198,8 @@ async function main() {
 
     if (topic.views === 0 || ctr < 0.02) {
       topic.updatedAt = now;
-      refreshedCount++;
-      if (!topic.perspectives.some((p) => p.startsWith("Refresh note:"))) {
-        topic.perspectives.push(
-          `Refresh note (${now.slice(0, 10)}): Updated search angle and debate framing for ${topic.region.toUpperCase()} readers.`
+      topic.perspectives = (topic.perspectives || []).filter((p: string) => !/^Refresh note\b/i.test(String(p || "").trim()));
+      topic.perspectives.push(`Refresh note (${now.slice(0, 10)}): Updated search angle and debate framing for ${topic.region.toUpperCase()} readers.`);
         );
       }
     }
