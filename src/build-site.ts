@@ -429,7 +429,65 @@ ${urls.map((u) => `  <url><loc>${u}</loc></url>`).join("\n")}
   const robotsTxt = `User-agent: *\nAllow: /\nSitemap: ${BASE_URL}/sitemap.xml\n`;
   fs.writeFileSync(path.join(PUBLIC_DIR, "robots.txt"), robotsTxt, "utf8");
 
-  console.log(`Built ${sortedTopics.length} topic pages + visual cards + JSON-LD + sitemap.xml + robots.txt`);
+  function writeFeedAndOutreachPack(topics: Topic[]) {
+  const sorted = [...topics].sort((a, b) => (b.updatedAt || "").localeCompare(a.updatedAt || ""));
+  const topForOutreach = sorted.slice(0, 6);
+
+  const rssItems = sorted.slice(0, 25).map((t) => {
+    const link = `${BASE_URL}/topics/${t.slug}.html`;
+    const title = escapeHtml(t.title);
+    const desc = escapeHtml(t.summary || t.title);
+    const pubDate = t.updatedAt ? new Date(t.updatedAt).toUTCString() : new Date().toUTCString();
+    return [
+      "    <item>",
+      `      <title>${title}</title>`,
+      `      <link>${link}</link>`,
+      `      <guid isPermaLink="true">${link}</guid>`,
+      `      <pubDate>${pubDate}</pubDate>`,
+      `      <description>${desc}</description>`,
+      "    </item>"
+    ].join("\n");
+  }).join("\n");
+
+  const rssXml = [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<rss version="2.0">',
+    "  <channel>",
+    "    <title>US &amp; CA Agenda Brief</title>",
+    `    <link>${BASE_URL}</link>`,
+    "    <description>Daily US and Canada policy, economy, and public debate briefs.</description>",
+    rssItems,
+    "  </channel>",
+    "</rss>"
+  ].join("\n");
+
+  fs.writeFileSync(path.join(PUBLIC_DIR, "feed.xml"), rssXml, "utf8");
+
+  const outreachLines: string[] = [
+    "US & CA AGENDA — FREE DISTRIBUTION & SHOWCASE PACK",
+    `Generated: ${new Date().toISOString()}`,
+    `Hub URL: ${BASE_URL}`,
+    "Usage: Copy/adapt concise briefs below for relevant communities, newsletters, forums, and directories.",
+    ""
+  ];
+
+  topForOutreach.forEach((t, idx) => {
+    const url = `${BASE_URL}/topics/${t.slug}.html`;
+    const regionTag = (t.region || "us").toUpperCase();
+    const cleanTitle = sanitizePlainText(t.title);
+    const cleanSummary = sanitizePlainText(t.summary).slice(0, 220);
+    outreachLines.push(`${idx + 1}. [${regionTag}] ${cleanTitle}`);
+    if (cleanSummary) {
+      outreachLines.push(`   Brief: ${cleanSummary}`);
+    }
+    outreachLines.push(`   Link: ${url}`);
+    outreachLines.push("");
+  });
+
+  fs.writeFileSync(path.join(PUBLIC_DIR, "outreach-pack.txt"), outreachLines.join("\n"), "utf8");
+}
+writeFeedAndOutreachPack(state.topics);
+console.log(`Built ${sortedTopics.length} topic pages + visual cards + JSON-LD + sitemap.xml + robots.txt`);
 }
 
 main();
