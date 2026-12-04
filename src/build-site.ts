@@ -487,7 +487,7 @@ ${urls.map((u) => `  <url><loc>${u}</loc></url>`).join("\n")}
   fs.writeFileSync(path.join(PUBLIC_DIR, "outreach-pack.txt"), outreachLines.join("\n"), "utf8");
 }
 writeFeedAndOutreachPack(state.topics);
-console.log(`Built ${sortedTopics.length} topic pages + visual cards + JSON-LD + sitemap.xml + robots.txt`);
+console.log(`Built ${sortedTopics.length} topic pages + visual cards + JSON-LD + sitemap.xml + robots.txt + feed.xml + outreach-pack.txt`);
 }
 
 main();
