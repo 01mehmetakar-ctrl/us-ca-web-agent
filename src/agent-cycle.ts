@@ -132,7 +132,7 @@ async function main() {
   const metrics = readMetrics();
   const incoming = metrics.topicMetrics || {};
 
-  const candidates = await fetchLiveAgendaCandidates(8);
+  let candidates: any[] = []; try { candidates = await fetchLiveAgendaCandidates(8); } catch (err) { console.error("fetchLiveAgendaCandidates failed:", err); }
   let addedCount = 0;
 
   for (const item of candidates) {
@@ -184,10 +184,10 @@ async function main() {
   for (const topic of state.topics) {
     const m = incoming[topic.id] || incoming[topic.slug];
     if (m) {
-      if (typeof m.views === "number") topic.views = Math.max(topic.views, m.views);
-      if (typeof m.clicks === "number") topic.clicks = Math.max(topic.clicks, m.clicks);
+      if (typeof m.views === "number") { topic.prevViews = Number(topic.views || 0); topic.deltaViews = m.views - Number(topic.views || 0); topic.views = m.views; }
+      if (typeof m.clicks === "number") { topic.prevClicks = Number(topic.clicks || 0); topic.clicks = m.clicks; }
       if (typeof m.adRevenueUsd === "number") {
-        topic.adRevenueUsd = Number(Math.max(topic.adRevenueUsd, m.adRevenueUsd).toFixed(4));
+        if (typeof m.adRevenueUsd === "number") topic.adRevenueUsd = Number(m.adRevenueUsd.toFixed(4));
       }
     }
 
@@ -226,6 +226,31 @@ interface SelfCritiqueResult {
   actions: string[];
 }
 
+function buildFallbackSvgDataUri(title: string, region: string): string {
+  const safeTitle = String(title || "Agenda Brief").replace(/[<>&"']/g, "").slice(0, 44);
+  const safeRegion = String(region || "US/CA").replace(/[<>&"']/g, "").toUpperCase();
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420"><rect width="800" height="420" fill="#0f172a"/><rect x="36" y="36" width="728" height="348" rx="16" fill="#1e293b" stroke="#334155"/><text x="68" y="96" fill="#38bdf8" font-family="sans-serif" font-size="22" font-weight="700">${safeRegion} AGENDA</text><text x="68" y="185" fill="#f8fafc" font-family="sans-serif" font-size="34" font-weight="700">${safeTitle}</text><text x="68" y="330" fill="#94a3b8" font-family="sans-serif" font-size="18">Auto-generated editorial card</text></svg>`;
+  return `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
+}
+function ensureTopicImages(state: any): number {
+  const items = Array.isArray(state?.topics) ? state.topics : Array.isArray(state?.articles) ? state.articles : [];
+  let filled = 0;
+  for (const t of items) {
+    if (!t) continue;
+    const existing = t.imageUrl || t.image || t.mediaUrl || t.thumbnail;
+    if (!existing || !String(existing).trim()) {
+      const uri = buildFallbackSvgDataUri(t.title || t.headline || "Topic", t.region || t.country || "US/CA");
+      t.imageUrl = uri;
+      t.image = uri;
+      t.hasFallbackImage = true;
+      filled++;
+    } else {
+      if (!t.imageUrl) t.imageUrl = existing;
+      if (!t.image) t.image = existing;
+    }
+  }
+  return filled;
+}
 function applySelfTreatment(state: AgentState, critique: SelfCritiqueResult): number {
   let healed = 0;
   const needsViralBoost = (state.summary.totalViews || 0) === 0 || (state.summary.avgCtr || 0) < 1 || critique.score < 75;
@@ -378,8 +403,10 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
   const activeLayout = applyHighTrafficLayoutProfile(state, critique);
   console.log("LAYOUT_PROFILE:", activeLayout, "-", state.layoutProfileReason);
   const growthLogs = runGrowthEngine(state, critique);
+  const fallbackFilled = ensureTopicImages(state);
+  if (fallbackFilled > 0) console.log("MEDIA_FALLBACK_FILLED:", fallbackFilled);
   const healedCount = applySelfTreatment(state, critique);
-  fs.writeFileSync(DATA_PATH, JSON.stringify(state, null, 2), "utf8");
+  const tmpPath = `${DATA_PATH}.tmp`; fs.writeFileSync(tmpPath, JSON.stringify(state, null, 2), "utf8"); fs.renameSync(tmpPath, DATA_PATH);
   const tgToken = process.env.TELEGRAM_BOT_TOKEN?.trim();
   const tgChatId = process.env.TELEGRAM_CHAT_ID?.trim();
   if (tgToken && tgChatId) {
