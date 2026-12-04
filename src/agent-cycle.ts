@@ -234,7 +234,10 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
         `Added: ${addedCount} | Refreshed: ${refreshedCount}`,
         `Total topics: ${state.summary.totalTopics}`,
         `Views: ${state.summary.totalViews} | Clicks: ${state.summary.totalClicks} | CTR: ${state.summary.avgCtr}%`,
-        `Revenue: $${state.summary.totalAdRevenueUsd}`
+        `Revenue: $${state.summary.totalAdRevenueUsd}`,
+        `Self-Critique Score: ${critique.score}/100`,
+        `Verdict: ${critique.verdict}`,
+        ...critique.actions.map((a, idx) => `Action ${idx + 1}: ${a}`)
         `Self-Critique Score: ${critique.score}/100`,
         `Verdict: ${critique.verdict}`,
         ...critique.actions.map((a, i) => `Action ${i + 1}: ${a}`)
@@ -261,7 +264,10 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
   }
 
   console.log(
-    `Cycle done at ${now} | Added: ${addedCount} | Refreshed: ${refreshedCount} | Total topics: ${state.topics.length} | Revenue: $${state.summary.totalAdRevenueUsd}`
+        `Revenue: $${state.summary.totalAdRevenueUsd}`,
+        `Self-Critique Score: ${critique.score}/100`,
+        `Verdict: ${critique.verdict}`,
+        ...critique.actions.map((a, idx) => `Action ${idx + 1}: ${a}`)
   );
 }
 
