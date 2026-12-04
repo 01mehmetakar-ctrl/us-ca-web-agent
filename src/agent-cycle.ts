@@ -156,6 +156,39 @@ async function main() {
   state.lastRun = now;
 
   fs.writeFileSync(DATA_PATH, JSON.stringify(state, null, 2), "utf8");
+  const tgToken = process.env.TELEGRAM_BOT_TOKEN?.trim();
+  const tgChatId = process.env.TELEGRAM_CHAT_ID?.trim();
+  if (tgToken && tgChatId) {
+    try {
+      const reportLines = [
+        "US & CA Agenda Agent — Cycle Report",
+        `Time: ${now}`,
+        `Added: ${addedCount} | Refreshed: ${refreshedCount}`,
+        `Total topics: ${state.summary.totalTopics}`,
+        `Views: ${state.summary.totalViews} | Clicks: ${state.summary.totalClicks} | CTR: ${state.summary.avgCtr}%`,
+        `Revenue: $${state.summary.totalAdRevenueUsd}`
+      ];
+      const res = await fetch(`https://api.telegram.org/bot${tgToken}/sendMessage`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          chat_id: tgChatId,
+          text: reportLines.join("\n")
+        })
+      });
+      if (res.ok) {
+        console.log("[Telegram sent]");
+      } else {
+        const bodyText = await res.text();
+        console.warn(`[Telegram warn] HTTP ${res.status}: ${bodyText}`);
+      }
+    } catch (err) {
+      console.error("[Telegram error]", err);
+    }
+  } else {
+    console.log("[Telegram skip] Missing TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID");
+  }
+
   console.log(
     `Cycle done at ${now} | Added: ${addedCount} | Refreshed: ${refreshedCount} | Total topics: ${state.topics.length} | Revenue: $${state.summary.totalAdRevenueUsd}`
   );
