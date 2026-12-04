@@ -7,6 +7,7 @@ interface Topic {
   slug: string;
   title: string;
   summary: string;
+  imageUrl?: string;
   perspectives: string[];
   tags?: string[];
   sourceName?: string;
@@ -24,7 +25,7 @@ interface AgentState {
   topics: Topic[];
 }
 
-const BASE_URL = process.env.SITE_BASE_URL || "https://us-ca-agenda-hub.pages.dev";
+const BASE_URL = process.env.SITE_BASE_URL || "https://us-ca-agenda.pages.dev";
 const ROOT = process.cwd();
 const DATA_PATH = path.join(ROOT, "data", "state.json");
 const PUBLIC_DIR = path.join(ROOT, "public");
@@ -33,12 +34,77 @@ function ensureDir(dir: string) {
   fs.mkdirSync(dir, { recursive: true });
 }
 
-function escapeHtml(input: string): string {
+function decodeHtmlEntities(input: string): string {
   return input
+    .replace(/&amp;/gi, "&")
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;|&apos;/gi, "'")
+    .replace(/&lt;/gi, "<")
+    .replace(/&gt;/gi, ">")
+    .replace(/&nbsp;/gi, " ");
+}
+
+function sanitizePlainText(input?: string): string {
+  if (!input) return "";
+  let text = decodeHtmlEntities(input);
+  // Ham HTML etiketlerini veya bozuk <a href=... kalıntılarını temizle
+  text = text.replace(/<[^>]+>/g, " ");
+  text = text.replace(/<a\b[^>]*>?/gi, " ");
+  text = text.replace(/<\/a>/gi, " ");
+  text = decodeHtmlEntities(text);
+  return text.replace(/\s+/g, " ").trim();
+}
+
+function escapeHtml(input: string): string {
+  return sanitizePlainText(input)
     .replaceAll("&", "&amp;")
     .replaceAll("<", "&lt;")
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;");
+}
+
+function makeFallbackSvgDataUri(topic: Topic): string {
+  const isUs = topic.region === "us";
+  const c1 = isUs ? "#0f172a" : "#1e1b4b";
+  const c2 = isUs ? "#1d4ed8" : "#b91c1c";
+  const accent = isUs ? "#60a5fa" : "#fca5a5";
+  const regionCode = isUs ? "UNITED STATES" : "CANADA";
+  const label = escapeHtml((topic.tags?.[0] || topic.sourceName || "AGENDA BRIEF").slice(0, 26).toUpperCase());
+  const shortTitle = escapeHtml(topic.title.slice(0, 56));
+
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="${c1}"/>
+        <stop offset="100%" stop-color="${c2}"/>
+      </linearGradient>
+    </defs>
+    <rect width="800" height="420" fill="url(#bg)"/>
+    <circle cx="680" cy="80" r="140" fill="${accent}" opacity="0.14"/>
+    <circle cx="120" cy="360" r="170" fill="#ffffff" opacity="0.06"/>
+    <rect x="44" y="42" width="176" height="32" rx="16" fill="#ffffff" opacity="0.14"/>
+    <text x="132" y="63" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1.2">${regionCode}</text>
+    <text x="44" y="114" fill="${accent}" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" letter-spacing="0.8">${label}</text>
+    <text x="44" y="175" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">${shortTitle}</text>
+    <line x1="44" y1="355" x2="756" y2="355" stroke="#ffffff" stroke-opacity="0.18"/>
+    <text x="44" y="384" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="14">US &amp; CA Debate &amp; Policy Monitor</text>
+  </svg>`;
+
+  return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+}
+
+function renderCardMedia(topic: Topic): string {
+  const fallback = makeFallbackSvgDataUri(topic);
+  const src = topic.imageUrl && /^https?:\/\//i.test(topic.imageUrl)
+    ? escapeHtml(topic.imageUrl)
+    : fallback;
+  const alt = escapeHtml(topic.title);
+
+  return `
+    <div class="card-media">
+      <img src="${src}" alt="${alt}" loading="lazy" onerror="this.onerror=null;this.src='${fallback.replaceAll("'", "%27")}';" />
+    </div>
+  `;
 }
 
 function renderAdSlot(slotName: string): string {
@@ -56,14 +122,16 @@ function renderAdSlot(slotName: string): string {
 }
 
 function buildJsonLd(topic: Topic, canonicalUrl: string, regionLabel: string): string {
+  const cleanTitle = sanitizePlainText(topic.title);
+  const cleanSummary = sanitizePlainText(topic.summary);
   const faqEntities = topic.perspectives.slice(0, 2).map((p, idx) => ({
     "@type": "Question",
     name: idx === 0
-      ? `What is the core debate around "${topic.title}" in ${regionLabel}?`
-      : `What are the competing viewpoints on "${topic.title}"?`,
+      ? `What is the core debate around "${cleanTitle}" in ${regionLabel}?`
+      : `What are the competing viewpoints on "${cleanTitle}"?`,
     acceptedAnswer: {
       "@type": "Answer",
-      text: p
+      text: sanitizePlainText(p)
     }
   }));
 
@@ -72,11 +140,12 @@ function buildJsonLd(topic: Topic, canonicalUrl: string, regionLabel: string): s
     "@graph": [
       {
         "@type": "Article",
-        headline: topic.title,
-        description: topic.summary,
+        headline: cleanTitle,
+        description: cleanSummary,
+        ...(topic.imageUrl ? { image: [topic.imageUrl] } : {}),
         dateModified: topic.updatedAt,
         mainEntityOfPage: canonicalUrl,
-        keywords: (topic.tags || []).join(", ")
+        keywords: (topic.tags || []).map((t) => sanitizePlainText(t)).join(", ")
       },
       {
         "@type": "FAQPage",
@@ -100,13 +169,13 @@ function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[]):
     .join(" ");
 
   const relatedHtml = relatedTopics.length > 0
-    ? `<h2>Related ${regionLabel} Debates</h2><ul>${relatedTopics
-        .map((r) => `<li><a href="/${r.region}/${r.slug}/">${escapeHtml(r.title)}</a></li>`)
-        .join("\n")}</ul>`
+    ? `<section class="related"><h2>Related ${regionLabel} Debates</h2><div class="grid">${relatedTopics
+        .map((r) => `<a class="mini-card" href="/${r.region}/${r.slug}/"><span class="pill">${r.region.toUpperCase()}</span><strong>${escapeHtml(r.title)}</strong></a>`)
+        .join("\n")}</div></section>`
     : "";
 
   const sourceBlock = topic.sourceUrl
-    ? `<p class="source-ref">Reference wire: <a href="${escapeHtml(topic.sourceUrl)}" rel="nofollow noopener noreferrer" target="_blank">${escapeHtml(topic.sourceName || "Original Report")}</a></p>`
+    ? `<p class="source-ref">Source wire: <a href="${escapeHtml(topic.sourceUrl)}" rel="nofollow noopener noreferrer" target="_blank">${escapeHtml(topic.sourceName || "Original Report")}</a></p>`
     : "";
 
   return `<!doctype html>
@@ -120,41 +189,93 @@ function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[]):
   <link rel="canonical" href="${canonicalUrl}" />
   ${buildJsonLd(topic, canonicalUrl, regionLabel)}
   <style>
-    body { font-family: system-ui, sans-serif; max-width: 780px; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; color: #111827; }
-    .badge { display: inline-block; padding: 0.2rem 0.6rem; border-radius: 999px; background: #e5e7eb; font-size: 0.8rem; font-weight: 600; }
-    .tag { display: inline-block; padding: 0.15rem 0.5rem; margin: 0.2rem 0.25rem 0 0; border-radius: 6px; background: #f3f4f6; font-size: 0.78rem; color: #374151; }
-    .ad-slot { border: 1px dashed #9ca3af; padding: 0.75rem; margin: 1.25rem 0; text-align: center; color: #4b5563; font-size: 0.875rem; }
-    .source-ref { font-size: 0.9rem; color: #4b5563; margin-top: 1.5rem; }
-    nav a { margin-right: 1rem; }
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; margin: 0; color: #0f172a; line-height: 1.65; }
+    .container { max-width: 880px; margin: 0 auto; padding: 1.5rem 1rem 3.5rem; }
+    nav { display: flex; gap: 1rem; align-items: center; margin-bottom: 1.5rem; padding-bottom: 0.75rem; border-bottom: 1px solid #e2e8f0; }
+    nav a { text-decoration: none; color: #1d4ed8; font-weight: 600; font-size: 0.95rem; }
+    .article { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04); }
+    .hero-media img { width: 100%; max-height: 380px; object-fit: cover; display: block; }
+    .article-body { padding: 1.5rem; }
+    .meta { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; font-size: 0.85rem; color: #475569; margin-bottom: 0.75rem; }
+    .badge { padding: 0.2rem 0.7rem; border-radius: 999px; background: #dbeafe; color: #1e40af; font-weight: 700; font-size: 0.78rem; }
+    h1 { font-size: 1.75rem; line-height: 1.25; margin: 0.25rem 0 0.85rem; }
+    .lead { font-size: 1.05rem; color: #334155; margin-bottom: 1rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1.25rem; }
+    .tag { padding: 0.2rem 0.6rem; border-radius: 999px; background: #f1f5f9; color: #334155; font-size: 0.78rem; font-weight: 500; }
+    ul.points { padding-left: 1.25rem; }
+    ul.points li { margin-bottom: 0.75rem; color: #1e293b; }
+    .ad-slot { border: 1px dashed #cbd5e1; border-radius: 12px; padding: 0.85rem; margin: 1.25rem 0; text-align: center; color: #64748b; font-size: 0.85rem; background: #f8fafc; }
+    .source-ref { margin-top: 1.25rem; font-size: 0.9rem; color: #475569; }
+    .related { margin-top: 2rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.85rem; }
+    .mini-card { display: block; text-decoration: none; color: inherit; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 0.9rem; }
+    .mini-card strong { display: block; margin-top: 0.4rem; font-size: 0.95rem; }
+    .pill { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 0.12rem 0.5rem; border-radius: 999px; background: #e2e8f0; }
   </style>
 </head>
 <body>
-  <nav>
-    <a href="/">Home</a>
-    <a href="/us/">US Debates</a>
-    <a href="/ca/">Canada Debates</a>
-  </nav>
-  <p><span class="badge">${regionLabel}</span> · Updated: ${escapeHtml(topic.updatedAt)}</p>
-  <h1>${escapeHtml(topic.title)}</h1>
-  <p>${escapeHtml(topic.summary)}</p>
-  <div>${tagChips}</div>
-  ${renderAdSlot("top-banner")}
-  <h2>Key Perspectives</h2>
-  <ul>
-    ${listItems}
-  </ul>
-  ${sourceBlock}
-  ${renderAdSlot("mid-content")}
-  ${relatedHtml}
+  <div class="container">
+    <nav>
+      <a href="/">All Briefs</a>
+      <a href="/us/">United States</a>
+      <a href="/ca/">Canada</a>
+    </nav>
+    <article class="article">
+      <div class="hero-media">${renderCardMedia(topic)}</div>
+      <div class="article-body">
+        <div class="meta">
+          <span class="badge">${regionLabel}</span>
+          <span>${escapeHtml(topic.sourceName || "Agenda Wire")}</span>
+          <span>· Updated ${escapeHtml(topic.updatedAt.slice(0, 16).replace("T", " "))}</span>
+        </div>
+        <h1>${escapeHtml(topic.title)}</h1>
+        <p class="lead">${escapeHtml(topic.summary)}</p>
+        <div class="tags">${tagChips}</div>
+        ${renderAdSlot("top-banner")}
+        <h2>Key Perspectives</h2>
+        <ul class="points">
+          ${listItems}
+        </ul>
+        ${sourceBlock}
+        ${renderAdSlot("mid-content")}
+      </div>
+    </article>
+    ${relatedHtml}
+  </div>
 </body>
 </html>`;
 }
 
-function renderIndexPage(topics: Topic[], baseUrl: string): string {
-  const items = topics
+function renderIndexPage(topics: Topic[], baseUrl: string, activeRegion?: "us" | "ca"): string {
+  const pageTitle = activeRegion === "us"
+    ? "United States Debate & Agenda Briefs"
+    : activeRegion === "ca"
+      ? "Canada Debate & Agenda Briefs"
+      : "US & Canada Debate & Agenda Briefs";
+
+  const cards = topics
     .map((t) => {
       const href = `/${t.region}/${t.slug}/`;
-      return `<li><a href="${href}">[${t.region.toUpperCase()}] ${escapeHtml(t.title)}</a> — ${escapeHtml(t.summary)}</li>`;
+      const regionBadge = t.region === "us" ? "US" : "CA";
+      const topTags = (t.tags || []).slice(0, 2).map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`).join("");
+
+      return `
+        <article class="card">
+          <a class="card-link" href="${href}">
+            ${renderCardMedia(t)}
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="badge ${t.region}">${regionBadge}</span>
+                <span class="source">${escapeHtml(t.sourceName || "Agenda Wire")}</span>
+              </div>
+              <h2 class="card-title">${escapeHtml(t.title)}</h2>
+              <p class="card-summary">${escapeHtml(t.summary)}</p>
+              <div class="tags">${topTags}</div>
+            </div>
+          </a>
+        </article>
+      `;
     })
     .join("\n");
 
@@ -163,21 +284,54 @@ function renderIndexPage(topics: Topic[], baseUrl: string): string {
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>US &amp; Canada Public Debate &amp; Agenda Index</title>
-  <meta name="description" content="Structured summaries and ongoing public debate briefs across the United States and Canada." />
-  <link rel="canonical" href="${baseUrl}/" />
+  <title>${escapeHtml(pageTitle)}</title>
+  <meta name="description" content="Visual briefs, policy debates, and public discourse across the United States and Canada." />
+  <link rel="canonical" href="${baseUrl}/${activeRegion ? `${activeRegion}/` : ""}" />
   <style>
-    body { font-family: system-ui, sans-serif; max-width: 820px; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; color: #111827; }
-    li { margin-bottom: 0.9rem; }
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: #f1f5f9; color: #0f172a; margin: 0; line-height: 1.55; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
+    header.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 1.5rem; }
+    h1 { margin: 0; font-size: 1.85rem; letter-spacing: -0.02em; }
+    .sub { margin: 0.25rem 0 0; color: #475569; font-size: 0.95rem; }
+    .nav-pills { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .nav-pills a { text-decoration: none; padding: 0.45rem 0.9rem; border-radius: 999px; background: #ffffff; border: 1px solid #cbd5e1; color: #1e293b; font-weight: 600; font-size: 0.88rem; }
+    .nav-pills a.active { background: #0f172a; color: #ffffff; border-color: #0f172a; }
+    .ad-slot { border: 1px dashed #94a3b8; border-radius: 12px; padding: 0.8rem; margin-bottom: 1.5rem; text-align: center; color: #475569; background: #ffffff; font-size: 0.85rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.25rem; }
+    .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05); transition: transform 0.16s ease, box-shadow 0.16s ease; }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 10px 26px rgba(15, 23, 42, 0.09); }
+    .card-link { text-decoration: none; color: inherit; display: flex; flex-direction: column; height: 100%; }
+    .card-media img { width: 100%; height: 185px; object-fit: cover; display: block; background: #0f172a; }
+    .card-body { padding: 1rem 1.1rem 1.2rem; display: flex; flex-direction: column; gap: 0.55rem; flex: 1; }
+    .card-meta { display: flex; align-items: center; gap: 0.5rem; font-size: 0.78rem; color: #64748b; }
+    .badge { padding: 0.15rem 0.55rem; border-radius: 999px; font-weight: 700; font-size: 0.72rem; }
+    .badge.us { background: #dbeafe; color: #1d4ed8; }
+    .badge.ca { background: #fee2e2; color: #b91c1c; }
+    .card-title { margin: 0; font-size: 1.08rem; line-height: 1.35; color: #0f172a; }
+    .card-summary { margin: 0; font-size: 0.9rem; color: #475569; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: auto; padding-top: 0.35rem; }
+    .tag { font-size: 0.74rem; background: #f1f5f9; color: #334155; padding: 0.15rem 0.5rem; border-radius: 6px; }
   </style>
 </head>
 <body>
-  <h1>US &amp; Canada Debate &amp; Agenda Briefs</h1>
-  <p>Regional topic hubs for <a href="/us/">United States (/us)</a> and <a href="/ca/">Canada (/ca)</a>. Total briefs: ${topics.length}</p>
-  ${renderAdSlot("home-top")}
-  <ul>
-    ${items}
-  </ul>
+  <div class="wrap">
+    <header class="top">
+      <div>
+        <h1>${escapeHtml(pageTitle)}</h1>
+        <p class="sub">Automated agenda &amp; discourse briefs · ${topics.length} active items</p>
+      </div>
+      <nav class="nav-pills">
+        <a href="/" class="${!activeRegion ? "active" : ""}">All</a>
+        <a href="/us/" class="${activeRegion === "us" ? "active" : ""}">United States</a>
+        <a href="/ca/" class="${activeRegion === "ca" ? "active" : ""}">Canada</a>
+      </nav>
+    </header>
+    ${renderAdSlot("home-top")}
+    <section class="grid">
+      ${cards}
+    </section>
+  </div>
 </body>
 </html>`;
 }
@@ -207,7 +361,7 @@ function main() {
     const filtered = sortedTopics.filter((t) => t.region === region);
     const regionDir = path.join(PUBLIC_DIR, region);
     ensureDir(regionDir);
-    fs.writeFileSync(path.join(regionDir, "index.html"), renderIndexPage(filtered, BASE_URL), "utf8");
+    fs.writeFileSync(path.join(regionDir, "index.html"), renderIndexPage(filtered, BASE_URL, region), "utf8");
   }
 
   fs.writeFileSync(path.join(PUBLIC_DIR, "index.html"), renderIndexPage(sortedTopics, BASE_URL), "utf8");
@@ -221,7 +375,7 @@ ${urls.map((u) => `  <url><loc>${u}</loc></url>`).join("\n")}
   const robotsTxt = `User-agent: *\nAllow: /\nSitemap: ${BASE_URL}/sitemap.xml\n`;
   fs.writeFileSync(path.join(PUBLIC_DIR, "robots.txt"), robotsTxt, "utf8");
 
-  console.log(`Built ${sortedTopics.length} topic pages + JSON-LD + sitemap.xml + robots.txt`);
+  console.log(`Built ${sortedTopics.length} topic pages + visual cards + JSON-LD + sitemap.xml + robots.txt`);
 }
 
 main();

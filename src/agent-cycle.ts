@@ -25,6 +25,7 @@ interface Topic {
   slug: string;
   title: string;
   summary: string;
+  imageUrl?: string;
   perspectives: string[];
   tags?: string[];
   sourceName?: string;
@@ -66,7 +67,6 @@ async function main() {
   const metrics = readMetrics();
   const incoming = metrics.topicMetrics || {};
 
-  // 1. Canlı ABD ve Kanada RSS + X/tartışma akışlarından yeni başlık ekleme
   const candidates = await fetchLiveAgendaCandidates(8);
   let addedCount = 0;
 
@@ -85,6 +85,7 @@ async function main() {
         slug: item.slug,
         title: item.title,
         summary: item.summary,
+        imageUrl: item.imageUrl,
         perspectives: item.perspectives,
         tags: item.tags,
         sourceName: item.sourceName,
@@ -97,10 +98,19 @@ async function main() {
         updatedAt: item.publishedAt || now
       });
       addedCount++;
+    } else {
+      const existing = state.topics.find(
+        (t) =>
+          t.id === item.id ||
+          (t.region === item.region && t.slug === item.slug) ||
+          (item.sourceUrl && t.sourceUrl === item.sourceUrl)
+      );
+      if (existing && !existing.imageUrl && item.imageUrl) {
+        existing.imageUrl = item.imageUrl;
+      }
     }
   }
 
-  // 2 & 3. Metrik senkronizasyonu ve düşük performanslı/eski girdilerin yenilenmesi
   let refreshedCount = 0;
   let totalViews = 0;
   let totalClicks = 0;

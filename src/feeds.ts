@@ -4,6 +4,7 @@ export interface FeedTopicCandidate {
   slug: string;
   title: string;
   summary: string;
+  imageUrl?: string;
   perspectives: string[];
   tags: string[];
   sourceName: string;
@@ -35,7 +36,7 @@ const FEED_SOURCES: FeedSource[] = [
     url: "https://news.google.com/rss/search?q=site:x.com+(US+OR+Congress+OR+economy+OR+AI)+when:3d&hl=en-US&gl=US&ceid=US:en"
   },
 
-  // Canada News & Debate (CBC + Resilient Alternatives + X/Debate)
+  // Canada News & Debate
   { name: "CBC Top Stories", region: "ca", channel: "news", url: "https://www.cbc.ca/webfeed/rss/rss-topstories" },
   { name: "CBC Politics", region: "ca", channel: "news", url: "https://www.cbc.ca/webfeed/rss/rss-politics" },
   { name: "Global News Canada", region: "ca", channel: "news", url: "https://globalnews.ca/canada/feed/" },
@@ -56,23 +57,43 @@ const FEED_SOURCES: FeedSource[] = [
   }
 ];
 
-function stripCdataAndTags(raw: string): string {
-  return raw
-    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
-    .replace(/<[^>]+>/g, " ")
+function decodeEntities(text: string): string {
+  return text
     .replace(/&amp;/g, "&")
     .replace(/&quot;/g, '"')
     .replace(/&#39;|&apos;/g, "'")
     .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">")
-    .replace(/\s+/g, " ")
-    .trim();
+    .replace(/&gt;/g, ">");
+}
+
+function stripCdataAndTags(raw: string): string {
+  const withoutCdata = raw.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1");
+  const withoutTags = withoutCdata.replace(/<[^>]+>/g, " ");
+  return decodeEntities(withoutTags).replace(/\s+/g, " ").trim();
 }
 
 function extractTag(block: string, tagName: string): string {
   const regex = new RegExp(`<${tagName}[^>]*>([\\s\\S]*?)<\\/${tagName}>`, "i");
   const match = block.match(regex);
   return match ? stripCdataAndTags(match[1]) : "";
+}
+
+function extractImageUrl(itemXml: string): string | undefined {
+  const mediaMatch = itemXml.match(/<(?:media:content|media:thumbnail|enclosure)[^>]*\burl=["']([^"']+)["'][^>]*>/i);
+  if (mediaMatch && mediaMatch[1]) {
+    const url = decodeEntities(mediaMatch[1]).trim();
+    if (/^https?:\/\//i.test(url)) return url;
+  }
+
+  const cdataMatch = itemXml.match(/<!\[CDATA\[([\s\S]*?)\]\]>/i);
+  const rawContent = cdataMatch ? cdataMatch[1] : itemXml;
+  const imgMatch = rawContent.match(/<img[^>]*\bsrc=["']([^"']+)["'][^>]*>/i);
+  if (imgMatch && imgMatch[1]) {
+    const url = decodeEntities(imgMatch[1]).trim();
+    if (/^https?:\/\//i.test(url)) return url;
+  }
+
+  return undefined;
 }
 
 function toSlug(title: string): string {
@@ -138,33 +159,7 @@ async function fetchSingleFeed(source: FeedSource, limitPerFeed = 3): Promise<Fe
       }
     });
     if (!res.ok) {
-      console.warn(`[Feed skip] ${source.name} returned HTTP ${res.status}`);
-      return [];
-    }
-
-    const xml = await res.text();
-    const itemMatches = xml.match(/<item\b[\s\S]*?<\/item>/gi) || [];
-    const results: FeedTopicCandidate[] = [];
-
-    for (const itemXml of itemMatches.slice(0, limitPerFeed)) {
-      const rawTitle = extractTag(itemXml, "title");
-      const title = rawTitle.replace(/\s+-\s+[^-]+$/, "").trim();
-      const link = extractTag(itemXml, "link");
-      const rawDesc = extractTag(itemXml, "description");
-      const pubDateRaw = extractTag(itemXml, "pubDate");
-
-      if (!title || title.length < 15 || !link) continue;
-
-      const slug = toSlug(title);
-      if (!slug) continue;
-
-      const publishedAt = pubDateRaw && !Number.isNaN(Date.parse(pubDateRaw))
-        ? new Date(pubDateRaw).toISOString()
-        : new Date().toISOString();
-
-      const summary = rawDesc && rawDesc.length > 25
-        ? rawDesc.slice(0, 260)
-        : `Ongoing ${source.region === "us" ? "U.S." : "Canadian"} discussion and debate around: ${title}.`;
+      console.warn(`[Feed skip] ${source.name} returned HTTP ${res.status}`); return []; }  const xml = await res.text(); const itemMatches = xml.match(/<item\b[\s\S]*?<\/item>/gi) \vert{}\vert{} []; const results: FeedTopicCandidate[] = [];  for (const itemXml of itemMatches.slice(0, limitPerFeed)) { const rawTitle = extractTag(itemXml, "title"); const title = rawTitle.replace(/\s+-\s+[^-]+$/, "").trim(); const link = extractTag(itemXml, "link"); const rawDesc = extractTag(itemXml, "description"); const pubDateRaw = extractTag(itemXml, "pubDate"); const imageUrl = extractImageUrl(itemXml);  if (!title \vert{}\vert{} title.length < 15 \vert{}\vert{} !link) continue;  const slug = toSlug(title); if (!slug) continue;  const publishedAt = pubDateRaw && !Number.isNaN(Date.parse(pubDateRaw)) ? new Date(pubDateRaw).toISOString() : new Date().toISOString();  const summary = rawDesc && rawDesc.length > 25 ? rawDesc.slice(0, 260) : `Ongoing ${source.region === "us" ? "U.S." : "Canadian"} discussion and debate around: ${title}.`;
 
       results.push({
         id: `${source.region}-${slug}`,
@@ -172,6 +167,7 @@ async function fetchSingleFeed(source: FeedSource, limitPerFeed = 3): Promise<Fe
         slug,
         title,
         summary,
+        imageUrl,
         perspectives: buildPerspectives(source.region, source.channel, title, summary),
         tags: extractKeywords(title, source.region, source.channel),
         sourceName: source.name,
@@ -182,7 +178,7 @@ async function fetchSingleFeed(source: FeedSource, limitPerFeed = 3): Promise<Fe
 
     return results;
   } catch (err) {
-    console.warn(`[Feed error] ${source.name}: ${(err as Error).message}`);
+    console.warn(`[Feed error] ${source.name}:${(err as Error).message}`);
     return [];
   } finally {
     clearTimeout(timer);
