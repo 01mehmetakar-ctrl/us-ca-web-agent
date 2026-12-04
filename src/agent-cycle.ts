@@ -455,6 +455,7 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
         `Self-Critique Score: ${critique.score}/100`,
         `Verdict: ${critique.verdict}`,
         ...(Array.isArray(critique.actions) ? critique.actions.map((a, idx) => `Action ${idx + 1}: ${a}`) : [String(critique.actions || "Action 1: Review content and free traffic channels.")])
+  );
 }
 
 main();
