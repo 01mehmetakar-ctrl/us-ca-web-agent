@@ -1,0 +1,22 @@
+{
+  "name": "us-ca-web-agent",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build:site": "tsx src/build-site.ts",
+    "cycle:agent": "tsx src/agent-cycle.ts",
+    "deploy:pages": "npm run build:site && npx wrangler pages deploy public --project-name us-ca-agenda-hub",
+    "sync:deploy": "npm run cycle:agent && npm run build:site && npx wrangler pages deploy public --project-name us-ca-agenda-hub"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
