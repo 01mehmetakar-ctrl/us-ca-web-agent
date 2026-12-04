@@ -228,7 +228,7 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
   const tgChatId = process.env.TELEGRAM_CHAT_ID?.trim();
   if (tgToken && tgChatId) {
     try {
-      const reportLines = [
+      const reportLines: string[] = [
         "US & CA Agenda Agent — Cycle Report",
         `Time: ${now}`,
         `Added: ${addedCount} | Refreshed: ${refreshedCount}`,
@@ -236,12 +236,16 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
         `Views: ${state.summary.totalViews} | Clicks: ${state.summary.totalClicks} | CTR: ${state.summary.avgCtr}%`,
         `Revenue: $${state.summary.totalAdRevenueUsd}`,
         `Self-Critique Score: ${critique.score}/100`,
-        `Verdict: ${critique.verdict}`,
-        ...(Array.isArray(critique.actions) ? critique.actions.map((a, idx) => `Action ${idx + 1}: ${a}`) : [String(critique.actions || "Action 1: Review content and free traffic channels.")])
-        `Self-Critique Score: ${critique.score}/100`,
-        `Verdict: ${critique.verdict}`,
-        ...(Array.isArray(critique.actions) ? critique.actions.map((a, idx) => `Action ${idx + 1}: ${a}`) : [String(critique.actions || "Action 1: Review content and free traffic channels.")])
+        `Verdict: ${critique.verdict}`
       ];
+      const actionList = Array.isArray(critique.actions)
+        ? critique.actions
+        : critique.actions
+        ? [String(critique.actions)]
+        : [];
+      for (let i = 0; i < actionList.length; i++) {
+        reportLines.push(`Action ${i + 1}: ${actionList[i]}`);
+      }
       const res = await fetch(`https://api.telegram.org/bot${tgToken}/sendMessage`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
