@@ -184,7 +184,7 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
 
   if (totalViews === 0 || totalClicks === 0) {
     score -= 25;
-    actions.push("Trafik & Konsept Sorgusu: Gelen ziyaretci veya tiklama yok/cok dusuk; mevcut format yeterli ilgiyi cekmiyor. Arama niyetine uygun daha keskin basliklar, guncel tartisma acilari ve yeni SEO/konsept denemeleri yapilmali.");
+    actions.push("Trafik & Konsept Sorgusu: Gelen ziyaretci veya tiklama yok/cok dusuk; mevcut format yeterli ilgiyi cekmiyor. Sadece metni suslemek yetmez: keskin basliklar, SEO ve konsept degisiminin yaninda ucretsiz gosterim/dagitim kanallarinda (ilgili topluluklar, bultenler, dizinler ve sosyal/tartisma alanlari) dikkat cekici ozetlerle gorunurluk uretilmeli.");
   } else if (avgCtr < 2) {
     score -= 15;
     actions.push(`SEO & Baslik Iyilestirme: Ortalama CTR %${avgCtr} seviyesinde; meta/baslik vaadini ve ilk paragraf kancasini guclendirerek arama/liste tiklanabilirligini artirmali.`);
@@ -235,6 +235,9 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
         `Total topics: ${state.summary.totalTopics}`,
         `Views: ${state.summary.totalViews} | Clicks: ${state.summary.totalClicks} | CTR: ${state.summary.avgCtr}%`,
         `Revenue: $${state.summary.totalAdRevenueUsd}`
+        `Self-Critique Score: ${critique.score}/100`,
+        `Verdict: ${critique.verdict}`,
+        ...critique.actions.map((a, i) => `Action ${i + 1}: ${a}`)
       ];
       const res = await fetch(`https://api.telegram.org/bot${tgToken}/sendMessage`, {
         method: "POST",
