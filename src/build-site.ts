@@ -99,12 +99,11 @@ function splitTitleToTwoLines(title: string, maxCharsPerLine = 38): [string, str
 
 function makeFallbackSvgDataUri(topic: Topic): string {
   const isUs = topic.region === "us";
-  const c1 = isUs ? "#0f172a" : "#1e1b4b";
-  const c2 = isUs ? "#1d4ed8" : "#b91c1c";
-  const accent = isUs ? "#60a5fa" : "#fca5a5";
-  const regionCode = isUs ? "UNITED STATES" : "CANADA";
-  const label = escapeHtml((topic.tags?.[0] || topic.sourceName || "AGENDA BRIEF").slice(0, 28).toUpperCase());
-  const [line1, line2] = splitTitleToTwoLines(topic.title, 38);
+  const c1 = isUs ? "#0f172a" : "#111827";
+  const c2 = isUs ? "#1e3a8a" : "#7f1d1d";
+  const accent = isUs ? "#38bdf8" : "#f87171";
+  const regionCode = isUs ? "US POLICY BRIEF" : "CA POLICY BRIEF";
+  const sourceLabel = escapeHtml((topic.sourceName || "AGENDA").slice(0, 32).toUpperCase());
 
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
     <defs>
@@ -114,15 +113,11 @@ function makeFallbackSvgDataUri(topic: Topic): string {
       </linearGradient>
     </defs>
     <rect width="800" height="420" fill="url(#bg)"/>
-    <circle cx="680" cy="80" r="140" fill="${accent}" opacity="0.14"/>
-    <circle cx="120" cy="360" r="170" fill="#ffffff" opacity="0.06"/>
-    <rect x="44" y="42" width="176" height="32" rx="16" fill="#ffffff" opacity="0.14"/>
-    <text x="132" y="63" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1.2">${regionCode}</text>
-    <text x="44" y="114" fill="${accent}" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" letter-spacing="0.8">${label}</text>
-    <text x="44" y="172" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">${line1}</text>
-    ${line2 ? `<text x="44" y="214" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">${line2}</text>` : ""}
-    <line x1="44" y1="355" x2="756" y2="355" stroke="#ffffff" stroke-opacity="0.18"/>
-    <text x="44" y="384" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="14">US &amp; CA Debate &amp; Policy Monitor</text>
+    <circle cx="660" cy="95" r="175" fill="${accent}" opacity="0.16"/>
+    <circle cx="140" cy="340" r="190" fill="#ffffff" opacity="0.05"/>
+    <rect x="40" y="36" width="168" height="30" rx="15" fill="#ffffff" opacity="0.14"/>
+    <text x="124" y="56" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1.2">${regionCode}</text>
+    <text x="40" y="376" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" letter-spacing="0.8">${sourceLabel}</text>
   </svg>`;
 
   return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
