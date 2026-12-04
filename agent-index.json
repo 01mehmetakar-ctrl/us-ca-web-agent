@@ -1,0 +1,929 @@
+{
+  "generatedAt": "2026-12-04T23:38:01.256Z",
+  "project": "us-ca-web-agent",
+  "pipeline": {
+    "cycleScript": "src/agent-cycle.ts",
+    "buildScript": "src/build-site.ts",
+    "stateFile": "data/state.json",
+    "outreachFile": "public/outreach-pack.txt"
+  },
+  "stateSummary": {
+    "adPolicy": "balanced",
+    "seoActions": [
+      "SEO dengesi: Reklam yuvasinin trafik ve okunabilirligi bozmayacagi dengeli mod secildi."
+    ],
+    "summary": {
+      "totalTopics": 24,
+      "totalViews": 0,
+      "totalClicks": 0,
+      "totalAdRevenueUsd": 0,
+      "avgCtr": 0
+    },
+    "topicCount": 24
+  },
+  "files": [
+    {
+      "path": "src/agent-cycle.ts",
+      "bytes": 20042,
+      "modified": "2026-12-04T23:32:05.844Z"
+    },
+    {
+      "path": "src/build-site.ts",
+      "bytes": 28363,
+      "modified": "2026-12-04T23:32:05.849Z"
+    },
+    {
+      "path": "src/feeds.ts",
+      "bytes": 9920,
+      "modified": "2026-12-04T19:11:45.255Z"
+    },
+    {
+      "path": "data/metrics.json",
+      "bytes": 305,
+      "modified": "2026-12-04T17:21:55.248Z"
+    },
+    {
+      "path": "data/state.json",
+      "bytes": 77673,
+      "modified": "2026-12-04T23:33:43.317Z"
+    },
+    {
+      "path": "public/ca/canadian-economy-adds-24000-jobs-in-november-after-three-months/index.html",
+      "bytes": 13074,
+      "modified": "2026-12-04T23:33:44.782Z"
+    },
+    {
+      "path": "public/ca/canadian-streamer-jacob-hillhouse-detained-by-ice-after-idiotic/index.html",
+      "bytes": 13503,
+      "modified": "2026-12-04T23:33:44.765Z"
+    },
+    {
+      "path": "public/ca/canadians-want-more-cpp-money-invested-at-home-poll-finds/index.html",
+      "bytes": 13114,
+      "modified": "2026-12-04T23:33:44.781Z"
+    },
+    {
+      "path": "public/ca/family-of-nhl-prospect-matthew-mayich-files-claim-notice-seeking/index.html",
+      "bytes": 13647,
+      "modified": "2026-12-04T23:33:44.776Z"
+    },
+    {
+      "path": "public/ca/healthcare-wait-times-reform/index.html",
+      "bytes": 12260,
+      "modified": "2026-12-04T23:33:44.789Z"
+    },
+    {
+      "path": "public/ca/index.html",
+      "bytes": 39825,
+      "modified": "2026-12-04T23:33:44.792Z"
+    },
+    {
+      "path": "public/ca/indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f/index.html",
+      "bytes": 13682,
+      "modified": "2026-12-04T23:33:44.774Z"
+    },
+    {
+      "path": "public/ca/innu-child-services-report-makes-56-recommendations-calls-on-nl/index.html",
+      "bytes": 13532,
+      "modified": "2026-12-04T23:33:44.777Z"
+    },
+    {
+      "path": "public/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/index.html",
+      "bytes": 13323,
+      "modified": "2026-12-04T23:33:44.762Z"
+    },
+    {
+      "path": "public/ca/porter-pilots-vote-in-favour-of-striking-if-contract-talks-fail/index.html",
+      "bytes": 13211,
+      "modified": "2026-12-04T23:33:44.771Z"
+    },
+    {
+      "path": "public/ca/prime-minister-carney-launches-net-zero-action-agenda-to-cut-emi/index.html",
+      "bytes": 13093,
+      "modified": "2026-12-04T23:33:44.784Z"
+    },
+    {
+      "path": "public/ca/trump-adviser-turned-critic-john-bolton-gets-6-months-in-prison/index.html",
+      "bytes": 13679,
+      "modified": "2026-12-04T23:33:44.772Z"
+    },
+    {
+      "path": "public/ca/trumps-biggest-oil-deal-ever-with-venezuela-is-hitting-canadas-b/index.html",
+      "bytes": 13458,
+      "modified": "2026-12-04T23:33:44.779Z"
+    },
+    {
+      "path": "public/ca/why-russia-is-treating-a-crude-fake-burnham-macron-wiretap-as-th/index.html",
+      "bytes": 13674,
+      "modified": "2026-12-04T23:33:44.769Z"
+    },
+    {
+      "path": "public/feed.xml",
+      "bytes": 14820,
+      "modified": "2026-12-04T23:33:44.800Z"
+    },
+    {
+      "path": "public/index.html",
+      "bytes": 61505,
+      "modified": "2026-12-04T23:33:44.793Z"
+    },
+    {
+      "path": "public/outreach-pack.txt",
+      "bytes": 5166,
+      "modified": "2026-12-04T23:33:44.801Z"
+    },
+    {
+      "path": "public/robots.txt",
+      "bytes": 75,
+      "modified": "2026-12-04T23:33:44.794Z"
+    },
+    {
+      "path": "public/sitemap.xml",
+      "bytes": 3124,
+      "modified": "2026-12-04T23:33:44.793Z"
+    },
+    {
+      "path": "public/us/centcom-forces-struck-another-iranian-sea-drone-attempting-to-la/index.html",
+      "bytes": 13549,
+      "modified": "2026-12-04T23:33:44.765Z"
+    },
+    {
+      "path": "public/us/data-center-power-grid-debate/index.html",
+      "bytes": 12398,
+      "modified": "2026-12-04T23:33:44.790Z"
+    },
+    {
+      "path": "public/us/democrats-learned-lessons-about-investigating-trump-can-they-app/index.html",
+      "bytes": 11214,
+      "modified": "2026-12-04T23:33:44.763Z"
+    },
+    {
+      "path": "public/us/east-potomacs-future-is-unclear-golfers-keep-showing-up-with-tee/index.html",
+      "bytes": 11163,
+      "modified": "2026-12-04T23:33:44.787Z"
+    },
+    {
+      "path": "public/us/fbi-interviews-former-usaid-officials-about-documents-newly-post/index.html",
+      "bytes": 11533,
+      "modified": "2026-12-04T23:33:44.774Z"
+    },
+    {
+      "path": "public/us/housing-affordability-debate/index.html",
+      "bytes": 12254,
+      "modified": "2026-12-04T23:33:44.788Z"
+    },
+    {
+      "path": "public/us/index.html",
+      "bytes": 25385,
+      "modified": "2026-12-04T23:33:44.792Z"
+    },
+    {
+      "path": "public/us/john-bolton-sentenced-to-6-months-in-prison-over-sharing-classif/index.html",
+      "bytes": 11232,
+      "modified": "2026-12-04T23:33:44.768Z"
+    },
+    {
+      "path": "public/us/john-bolton-trumps-ex-national-security-adviser-is-sentenced-in/index.html",
+      "bytes": 9815,
+      "modified": "2026-12-04T22:52:33.391Z"
+    },
+    {
+      "path": "public/us/nvidia-controversy-complicates-us-china-relations/index.html",
+      "bytes": 13366,
+      "modified": "2026-12-04T23:33:44.780Z"
+    },
+    {
+      "path": "public/us/sen-van-hollen-on-nvidia-scandal-howard-lutnick-is-right-at-the/index.html",
+      "bytes": 11041,
+      "modified": "2026-12-04T23:33:44.786Z"
+    },
+    {
+      "path": "public/us/senators-subpoena-nvidias-board-and-the-gulf-war-could-expand-af/index.html",
+      "bytes": 13294,
+      "modified": "2026-12-04T23:33:44.785Z"
+    },
+    {
+      "path": "public/us/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter/index.html",
+      "bytes": 11155,
+      "modified": "2026-12-04T23:33:44.766Z"
+    }
+  ],
+  "state": {
+    "lastRun": "2026-12-04T23:27:56.482Z",
+    "topics": [
+      {
+        "id": "ca-liberal-government-will-defend-bill-c-39-in-court-if-necessary-s",
+        "region": "ca",
+        "slug": "liberal-government-will-defend-bill-c-39-in-court-if-necessary-s",
+        "title": "Canada Watch: Liberal government will defend Bill C-39 in court, if...",
+        "summary": "Liberal House Leader Steven MacKinnon says the government is ready to defend Bill C-39 in court, should it come to that.",
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ELiberal%20government%20will%20defend%20Bill%20C-39%20in%20%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "perspectives": [
+          "Core brief: Liberal House Leader Steven MacKinnon says the government is ready to defend Bill C-39 in court, should it come to that.",
+          "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.",
+          "Stakeholder tension across Canadian federal, provincial, and municipal contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for CA readers."
+        ],
+        "tags": [
+          "Canada public debate",
+          "policy & agenda analysis",
+          "liberal",
+          "government",
+          "defend",
+          "bill"
+        ],
+        "sourceName": "CBC Politics",
+        "sourceUrl": "https://www.cbc.ca/radio/asithappens/steven-mackinnon-c39-9.7448952?cmp=rss",
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "ctr": 0,
+        "rpmUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ELiberal%20government%20will%20defend%20Bill%20C-39%20in%20%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "hasFallbackImage": true
+      },
+      {
+        "id": "us-democrats-learned-lessons-about-investigating-trump-can-they-app",
+        "region": "us",
+        "slug": "democrats-learned-lessons-about-investigating-trump-can-they-app",
+        "title": "US Pulse: Democrats learned lessons about investigating Trump. Can...",
+        "summary": "As Democrats prepare to take over committee gavels, lessons from the last time they held the majority are informing how they can get the administration to comply...",
+        "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6043191",
+        "perspectives": [
+          "Core brief: As Democrats prepare to take over committee gavels, lessons from the last time they held the majority are informing how they can get the administration to comply with their oversight requests.",
+          "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.",
+          "Stakeholder tension across U.S. federal, state, and local contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for US readers."
+        ],
+        "tags": [
+          "US public debate",
+          "policy & agenda analysis",
+          "democrats",
+          "learned",
+          "lessons",
+          "about"
+        ],
+        "sourceName": "NPR Politics",
+        "sourceUrl": "https://www.npr.org/2026/12/04/nx-s1-6043191/democrats-learned-lessons-about-investigating-trump-can-they-apply-them-this-time",
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "ctr": 0,
+        "rpmUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6043191"
+      },
+      {
+        "id": "ca-canadian-streamer-jacob-hillhouse-detained-by-ice-after-idiotic",
+        "region": "ca",
+        "slug": "canadian-streamer-jacob-hillhouse-detained-by-ice-after-idiotic",
+        "title": "Canada Watch: Canadian streamer Jacob Hillhouse detained by ICE...",
+        "summary": "Canadian streamer Jacob, who goes by SolJakey online, posted on Instagram Thursday that he had been arrested by U.S. Immigration and Customs Enforcement.",
+        "perspectives": [
+          "Core brief: Canadian streamer Jacob, who goes by SolJakey online, posted on Instagram Thursday that he had been arrested by U.S. Immigration and Customs Enforcement.",
+          "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.",
+          "Stakeholder tension across Canadian federal, provincial, and municipal contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for CA readers."
+        ],
+        "tags": [
+          "Canada public debate",
+          "policy & agenda analysis",
+          "streamer",
+          "jacob",
+          "hillhouse",
+          "detained"
+        ],
+        "sourceName": "CBC Top Stories",
+        "sourceUrl": "https://www.cbc.ca/news/canada/jacob-hillhouse-influencer-raft-arrested-ice-9.7447912?cmp=rss",
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "ctr": 0,
+        "rpmUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanada%20Watch%3A%20Canadian%20streamer%20Jacob%20Hillho%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "hasFallbackImage": true,
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanada%20Watch%3A%20Canadian%20streamer%20Jacob%20Hillho%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
+      },
+      {
+        "id": "us-centcom-forces-struck-another-iranian-sea-drone-attempting-to-la",
+        "region": "us",
+        "slug": "centcom-forces-struck-another-iranian-sea-drone-attempting-to-la",
+        "title": "US Pulse: CENTCOM forces struck another Iranian sea drone attempting...",
+        "summary": "CENTCOM forces struck another Iranian sea drone attempting to lay... — Key developments, policy impact, and why public debate is heating up right now.",
+        "perspectives": [
+          "Core brief: <a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxZ1BKd28ydENJZGNQMHJVQmYtWEZzWUQ1QXEyeWI1S040NkM1VUlmcHRNSElCa0NWRFYwaW9lam5XYUo2SDVvbHhtWllwNENiUnRMN1hfZHA1ZlBo?oc=5\" target=\"_blank\">CENTCOM forces struck another Iranian sea drone attempting to l",
+          "Social & X/Twitter discourse angle: Online commentators and policy voices are actively contesting framing, accountability, and real-world impact.",
+          "Stakeholder tension across U.S. federal, state, and local contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for US readers."
+        ],
+        "tags": [
+          "US public debate",
+          "X/Twitter discussion trends",
+          "centcom",
+          "forces",
+          "struck",
+          "another"
+        ],
+        "sourceName": "US Viral & X Policy Threads",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxZ1BKd28ydENJZGNQMHJVQmYtWEZzWUQ1QXEyeWI1S040NkM1VUlmcHRNSElCa0NWRFYwaW9lam5XYUo2SDVvbHhtWllwNENiUnRMN1hfZHA1ZlBo?oc=5",
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "ctr": 0,
+        "rpmUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EUS%20Pulse%3A%20CENTCOM%20forces%20struck%20another%20Iran%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "hasFallbackImage": true,
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EUS%20Pulse%3A%20CENTCOM%20forces%20struck%20another%20Iran%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
+      },
+      {
+        "id": "us-supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter",
+        "region": "us",
+        "slug": "supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter",
+        "title": "US Pulse: Supreme Court upholds execution of Nidal Hasan, Fort Hood...",
+        "summary": "Hasan and his legal team had filed an emergency request to halt the execution late Wednesday night.<br><br>",
+        "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4200x2472+0+0/resize/4200x2472!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F28%2F1f6a8b4644538917845b9c4a475b%2Fgettyimages-2298257785.jpg",
+        "perspectives": [
+          "Core brief: Hasan and his legal team had filed an emergency request to halt the execution late Wednesday night.<br><br>",
+          "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.",
+          "Stakeholder tension across U.S. federal, state, and local contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for US readers."
+        ],
+        "tags": [
+          "US public debate",
+          "policy & agenda analysis",
+          "supreme",
+          "court",
+          "upholds",
+          "execution"
+        ],
+        "sourceName": "NPR Politics",
+        "sourceUrl": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "ctr": 0,
+        "rpmUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4200x2472+0+0/resize/4200x2472!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F28%2F1f6a8b4644538917845b9c4a475b%2Fgettyimages-2298257785.jpg"
+      },
+      {
+        "id": "us-john-bolton-sentenced-to-6-months-in-prison-over-sharing-classif",
+        "region": "us",
+        "slug": "john-bolton-sentenced-to-6-months-in-prison-over-sharing-classif",
+        "title": "US Pulse: John Bolton sentenced to 6 months in prison over sharing...",
+        "summary": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president.",
+        "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2F18%2Fca75d01f4dbd92a24b149197226a%2Fgettyimages-2308240548.jpg",
+        "perspectives": [
+          "Core brief: Bolton was a former national security adviser to President Trump who later became a staunch critic of the president.",
+          "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.",
+          "Stakeholder tension across U.S. federal, state, and local contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for US readers."
+        ],
+        "tags": [
+          "US public debate",
+          "policy & agenda analysis",
+          "john",
+          "bolton",
+          "sentenced",
+          "months"
+        ],
+        "sourceName": "NPR Politics",
+        "sourceUrl": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "ctr": 0,
+        "rpmUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2F18%2Fca75d01f4dbd92a24b149197226a%2Fgettyimages-2308240548.jpg"
+      },
+      {
+        "id": "ca-why-russia-is-treating-a-crude-fake-burnham-macron-wiretap-as-th",
+        "region": "ca",
+        "slug": "why-russia-is-treating-a-crude-fake-burnham-macron-wiretap-as-th",
+        "title": "Canada Watch: Why Russia is treating a crude, fake Burnham-Macron...",
+        "summary": "Even though Russia's own pro-war bloggers admit a leaked call between U.K. and French leaders looks like a crude fake, the Kremlin is pushing it anyway to rattle...",
+        "perspectives": [
+          "Core brief: Even though Russia's own pro-war bloggers admit a leaked call between U.K. and French leaders looks like a crude fake, the Kremlin is pushing it anyway to rattle NATO and keep Europe away from the negotiating table, experts say.",
+          "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.",
+          "Stakeholder tension across Canadian federal, provincial, and municipal contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for CA readers."
+        ],
+        "tags": [
+          "Canada public debate",
+          "policy & agenda analysis",
+          "russia",
+          "treating",
+          "crude",
+          "fake"
+        ],
+        "sourceName": "CBC Top Stories",
+        "sourceUrl": "https://www.cbc.ca/news/world/fake-conversation-burnham-macron-russia-9.7448108?cmp=rss",
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "ctr": 0,
+        "rpmUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanada%20Watch%3A%20Why%20Russia%20is%20treating%20a%20crude%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "hasFallbackImage": true,
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanada%20Watch%3A%20Why%20Russia%20is%20treating%20a%20crude%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
+      },
+      {
+        "id": "ca-porter-pilots-vote-in-favour-of-striking-if-contract-talks-fail",
+        "region": "ca",
+        "slug": "porter-pilots-vote-in-favour-of-striking-if-contract-talks-fail",
+        "title": "Canada Watch: Porter pilots vote in favour of striking if contract...",
+        "summary": "The strike vote comes as Porter pilots try to negotiate their first-ever contract with the airline.",
+        "perspectives": [
+          "Core brief: The strike vote comes as Porter pilots try to negotiate their first-ever contract with the airline.",
+          "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.",
+          "Stakeholder tension across Canadian federal, provincial, and municipal contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for CA readers."
+        ],
+        "tags": [
+          "Canada public debate",
+          "policy & agenda analysis",
+          "porter",
+          "pilots",
+          "vote",
+          "favour"
+        ],
+        "sourceName": "CBC Top Stories",
+        "sourceUrl": "https://www.cbc.ca/news/business/porter-pilots-strike-vote-9.7448333?cmp=rss",
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "ctr": 0,
+        "rpmUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanada%20Watch%3A%20Porter%20pilots%20vote%20in%20favour%20o%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "hasFallbackImage": true,
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanada%20Watch%3A%20Porter%20pilots%20vote%20in%20favour%20o%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
+      },
+      {
+        "id": "ca-trump-adviser-turned-critic-john-bolton-gets-6-months-in-prison",
+        "region": "ca",
+        "slug": "trump-adviser-turned-critic-john-bolton-gets-6-months-in-prison",
+        "title": "Canada Watch: Trump adviser-turned-critic John Bolton gets 6 months...",
+        "summary": "John Bolton, a former national security adviser to Donald Trump who later became a persistent critic of the U.S. president, was sentenced to six months in...",
+        "perspectives": [
+          "Core brief: John Bolton, a former national security adviser to Donald Trump who later became a persistent critic of the U.S. president, was sentenced to six months in federal prison on Friday for illegally retaining classified information to prepare a memoir.",
+          "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.",
+          "Stakeholder tension across Canadian federal, provincial, and municipal contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for CA readers."
+        ],
+        "tags": [
+          "Canada public debate",
+          "policy & agenda analysis",
+          "trump",
+          "adviser",
+          "turned",
+          "critic"
+        ],
+        "sourceName": "CBC Top Stories",
+        "sourceUrl": "https://www.cbc.ca/news/world/us-bolton-sentencing-9.7447727?cmp=rss",
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "ctr": 0,
+        "rpmUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanada%20Watch%3A%20Trump%20adviser-turned-critic%20Jo%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "hasFallbackImage": true,
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanada%20Watch%3A%20Trump%20adviser-turned-critic%20Jo%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
+      },
+      {
+        "id": "us-fbi-interviews-former-usaid-officials-about-documents-newly-post",
+        "region": "us",
+        "slug": "fbi-interviews-former-usaid-officials-about-documents-newly-post",
+        "title": "US Pulse: FBI interviews former USAID officials about documents...",
+        "summary": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI...",
+        "perspectives": [
+          "Core brief: The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited.",
+          "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.",
+          "Stakeholder tension across U.S. federal, state, and local contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for US readers."
+        ],
+        "tags": [
+          "US public debate",
+          "policy & agenda analysis",
+          "interviews",
+          "former",
+          "usaid",
+          "officials"
+        ],
+        "sourceName": "NPR Politics",
+        "sourceUrl": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "ctr": 0,
+        "rpmUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+200/resize/3000x1688!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F95%2Fce%2Fec0dee0b4354ac832502bb0fb1f0%2Fgettyimages-1359725650.jpg",
+        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+200/resize/3000x1688!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F95%2Fce%2Fec0dee0b4354ac832502bb0fb1f0%2Fgettyimages-1359725650.jpg"
+      },
+      {
+        "id": "ca-indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f",
+        "region": "ca",
+        "slug": "indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f",
+        "title": "Canada Watch: India's Modi to visit Canada Dec. 11-12 as countries...",
+        "summary": "Indian Prime Minister Narendra Modi will visit Canada later this month as he and Prime Minister Mark Carney look to land a comprehensive trade deal with the goal...",
+        "perspectives": [
+          "Core brief: Indian Prime Minister Narendra Modi will visit Canada later this month as he and Prime Minister Mark Carney look to land a comprehensive trade deal with the goal of increasing two-way trade by $70 billion by 2030.",
+          "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.",
+          "Stakeholder tension across Canadian federal, provincial, and municipal contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for CA readers."
+        ],
+        "tags": [
+          "Canada public debate",
+          "policy & agenda analysis",
+          "india",
+          "modi",
+          "visit",
+          "countries"
+        ],
+        "sourceName": "CBC Politics",
+        "sourceUrl": "https://www.cbc.ca/news/politics/india-s-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-free-trade-deal-9.7448191?cmp=rss",
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "ctr": 0,
+        "rpmUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanada%20Watch%3A%20Indias%20Modi%20to%20visit%20Canada%20De%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "hasFallbackImage": true,
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanada%20Watch%3A%20Indias%20Modi%20to%20visit%20Canada%20De%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
+      },
+      {
+        "id": "ca-family-of-nhl-prospect-matthew-mayich-files-claim-notice-seeking",
+        "region": "ca",
+        "slug": "family-of-nhl-prospect-matthew-mayich-files-claim-notice-seeking",
+        "title": "Canada Watch: Family of NHL prospect Matthew Mayich files claim...",
+        "summary": "The U.S. law firm representing the family of Hamilton-born NHL prospect Matthew Mayich has signed a notice of claim against the Arizona university where he...",
+        "perspectives": [
+          "Core brief: The U.S. law firm representing the family of Hamilton-born NHL prospect Matthew Mayich has signed a notice of claim against the Arizona university where he collapsed during a workout. The notice is a precursor to litigation.",
+          "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.",
+          "Stakeholder tension across Canadian federal, provincial, and municipal contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for CA readers."
+        ],
+        "tags": [
+          "Canada public debate",
+          "policy & agenda analysis",
+          "family",
+          "prospect",
+          "matthew",
+          "mayich"
+        ],
+        "sourceName": "CBC Top Stories",
+        "sourceUrl": "https://www.cbc.ca/news/canada/hamilton/matthew-mayich-notice-of-claim-9.7448162?cmp=rss",
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "ctr": 0,
+        "rpmUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanada%20Watch%3A%20Family%20of%20NHL%20prospect%20Matthew%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "hasFallbackImage": true,
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanada%20Watch%3A%20Family%20of%20NHL%20prospect%20Matthew%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
+      },
+      {
+        "id": "ca-innu-child-services-report-makes-56-recommendations-calls-on-nl",
+        "region": "ca",
+        "slug": "innu-child-services-report-makes-56-recommendations-calls-on-nl",
+        "title": "Canada Watch: Innu child services report makes 56 recommendations —...",
+        "summary": "Ongoing Canadian discussion and debate around: Innu child services report makes 56 recommendations — calls on N.L., Canadian governments to apologize.",
+        "perspectives": [
+          "Core brief: Ongoing Canadian discussion and debate around: Innu child services report makes 56 recommendations — calls on N.L., Canadian governments to apologize.",
+          "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.",
+          "Stakeholder tension across Canadian federal, provincial, and municipal contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for CA readers."
+        ],
+        "tags": [
+          "Canada public debate",
+          "policy & agenda analysis",
+          "innu",
+          "child",
+          "services",
+          "report"
+        ],
+        "sourceName": "CBC Top Stories",
+        "sourceUrl": "https://www.cbc.ca/news/canada/newfoundland-labrador/innu-child-protection-inquiry-final-report-9.7447126?cmp=rss",
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "ctr": 0,
+        "rpmUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanada%20Watch%3A%20Innu%20child%20services%20report%20mak%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "hasFallbackImage": true,
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanada%20Watch%3A%20Innu%20child%20services%20report%20mak%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
+      },
+      {
+        "id": "ca-trumps-biggest-oil-deal-ever-with-venezuela-is-hitting-canadas-b",
+        "region": "ca",
+        "slug": "trumps-biggest-oil-deal-ever-with-venezuela-is-hitting-canadas-b",
+        "title": "Canada Watch: Trump’s ‘biggest oil deal’ ever with Venezuela is...",
+        "summary": "Ongoing Canadian discussion and debate around: Trump’s ‘biggest oil deal’ ever with Venezuela is hitting Canada’s bottom line.",
+        "perspectives": [
+          "Core brief: Ongoing Canadian discussion and debate around: Trump’s ‘biggest oil deal’ ever with Venezuela is hitting Canada’s bottom line.",
+          "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.",
+          "Stakeholder tension across Canadian federal, provincial, and municipal contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for CA readers."
+        ],
+        "tags": [
+          "Canada public debate",
+          "policy & agenda analysis",
+          "trump",
+          "biggest",
+          "deal",
+          "ever"
+        ],
+        "sourceName": "CBC Top Stories",
+        "sourceUrl": "https://www.cbc.ca/news/canada/calgary/trump-venezuela-united-states-jackie-forrest-arc-energy-9.7447209?cmp=rss",
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "ctr": 0,
+        "rpmUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanada%20Watch%3A%20Trump%E2%80%99s%20%E2%80%98biggest%20oil%20deal%E2%80%99%20eve%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "hasFallbackImage": true,
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanada%20Watch%3A%20Trump%E2%80%99s%20%E2%80%98biggest%20oil%20deal%E2%80%99%20eve%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
+      },
+      {
+        "id": "us-nvidia-controversy-complicates-us-china-relations",
+        "region": "us",
+        "slug": "nvidia-controversy-complicates-us-china-relations",
+        "title": "US Pulse: Nvidia controversy complicates US-China relations",
+        "summary": "US Pulse: Nvidia controversy complicates US-China relations — Key developments, policy impact, and why public debate is heating up right now.",
+        "perspectives": [
+          "Core brief: <a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOdG51Q2pzX2hxa0J1U29aZHFTNzI3d1U1ZTJrcjA0VG5iTkxrWDEyMEtKWDdBXy1XMWNkbDdGYW1CWUlxVEMyRWVhbThWc2RjaVl1WExlaGZMYzdkYjQ2VXp4WV93cG41ZGtVTVVGcFN5ZUgwdjRGUGN1U1ZYVG1pelRKdEZtTVd5c0dHcm9uUGlPSFNxMnhj?oc=5\"",
+          "Social & X/Twitter discourse angle: Online commentators and policy voices are actively contesting framing, accountability, and real-world impact.",
+          "Stakeholder tension across U.S. federal, state, and local contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for US readers."
+        ],
+        "tags": [
+          "US public debate",
+          "X/Twitter discussion trends",
+          "nvidia",
+          "controversy",
+          "complicates",
+          "china"
+        ],
+        "sourceName": "US X/Twitter Debate Wire",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdG51Q2pzX2hxa0J1U29aZHFTNzI3d1U1ZTJrcjA0VG5iTkxrWDEyMEtKWDdBXy1XMWNkbDdGYW1CWUlxVEMyRWVhbThWc2RjaVl1WExlaGZMYzdkYjQ2VXp4WV93cG41ZGtVTVVGcFN5ZUgwdjRGUGN1U1ZYVG1pelRKdEZtTVd5c0dHcm9uUGlPSFNxMnhj?oc=5",
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "ctr": 0,
+        "rpmUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EUS%20Pulse%3A%20Nvidia%20controversy%20complicates%20US-%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "hasFallbackImage": true,
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EUS%20Pulse%3A%20Nvidia%20controversy%20complicates%20US-%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
+      },
+      {
+        "id": "ca-canadians-want-more-cpp-money-invested-at-home-poll-finds",
+        "region": "ca",
+        "slug": "canadians-want-more-cpp-money-invested-at-home-poll-finds",
+        "title": "Canada Watch: Canadians want more CPP money invested at home, poll finds",
+        "summary": "Canada Watch: Canadians want more CPP money invested at home, poll finds — Key developments, policy impact, and why public debate is heating up right now.",
+        "perspectives": [
+          "Core context: <a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc0lDSlByaEhjbDY5MTZROFdISG10ZDZ2WWpjcW00TWFXVUZ5QVJHSVVENTVQM2FqOUljbjdqMDVYTFNYQnY4VW02aHFKYjhJektmcWxuMmd0b29lOUhqZ2VKZlFkbFV2LUhaWVFyUHBWSWk4b3NvYnRBR3hhQTFiUjlwbzNNNk9VcmFuaml1NnhhdFJWQlB3MXpYYW",
+          "Policy & economic lens: Stakeholders are weighing fiscal trade-offs, regulatory scope, and household cost impacts across Canadian federal and provincial jurisdictions.",
+          "Public debate angle: Supporters emphasize timely intervention and institutional accountability, while critics question implementation costs and unintended market effects.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for CA readers."
+        ],
+        "sourceName": "Canada Policy & Economy Wire",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc0lDSlByaEhjbDY5MTZROFdISG10ZDZ2WWpjcW00TWFXVUZ5QVJHSVVENTVQM2FqOUljbjdqMDVYTFNYQnY4VW02aHFKYjhJektmcWxuMmd0b29lOUhqZ2VKZlFkbFV2LUhaWVFyUHBWSWk4b3NvYnRBR3hhQTFiUjlwbzNNNk9VcmFuaml1NnhhdFJWQlB3MXpYYW4wMGh2SGpMLXVMUXc5R2JUaXZIWUlwcHQxLXg3?oc=5",
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "ctr": 0,
+        "rpmUsd": 0,
+        "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanada%20Watch%3A%20Canadians%20want%20more%20CPP%20money%20%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "hasFallbackImage": true,
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanada%20Watch%3A%20Canadians%20want%20more%20CPP%20money%20%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
+      },
+      {
+        "id": "ca-canadian-economy-adds-24000-jobs-in-november-after-three-months",
+        "region": "ca",
+        "slug": "canadian-economy-adds-24000-jobs-in-november-after-three-months",
+        "title": "Canada Watch: Canadian economy adds 24,000 jobs in November after...",
+        "summary": "Canada Watch: Canadian economy adds 24,000 jobs in November after... — Key developments, policy impact, and why public debate is heating up right now.",
+        "perspectives": [
+          "Core context: <a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNeV9pMldrdm0zSjdaS1pwbE5leDVxVWp2RURoaG9iU01XeWZ3SlloTVRBVWJBNHlZOHFjeXE4U21pWFV5djJyNVFBS28wYlF3TWNJVDhVTzJJcEhIYlVTQktOMm5uVFhZVzRCbzhVS0hZTnNUaHhzcG90Y2xJMmE5cmx3dFp3OW45LXJFS2Zpa3VxWmRkaWpXcG8xSU",
+          "Policy & economic lens: Stakeholders are weighing fiscal trade-offs, regulatory scope, and household cost impacts across Canadian federal and provincial jurisdictions.",
+          "Public debate angle: Supporters emphasize timely intervention and institutional accountability, while critics question implementation costs and unintended market effects.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for CA readers."
+        ],
+        "sourceName": "Canada Policy & Economy Wire",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeV9pMldrdm0zSjdaS1pwbE5leDVxVWp2RURoaG9iU01XeWZ3SlloTVRBVWJBNHlZOHFjeXE4U21pWFV5djJyNVFBS28wYlF3TWNJVDhVTzJJcEhIYlVTQktOMm5uVFhZVzRCbzhVS0hZTnNUaHhzcG90Y2xJMmE5cmx3dFp3OW45LXJFS2Zpa3VxWmRkaWpXcG8xSU1oSWZkYVM5SU9oVFdPYl9E?oc=5",
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "ctr": 0,
+        "rpmUsd": 0,
+        "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanada%20Watch%3A%20Canadian%20economy%20adds%2024%2C000%20j%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "hasFallbackImage": true,
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanada%20Watch%3A%20Canadian%20economy%20adds%2024%2C000%20j%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
+      },
+      {
+        "id": "ca-prime-minister-carney-launches-net-zero-action-agenda-to-cut-emi",
+        "region": "ca",
+        "slug": "prime-minister-carney-launches-net-zero-action-agenda-to-cut-emi",
+        "title": "Canada Watch: Prime Minister Carney launches Net-Zero Action Agenda...",
+        "summary": "Prime Minister Carney launches Net-Zero Action Agenda to cut... — Key developments, policy impact, and why public debate is heating up right now.",
+        "perspectives": [
+          "Core context: <a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNTWtRM28xX3Q1V3IzMkhoOXVZbEo3Y1hPblBrNkNCblN0M015V2lUd1UyVWVPUVBqNFh1SVNxeW5ReTk1ZS1fd2ZDcTVZVG0ya2FVc2hNNHRsNU1aTnMtTkk3aGNPaVU4RmVMelI1QU5SVWpPaHpoYl9UWUQ3QVgzS1FSQ09mMEFpbk5OSHZUbERmbFV1Ul9BVkVYQk",
+          "Policy & economic lens: Stakeholders are weighing fiscal trade-offs, regulatory scope, and household cost impacts across Canadian federal and provincial jurisdictions.",
+          "Public debate angle: Supporters emphasize timely intervention and institutional accountability, while critics question implementation costs and unintended market effects.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for CA readers."
+        ],
+        "sourceName": "Canada Policy & Economy Wire",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTWtRM28xX3Q1V3IzMkhoOXVZbEo3Y1hPblBrNkNCblN0M015V2lUd1UyVWVPUVBqNFh1SVNxeW5ReTk1ZS1fd2ZDcTVZVG0ya2FVc2hNNHRsNU1aTnMtTkk3aGNPaVU4RmVMelI1QU5SVWpPaHpoYl9UWUQ3QVgzS1FSQ09mMEFpbk5OSHZUbERmbFV1Ul9BVkVYQkhHMmNFNjI1Z25qRm9yaVMwS1RsTGprVmZSRG5RRzNaUEtB?oc=5",
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "ctr": 0,
+        "rpmUsd": 0,
+        "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanada%20Watch%3A%20Prime%20Minister%20Carney%20launches%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "hasFallbackImage": true,
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanada%20Watch%3A%20Prime%20Minister%20Carney%20launches%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
+      },
+      {
+        "id": "us-senators-subpoena-nvidias-board-and-the-gulf-war-could-expand-af",
+        "region": "us",
+        "slug": "senators-subpoena-nvidias-board-and-the-gulf-war-could-expand-af",
+        "title": "US Pulse: Senators subpoena Nvidia's board. And, the Gulf war could...",
+        "summary": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand...",
+        "perspectives": [
+          "Core context: Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
+          "Policy & economic lens: Stakeholders are weighing fiscal trade-offs, regulatory scope, and household cost impacts across U.S. federal and state jurisdictions.",
+          "Public debate angle: Supporters emphasize timely intervention and institutional accountability, while critics question implementation costs and unintended market effects.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for US readers."
+        ],
+        "sourceName": "NPR Politics",
+        "sourceUrl": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "ctr": 0,
+        "rpmUsd": 0,
+        "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EUS%20Pulse%3A%20Senators%20subpoena%20Nvidias%20board.%20A%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "hasFallbackImage": true,
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EUS%20Pulse%3A%20Senators%20subpoena%20Nvidias%20board.%20A%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
+      },
+      {
+        "id": "us-sen-van-hollen-on-nvidia-scandal-howard-lutnick-is-right-at-the",
+        "region": "us",
+        "slug": "sen-van-hollen-on-nvidia-scandal-howard-lutnick-is-right-at-the",
+        "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the...",
+        "summary": "Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and \"did nothing about it.\"",
+        "perspectives": [
+          "Core context: Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and \"did nothing about it.\"",
+          "Policy & economic lens: Stakeholders are weighing fiscal trade-offs, regulatory scope, and household cost impacts across U.S. federal and state jurisdictions.",
+          "Public debate angle: Supporters emphasize timely intervention and institutional accountability, while critics question implementation costs and unintended market effects.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for US readers."
+        ],
+        "sourceName": "NPR Politics",
+        "sourceUrl": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "ctr": 0,
+        "rpmUsd": 0,
+        "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5112x3408+0+0/resize/5112x3408!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2F3e%2Fc5ae29784fd88e6c4a8b2e226241%2Fgettyimages-2307454220.jpg",
+        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5112x3408+0+0/resize/5112x3408!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2F3e%2Fc5ae29784fd88e6c4a8b2e226241%2Fgettyimages-2307454220.jpg"
+      },
+      {
+        "id": "us-east-potomacs-future-is-unclear-golfers-keep-showing-up-with-tee",
+        "region": "us",
+        "slug": "east-potomacs-future-is-unclear-golfers-keep-showing-up-with-tee",
+        "title": "US Pulse: East Potomac's future is unclear. Golfers keep showing up,...",
+        "summary": "East Potomac Park in D.C. is open under a judge's order, but without a golf course operator. Residents have stepped in to collect trash alongside other efforts...",
+        "perspectives": [
+          "Core context: East Potomac Park in D.C. is open under a judge's order, but without a golf course operator. Residents have stepped in to collect trash alongside other efforts to save the beloved park.",
+          "Policy & economic lens: Stakeholders are weighing fiscal trade-offs, regulatory scope, and household cost impacts across U.S. federal and state jurisdictions.",
+          "Public debate angle: Supporters emphasize timely intervention and institutional accountability, while critics question implementation costs and unintended market effects.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for US readers."
+        ],
+        "sourceName": "NPR Politics",
+        "sourceUrl": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "ctr": 0,
+        "rpmUsd": 0,
+        "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5834x3889+0+0/resize/5834x3889!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F96%2F7a%2F896f9686459d9efc335c68c08ed8%2F20261110-cvh-30203.jpg",
+        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5834x3889+0+0/resize/5834x3889!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F96%2F7a%2F896f9686459d9efc335c68c08ed8%2F20261110-cvh-30203.jpg"
+      },
+      {
+        "id": "us-housing-affordability",
+        "region": "us",
+        "slug": "housing-affordability-debate",
+        "title": "Is U.S. Housing Affordability a Supply or Rate Problem?",
+        "summary": "Key arguments on zoning reform, mortgage rates, institutional buyers, and local wage growth across major U.S. metros.",
+        "perspectives": [
+          "Supply side: Restrictive local zoning and permitting delays keep new inventory below household formation.",
+          "Financing & demand side: Elevated borrowing costs and investor competition lock out first-time buyers.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for US readers."
+        ],
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "ctr": 0,
+        "rpmUsd": 0,
+        "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EIs%20U.S.%20Housing%20Affordability%20a%20Supply%20or%20Ra%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "hasFallbackImage": true,
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EIs%20U.S.%20Housing%20Affordability%20a%20Supply%20or%20Ra%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
+      },
+      {
+        "id": "ca-healthcare-wait-times",
+        "region": "ca",
+        "slug": "healthcare-wait-times-reform",
+        "title": "How Should Canada Address ER and Specialist Wait Times?",
+        "summary": "Ongoing public debate over provincial funding, primary care access, nurse/physician retention, and private delivery options.",
+        "perspectives": [
+          "Public expansion: Increasing hospital capacity, family health teams, and retention incentives within public medicare.",
+          "Mixed delivery: Leveraging regulated private clinics to clear diagnostic and surgical backlogs faster.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for CA readers."
+        ],
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "ctr": 0,
+        "rpmUsd": 0,
+        "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EHow%20Should%20Canada%20Address%20ER%20and%20Specialist%20%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "hasFallbackImage": true,
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EHow%20Should%20Canada%20Address%20ER%20and%20Specialist%20%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
+      },
+      {
+        "id": "us-energy-grid-ai-2026-12-04",
+        "region": "us",
+        "slug": "data-center-power-grid-debate",
+        "title": "US Pulse: Data Center Power Demand vs. Local Utility Costs in the U.S.",
+        "summary": "Debate over high-load AI/cloud data centers, transmission upgrades, and residential electricity rate impacts.",
+        "perspectives": [
+          "Grid & ratepayer protection: Requiring dedicated generation or separate tariffs so local households do not subsidize peak loads.",
+          "Economic & grid modernization: Using large steady loads to anchor new transmission and clean baseload investments.",
+          "Refresh note (2026-12-04): Updated search angle and debate framing for US readers."
+        ],
+        "views": 0,
+        "clicks": 0,
+        "adRevenueUsd": 0,
+        "updatedAt": "2026-12-04T23:27:56.482Z",
+        "ctr": 0,
+        "rpmUsd": 0,
+        "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EUS%20Pulse%3A%20Data%20Center%20Power%20Demand%20vs.%20Local%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "hasFallbackImage": true,
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EUS%20Pulse%3A%20Data%20Center%20Power%20Demand%20vs.%20Local%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
+      }
+    ],
+    "summary": {
+      "totalTopics": 24,
+      "totalViews": 0,
+      "totalClicks": 0,
+      "totalAdRevenueUsd": 0,
+      "avgCtr": 0
+    },
+    "sitePurpose": {
+      "model": "ad-monetization",
+      "goal": "Maximize views, clicks, CTR, and ad revenue"
+    },
+    "design": {
+      "theme": "high-contrast-wire",
+      "font": "serif-authority"
+    },
+    "prevSnap": {
+      "views": 0,
+      "clicks": 0,
+      "rev": 0
+    },
+    "adPolicy": "balanced",
+    "adReview": "Reklam yorumu (1 slot): Dengeli mod. Öncelik trafik ve okunma süresi; reklamları artırmadan mevcut yerleşimi koruyun (puan 75/100).",
+    "seoActions": [
+      "SEO dengesi: Reklam yuvasinin trafik ve okunabilirligi bozmayacagi dengeli mod secildi."
+    ],
+    "mediaAudit": {
+      "missingMedia": 0,
+      "totalChecked": 24
+    },
+    "growthRules": [],
+    "layoutProfile": "high-ctr-grid",
+    "layoutProfileReason": "Yuksek CTR gorsel-metin grid iskeleti (eksik gorsel orani: 0%, skor: 75)."
+  }
+}
