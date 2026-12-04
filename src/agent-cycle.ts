@@ -155,6 +155,142 @@ async function main() {
   };
   state.lastRun = now;
 
+interface SelfCritiqueResult {
+  score: number;
+  verdict: string;
+  actions: string[];
+}
+
+function runSelfCritique(state: AgentState): SelfCritiqueResult {
+  const topics = state.topics || [];
+  const total = topics.length;
+  const totalViews = state.summary?.totalViews ?? 0;
+  const totalClicks = state.summary?.totalClicks ?? 0;
+  const avgCtr = state.summary?.avgCtr ?? 0;
+
+  const usCount = topics.filter((t) => t.region === "us").length;
+  const caCount = topics.filter((t) => t.region === "ca").length;
+  const missingImageCount = topics.filter((t) => !t.imageUrl || !t.imageUrl.trim()).length;
+  const shortSummaryCount = topics.filter((t) => (t.summary || "").trim().length < 90).length;
+  const thinPerspectivesCount = topics.filter((t) => (t.perspectives || []).length < 2).length;
+
+  let score = 100;
+  const actions: string[] = [];
+
+  if (total === 0) {
+    score -= 40;
+    actions.push("Konsept/Besleme Alarmi: Yayinda hic konu yok; kaynak beslemeleri ve filtre kurallari acilen incelenmeli.");
+  }
+
+  if (totalViews === 0 || totalClicks === 0) {
+    score -= 25;
+    actions.push("Trafik & Konsept Sorgusu: Gelen ziyaretci veya tiklama yok/cok dusuk; mevcut format yeterli ilgiyi cekmiyor. Arama niyetine uygun daha keskin basliklar, guncel tartisma acilari ve yeni SEO/konsept denemeleri yapilmali.");
+  } else if (avgCtr < 2) {
+    score -= 15;
+    actions.push(`SEO & Baslik Iyilestirme: Ortalama CTR %${avgCtr} seviyesinde; meta/baslik vaadini ve ilk paragraf kancasini guclendirerek arama/liste tiklanabilirligini artirmali.`);
+  }
+
+  if (total > 0 && Math.abs(usCount - caCount) > Math.max(3, Math.floor(total * 0.35))) {
+    score -= 10;
+    const weakerRegion = usCount < caCount ? "US (ABD)" : "CA (Kanada)";
+    actions.push(`Bolge Dengesi: ${weakerRegion} kapsami geride kaldi; bir sonraki dongude bu bolgenin yuksek ilgi ceken gundemlerine agirlik verilmeli.`);
+  }
+
+  if (missingImageCount > 0) {
+    score -= Math.min(15, missingImageCount * 2);
+    actions.push(`Gorsel Kalitesi: ${missingImageCount} konuda dogrudan kaynak gorseli eksik; gorsel yakalama ve kart sunum tutarliligi gelistirilmeli.`);
+  }
+
+  if (shortSummaryCount > 0 || thinPerspectivesCount > 0) {
+    score -= 10;
+    actions.push(`Icerik Derinligi: ${shortSummaryCount} kisa ozet ve ${thinPerspectivesCount} zayif perspektif listesi var; karsit gorus ve politika etkisi detaylari derinlestirilmeli.`);
+  }
+
+  score = Math.max(15, Math.min(100, score));
+
+  if (actions.length === 0) {
+    actions.push("Citayi Yukari Tasi: Mevcut kalite ve etkilesim dengesi iyi; yeni yuksek potansiyelli alt-konseptler ve uzun kuyruk SEO anahtar kelimeleri test edilmeli.");
+  }
+
+  const verdict =
+    score >= 80
+      ? "Iyi ama gelisime acik: Mevcut duzen calisiyor, daha fazla organik buyume icin yeni acilar denenmeli."
+      : score >= 55
+      ? "Kendini begenmeyen mod: Eksik ve zayif noktalar var; SEO, baslik ve icerik kalitesinde degisime gidilmeli."
+      : "Kritik revizyon gerekli: Ziyaretci/icerik performansinda belirgin acik var; konsept ve SEO stratejisi yeniden kurgulanmali.";
+
+  return { score, verdict, actions };
+}
+
+  const critique = runSelfCritique(state);
+interface SelfCritiqueResult {
+  score: number;
+  verdict: string;
+  actions: string[];
+}
+
+function runSelfCritique(state: AgentState): SelfCritiqueResult {
+  const topics = state.topics || [];
+  const total = topics.length;
+  const totalViews = state.summary?.totalViews ?? 0;
+  const totalClicks = state.summary?.totalClicks ?? 0;
+  const avgCtr = state.summary?.avgCtr ?? 0;
+
+  const usCount = topics.filter((t) => t.region === "us").length;
+  const caCount = topics.filter((t) => t.region === "ca").length;
+  const missingImageCount = topics.filter((t) => !t.imageUrl || !t.imageUrl.trim()).length;
+  const shortSummaryCount = topics.filter((t) => (t.summary || "").trim().length < 90).length;
+  const thinPerspectivesCount = topics.filter((t) => (t.perspectives || []).length < 2).length;
+
+  let score = 100;
+  const actions: string[] = [];
+
+  if (total === 0) {
+    score -= 40;
+    actions.push("Konsept/Besleme Alarmi: Yayinda hic konu yok; kaynak beslemeleri ve filtre kurallari acilen incelenmeli.");
+  }
+
+  if (totalViews === 0 || totalClicks === 0) {
+    score -= 25;
+    actions.push("Trafik & Konsept Sorgusu: Gelen ziyaretci veya tiklama yok/cok dusuk; mevcut format yeterli ilgiyi cekmiyor. Arama niyetine uygun daha keskin basliklar, guncel tartisma acilari ve yeni SEO/konsept denemeleri yapilmali.");
+  } else if (avgCtr < 2) {
+    score -= 15;
+    actions.push(`SEO & Baslik Iyilestirme: Ortalama CTR %${avgCtr} seviyesinde; meta/baslik vaadini ve ilk paragraf kancasini guclendirerek arama/liste tiklanabilirligini artirmali.`);
+  }
+
+  if (total > 0 && Math.abs(usCount - caCount) > Math.max(3, Math.floor(total * 0.35))) {
+    score -= 10;
+    const weakerRegion = usCount < caCount ? "US (ABD)" : "CA (Kanada)";
+    actions.push(`Bolge Dengesi: ${weakerRegion} kapsami geride kaldi; bir sonraki dongude bu bolgenin yuksek ilgi ceken gundemlerine agirlik verilmeli.`);
+  }
+
+  if (missingImageCount > 0) {
+    score -= Math.min(15, missingImageCount * 2);
+    actions.push(`Gorsel Kalitesi: ${missingImageCount} konuda dogrudan kaynak gorseli eksik; gorsel yakalama ve kart sunum tutarliligi gelistirilmeli.`);
+  }
+
+  if (shortSummaryCount > 0 || thinPerspectivesCount > 0) {
+    score -= 10;
+    actions.push(`Icerik Derinligi: ${shortSummaryCount} kisa ozet ve ${thinPerspectivesCount} zayif perspektif listesi var; karsit gorus ve politika etkisi detaylari derinlestirilmeli.`);
+  }
+
+  score = Math.max(15, Math.min(100, score));
+
+  if (actions.length === 0) {
+    actions.push("Citayi Yukari Tasi: Mevcut kalite ve etkilesim dengesi iyi; yeni yuksek potansiyelli alt-konseptler ve uzun kuyruk SEO anahtar kelimeleri test edilmeli.");
+  }
+
+  const verdict =
+    score >= 80
+      ? "Iyi ama gelisime acik: Mevcut duzen calisiyor, daha fazla organik buyume icin yeni acilar denenmeli."
+      : score >= 55
+      ? "Kendini begenmeyen mod: Eksik ve zayif noktalar var; SEO, baslik ve icerik kalitesinde degisime gidilmeli."
+      : "Kritik revizyon gerekli: Ziyaretci/icerik performansinda belirgin acik var; konsept ve SEO stratejisi yeniden kurgulanmali.";
+
+  return { score, verdict, actions };
+}
+
+  const critique = runSelfCritique(state);
   fs.writeFileSync(DATA_PATH, JSON.stringify(state, null, 2), "utf8");
   const tgToken = process.env.TELEGRAM_BOT_TOKEN?.trim();
   const tgChatId = process.env.TELEGRAM_CHAT_ID?.trim();
