@@ -239,8 +239,7 @@ function resolveDesignAttrs(state: any): string {
   return `data-theme="${t}" data-font="${f}"`;
 }
 
-function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[], state?: any): string {
-  const designAttrs = resolveDesignAttrs(state);
+function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[], state?: any): string {
   const regionLabel = topic.region === "us" ? "United States" : "Canada";
   const canonicalUrl = `${baseUrl}/${topic.region}/${topic.slug}/`;
   const listItems = topic.perspectives
@@ -262,7 +261,7 @@ function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[], 
     : "";
 
   return `<!doctype html>
-<html ${typeof designAttrs !== "undefined" ? designAttrs : "data-theme=\"editorial-light\" data-font=\"sans-clean\""} lang="en">
+<html ${typeof designAttrs !== "undefined" ? designAttrs : (typeof state !== "undefined" ? resolveDesignAttrs(state) : "data-theme=\"editorial-light\" data-font=\"sans-clean\"")} lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -350,6 +349,7 @@ function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[], 
 }
 
 function renderIndexPage(topics: Topic[], baseUrl: string, activeRegion?: "us" | "ca"): string {
+  const designAttrs = resolveDesignAttrs(topics);
   const pageTitle = activeRegion === "us"
     ? "United States Debate & Agenda Briefs"
     : activeRegion === "ca"
@@ -382,7 +382,7 @@ function renderIndexPage(topics: Topic[], baseUrl: string, activeRegion?: "us" |
     .join("\n");
 
   return `<!doctype html>
-<html ${typeof designAttrs !== "undefined" ? designAttrs : "data-theme=\"editorial-light\" data-font=\"sans-clean\""} lang="en">
+<html ${typeof designAttrs !== "undefined" ? designAttrs : (typeof state !== "undefined" ? resolveDesignAttrs(state) : "data-theme=\"editorial-light\" data-font=\"sans-clean\"")} lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
