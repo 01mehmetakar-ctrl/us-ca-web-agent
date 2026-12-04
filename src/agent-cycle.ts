@@ -61,6 +61,37 @@ function readMetrics(): MetricsFile {
   return JSON.parse(fs.readFileSync(METRICS_PATH, "utf8"));
 }
 
+function applySeoAutoOptimization(state: any, critique: any): string[] {
+  const applied: string[] = [];
+  const score = Number(critique?.score ?? 60);
+  if (score < 70) {
+    state.adPolicy = "reduced";
+    applied.push("SEO korumasi: Skor dusuk oldugu icin reklam yogunlugu otomatik kisildi (reduced).");
+  } else if (score < 85) {
+    state.adPolicy = "balanced";
+    applied.push("SEO dengesi: Reklam yuvasinin trafik ve okunabilirligi bozmayacagi dengeli mod secildi.");
+  } else {
+    state.adPolicy = "expanded";
+    applied.push("SEO genisleme: Yuksek kalite skorunda kontrollu reklam genisletmesi aktif.");
+  }
+  const items = Array.isArray(state?.topics) ? state.topics : Array.isArray(state?.articles) ? state.articles : [];
+  let trimmedTitles = 0;
+  for (const item of items) {
+    if (item && typeof item.title === "string" && item.title.length > 72) {
+      item.title = item.title.slice(0, 69).replace(/\s+\S*$/, "").trim() + "...";
+      trimmedTitles++;
+    }
+    if (item && typeof item.summary === "string" && item.summary.length > 165) {
+      item.summary = item.summary.slice(0, 162).replace(/\s+\S*$/, "").trim() + "...";
+    }
+  }
+  if (trimmedTitles > 0) {
+    applied.push(`SEO baslik optimizasyonu: ${trimmedTitles} baslik arama snippet uzunluguna cekildi.`);
+  }
+  state.seoActions = applied;
+  return applied;
+}
+
 async function main() {
   const now = new Date().toISOString();
   const state: AgentState = JSON.parse(fs.readFileSync(DATA_PATH, "utf8"));
@@ -199,7 +230,7 @@ function applySelfTreatment(state: AgentState, critique: SelfCritiqueResult): nu
 
 const THEMES = ["editorial-light", "high-contrast-wire", "dark-pulse"];
 const FONTS = ["sans-clean", "serif-authority", "condensed-impact"];
-function runGrowthEngine(st, cr) {
+function runGrowthEngine(st: any, cr: any) {
   if (!st.sitePurpose) st.sitePurpose = { model: "ad-monetization", goal: "Maximize views, clicks, CTR, and ad revenue" };
   if (!st.design) st.design = { theme: "editorial-light", font: "sans-clean" };
   if (!st.prevSnap) st.prevSnap = { views: Number(st.summary?.totalViews || 0), clicks: Number(st.summary?.totalClicks || 0), rev: Number(st.summary?.totalAdRevenueUsd || 0) };
@@ -282,7 +313,32 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
   return { score, verdict, actions };
 }
 
+  function buildAdCritique(state: any, critique: any): { policy: "reduced" | "balanced" | "expanded"; review: string } {
+  const activeSlots = Array.isArray(state?.adSlots) ? state.adSlots.length : 1;
+  const score = Number(critique?.score ?? 60);
+  if (score < 70) {
+    return {
+      policy: "reduced",
+      review: `Reklam yorumu (${activeSlots} slot): Reklamları kısın, çok fazla/baskın olabilir. Amacımız ne olursa olsun önce trafik çekmek ve kullanıcıyı sayfada tutmak; puan ${score}/100 iken reklamı minimumda tutun.`
+    };
+  }
+  if (score < 85) {
+    return {
+      policy: "balanced",
+      review: `Reklam yorumu (${activeSlots} slot): Dengeli mod. Öncelik trafik ve okunma süresi; reklamları artırmadan mevcut yerleşimi koruyun (puan ${score}/100).`
+    };
+  }
+  return {
+    policy: "expanded",
+    review: `Reklam yorumu (${activeSlots} slot): Trafik ve kalite eşiği güçlü (${score}/100); ana trafik hedefini bozmadan kademeli reklam genişletmesi değerlendirilebilir.`
+  };
+}
   const critique = runSelfCritique(state);
+  const adCritique = buildAdCritique(state, critique);
+  (state as any).adPolicy = adCritique.policy;
+  (state as any).adReview = adCritique.review;
+  const seoApplied = applySeoAutoOptimization(state, critique);
+  console.log("SEO_AUTO:", seoApplied.join(" | "));
   const growthLogs = runGrowthEngine(state, critique);
   const healedCount = applySelfTreatment(state, critique);
   fs.writeFileSync(DATA_PATH, JSON.stringify(state, null, 2), "utf8");
@@ -298,7 +354,9 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
         `Views: ${state.summary.totalViews} | Clicks: ${state.summary.totalClicks} | CTR: ${state.summary.avgCtr}%`,
         `Revenue: $${state.summary.totalAdRevenueUsd}`,
         `Self-Critique Score: ${critique.score}/100`,
-        `Verdict: ${critique.verdict}`
+        `Verdict: ${critique.verdict}`,
+        adCritique.review,
+        adCritique.review
       ];
       const actionList = Array.isArray(critique.actions)
         ? critique.actions
