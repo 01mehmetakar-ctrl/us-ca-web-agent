@@ -161,6 +161,42 @@ interface SelfCritiqueResult {
   actions: string[];
 }
 
+function applySelfTreatment(state: AgentState, critique: SelfCritiqueResult): number {
+  let healed = 0;
+  const needsViralBoost = (state.summary.totalViews || 0) === 0 || (state.summary.avgCtr || 0) < 1 || critique.score < 75;
+
+  for (const t of state.topics) {
+    let changed = false;
+    const rawTitle = (t.title || "").replace(/\s+/g, " ").trim();
+    if (needsViralBoost && rawTitle && !/[?!:]/.test(rawTitle) && rawTitle.length < 78) {
+      const tag = (t.region || "us").toUpperCase() === "CA" ? "Canada Watch" : "US Pulse";
+      t.title = `${tag}: ${rawTitle}`;
+      changed = true;
+    }
+
+    const rawSummary = (t.summary || "").replace(/\s+/g, " ").trim();
+    if ((!rawSummary || rawSummary.length < 60) && rawTitle) {
+      t.summary = `${rawTitle} — Key developments, policy impact, and why public debate is heating up right now.`;
+      changed = true;
+    }
+
+    if (!Array.isArray(t.perspectives) || t.perspectives.length === 0) {
+      t.perspectives = [
+        "Supporters point to immediate policy momentum and practical outcomes.",
+        "Critics warn about cost, implementation risks, and longer-term trade-offs."
+      ];
+      changed = true;
+    }
+
+    if (changed) {
+      t.updatedAt = new Date().toISOString();
+      healed++;
+    }
+  }
+
+  return healed;
+}
+
 function runSelfCritique(state: AgentState): SelfCritiqueResult {
   const topics = state.topics || [];
   const total = topics.length;
@@ -223,6 +259,7 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
 }
 
   const critique = runSelfCritique(state);
+  const healedCount = applySelfTreatment(state, critique);
   fs.writeFileSync(DATA_PATH, JSON.stringify(state, null, 2), "utf8");
   const tgToken = process.env.TELEGRAM_BOT_TOKEN?.trim();
   const tgChatId = process.env.TELEGRAM_CHAT_ID?.trim();
