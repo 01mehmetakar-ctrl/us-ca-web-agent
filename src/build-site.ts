@@ -447,7 +447,16 @@ ${urls.map((u) => `  <url><loc>${u}</loc></url>`).join("\n")}
   const robotsTxt = `User-agent: *\nAllow: /\nSitemap: ${BASE_URL}/sitemap.xml\n`;
   fs.writeFileSync(path.join(PUBLIC_DIR, "robots.txt"), robotsTxt, "utf8");
 
-  function writeFeedAndOutreachPack(topics: Topic[]) {
+  function fitByWord(text: string, maxLen: number): string {
+  const clean = sanitizePlainText(text).replace(/\s+/g, " ").trim();
+  if (!clean || clean.length <= maxLen) return clean;
+  const slice = clean.slice(0, maxLen);
+  const lastSpace = slice.lastIndexOf(" ");
+  const cut = lastSpace > 25 ? slice.slice(0, lastSpace) : slice;
+  return cut.replace(/[,;:\-]+$/, "").trim() + "...";
+}
+
+function writeFeedAndOutreachPack(topics: Topic[]) {
   const sorted = [...topics].sort((a, b) => (b.updatedAt || "").localeCompare(a.updatedAt || ""));
   const topForOutreach = sorted.slice(0, 6);
 
@@ -492,12 +501,18 @@ ${urls.map((u) => `  <url><loc>${u}</loc></url>`).join("\n")}
   topForOutreach.forEach((t, idx) => {
     const url = `${BASE_URL}/topics/${t.slug}.html`;
     const regionTag = (t.region || "us").toUpperCase();
-    const cleanTitle = sanitizePlainText(t.title);
-    const cleanSummary = sanitizePlainText(t.summary).slice(0, 220);
+    const rawTitle = sanitizePlainText(t.title).replace(/^(US Pulse|Canada Watch):\s*/i, "").trim();
+    const cleanTitle = fitByWord(rawTitle, 95);
+    const cleanSummary = fitByWord(t.summary || "", 210);
+    const hookLine = `What is your take on "${fitByWord(cleanTitle, 65)}"?`;
+    const shareLine = `${cleanTitle} — ${url}`;
+
     outreachLines.push(`${idx + 1}. [${regionTag}] ${cleanTitle}`);
-    if (cleanSummary) {
+    if (cleanSummary && cleanSummary.toLowerCase() !== cleanTitle.toLowerCase()) {
       outreachLines.push(`   Brief: ${cleanSummary}`);
     }
+    outreachLines.push(`   Hook: ${hookLine}`);
+    outreachLines.push(`   Share: ${shareLine}`);
     outreachLines.push(`   Link: ${url}`);
     outreachLines.push("");
   });
