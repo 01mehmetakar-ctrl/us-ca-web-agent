@@ -5,6 +5,10 @@ function renderGrowthCss(state?: any): string {
   }
   const th = s?.design?.theme || "editorial-light";
   const adPol = s?.adPolicy || "reduced";
+  const lp = s?.layoutProfile || "fast-scan-digest";
+  const layoutCss = lp === "high-ctr-grid"
+    ? ".topic-card,.card,.news-card{border-radius:12px;padding:1rem 1.15rem;gap:.65rem}.topic-card h2,.card h2,.news-card h2{font-size:1.12rem;line-height:1.32;font-weight:700}"
+    : ".topic-card,.card,.news-card{border-radius:8px;padding:.85rem 1rem;gap:.45rem}.topic-card h2,.card h2,.news-card h2{font-size:1.06rem;line-height:1.3;font-weight:700}.topic-card img,.card img,.news-card img{max-height:180px;object-fit:cover}";
   const adCss = adPol === "reduced" ? ".agent-ad-slot{opacity:.52!important;padding:.45rem .75rem!important;margin:.6rem 0!important;font-size:.78rem!important}" : adPol === "balanced" ? ".agent-ad-slot{opacity:.85!important}" : ".agent-ad-slot{opacity:1!important}";
   const fn = s?.design?.font || "sans-clean";
   const ff = fn === "serif-authority" ? "Georgia, serif" : fn === "condensed-impact" ? "Impact, sans-serif" : "Inter, system-ui, sans-serif";
@@ -13,7 +17,7 @@ function renderGrowthCss(state?: any): string {
     : th === "high-contrast-wire"
     ? { bg: "#f8fafc", card: "#ffffff", tx: "#090d16", mu: "#334155", ab: "#fef9c3", abd: "#ca8a04" }
     : { bg: "#f1f5f9", card: "#ffffff", tx: "#0f172a", mu: "#475569", ab: "#f8fafc", abd: "#cbd5e1" };
-  return `<style id="growth-css" data-theme="${th}" data-font="${fn}">body{background:${pal.bg}!important;color:${pal.tx}!important;font-family:${ff}!important}.card,.article,.mini-card{background:${pal.card}!important}.card-title,h1,h2{color:${pal.tx}!important}.card-summary,.lead,.card-meta,.meta{color:${pal.mu}!important}.agent-ad-slot{margin:1rem 0;padding:.75rem 1rem;border:1px dashed ${pal.abd};border-radius:12px;background:${pal.ab};text-align:center;font-size:.85rem}${adCss}</style>`;
+  return `<style id="growth-css" data-theme="${th}" data-font="${fn}">body{background:${pal.bg}!important;color:${pal.tx}!important;font-family:${ff}!important}.card,.article,.mini-card{background:${pal.card}!important}.card-title,h1,h2{color:${pal.tx}!important}.card-summary,.lead,.card-meta,.meta{color:${pal.mu}!important}.agent-ad-slot{margin:1rem 0;padding:.75rem 1rem;border:1px dashed ${pal.abd};border-radius:12px;background:${pal.ab};text-align:center;font-size:.85rem}${adCss}${layoutCss}</style>`;
 }
 
 ﻿import fs from "node:fs";

@@ -112,6 +112,20 @@ function applyMediaAndTrafficRules(state: any, critique: any): string[] {
   return notes;
 }
 
+function applyHighTrafficLayoutProfile(state: any, critique: any): string {
+  const items = Array.isArray(state?.topics) ? state.topics : Array.isArray(state?.articles) ? state.articles : [];
+  const total = items.length || 1;
+  const missing = Number(state?.mediaAudit?.missingMedia ?? items.filter((i: any) => !(i?.image || i?.imageUrl || i?.mediaUrl || i?.thumbnail)).length);
+  const missingRatio = missing / total;
+  const score = Number(critique?.score ?? 60);
+  const profile = (missingRatio >= 0.5 || score < 75) ? "fast-scan-digest" : "high-ctr-grid";
+  state.layoutProfile = profile;
+  state.layoutProfileReason = profile === "fast-scan-digest"
+    ? `Yuksek trafikli hizli tarama iskeleti (eksik gorsel orani: ${(missingRatio * 100).toFixed(0)}%, skor: ${score}).`
+    : `Yuksek CTR gorsel-metin grid iskeleti (eksik gorsel orani: ${(missingRatio * 100).toFixed(0)}%, skor: ${score}).`;
+  return profile;
+}
+
 async function main() {
   const now = new Date().toISOString();
   const state: AgentState = JSON.parse(fs.readFileSync(DATA_PATH, "utf8"));
@@ -361,6 +375,8 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
   console.log("SEO_AUTO:", seoApplied.join(" | "));
   const extraNotes = applyMediaAndTrafficRules(state, critique);
   console.log("GROWTH_RULES:", extraNotes.join(" | "));
+  const activeLayout = applyHighTrafficLayoutProfile(state, critique);
+  console.log("LAYOUT_PROFILE:", activeLayout, "-", state.layoutProfileReason);
   const growthLogs = runGrowthEngine(state, critique);
   const healedCount = applySelfTreatment(state, critique);
   fs.writeFileSync(DATA_PATH, JSON.stringify(state, null, 2), "utf8");
