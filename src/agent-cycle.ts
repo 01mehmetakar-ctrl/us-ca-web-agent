@@ -92,6 +92,26 @@ function applySeoAutoOptimization(state: any, critique: any): string[] {
   return applied;
 }
 
+function applyMediaAndTrafficRules(state: any, critique: any): string[] {
+  const notes: string[] = [];
+  const items = Array.isArray(state?.topics) ? state.topics : Array.isArray(state?.articles) ? state.articles : [];
+  let missingMedia = 0;
+  for (const item of items) {
+    const hasImg = Boolean(item?.image || item?.imageUrl || item?.mediaUrl || item?.thumbnail);
+    if (!hasImg) missingMedia++;
+  }
+  state.mediaAudit = { missingMedia, totalChecked: items.length };
+  if (missingMedia > 0) {
+    notes.push(`Gorsel denetimi: ${missingMedia}/${items.length} konuda dogrudan gorsel eksik; kart sunumu ve tiklama orani icin gorsel kaynagi eklenmeli.`);
+  }
+  const score = Number(critique?.score ?? 60);
+  if (score < 75) {
+    notes.push("Dagitim kurali: Organik trafik artana kadar keskin basliklari topluluk, dizin ve tartisma kanallarindaki paylasim metinleriyle destekle.");
+  }
+  state.growthRules = notes;
+  return notes;
+}
+
 async function main() {
   const now = new Date().toISOString();
   const state: AgentState = JSON.parse(fs.readFileSync(DATA_PATH, "utf8"));
@@ -339,6 +359,8 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
   (state as any).adReview = adCritique.review;
   const seoApplied = applySeoAutoOptimization(state, critique);
   console.log("SEO_AUTO:", seoApplied.join(" | "));
+  const extraNotes = applyMediaAndTrafficRules(state, critique);
+  console.log("GROWTH_RULES:", extraNotes.join(" | "));
   const growthLogs = runGrowthEngine(state, critique);
   const healedCount = applySelfTreatment(state, critique);
   fs.writeFileSync(DATA_PATH, JSON.stringify(state, null, 2), "utf8");
