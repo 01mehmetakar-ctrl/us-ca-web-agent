@@ -97,9 +97,35 @@ function applySeoAutoOptimization(state: any, critique: any): string[] {
       item.summary = cutAtWord(item.summary, 158);
     }
   }
+  let taggedCount = 0;
+  for (const item of items) {
+    if (item && (!Array.isArray(item.tags) || item.tags.length === 0)) {
+      const regionTag = item.region === "ca" ? "Canada policy" : "US policy";
+      const fallbackTag = item.channel === "x-debate" ? "public debate" : "policy brief";
+      item.tags = [regionTag, fallbackTag];
+      taggedCount++;
+    }
+  }
   if (trimmedTitles > 0) {
     applied.push(`SEO baslik optimizasyonu: ${trimmedTitles} baslik arama snippet uzunluguna cekildi.`);
   }
+  if (taggedCount > 0) {
+    applied.push(`SEO etiket tamamlama: ${taggedCount} konuya varsayilan konu etiketleri eklendi.`);
+  }
+  try {
+    const auditFile = "public/keyword-audit.json";
+    if (fs.existsSync(auditFile)) {
+      const audit = JSON.parse(fs.readFileSync(auditFile, "utf8"));
+      const weak = Array.isArray(audit?.report)
+        ? audit.report
+            .filter((r: any) => Number(r?.topMatches?.[0]?.score ?? 0) < 10)
+            .map((r: any) => String(r.query))
+        : [];
+      if (weak.length > 0) {
+        applied.push(`P2/P3 anahtar kelime uyarisi: Dusuk eslesme skorlu sorgular -> ${weak.join(", ")}`);
+      }
+    }
+  } catch {}
   state.seoActions = applied;
   return applied;
 }
