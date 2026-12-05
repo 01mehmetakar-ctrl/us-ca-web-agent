@@ -628,7 +628,7 @@ function writeFeedAndOutreachPack(topics: Topic[]) {
   topForOutreach.forEach((t, idx) => {
     const url = `${BASE_URL}/topics/${t.slug}.html`;
     const regionTag = (t.region || "us").toUpperCase();
-    const rawTitle = sanitizePlainText(t.title).replace(/^(US Pulse|Canada Watch):\s*/i, "").trim();
+    const rawTitle = sanitizePlainText(t.title).replace(/^(US Pulse|Canada Watch|US Debate|CA Debate):\s*/i, "").trim();
     const cleanTitle = fitByWord(rawTitle, 95);
     const cleanSummary = fitByWord(t.summary || "", 210);
     const tagsList = Array.isArray(t.tags) && t.tags.length ? t.tags.slice(0, 4).join(", ") : `${regionTag}, Policy, Economy`;

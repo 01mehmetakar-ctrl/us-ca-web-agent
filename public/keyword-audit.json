@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T20:06:55.358Z",
-  "totalTopics": 46,
+  "generatedAt": "2026-12-05T20:29:13.970Z",
+  "totalTopics": 47,
   "report": [
     {
       "query": "US housing affordability 2026",
@@ -36,8 +36,8 @@
           "id": "ca-hack-of-immigration-departments-access-card-system-compromises-d",
           "region": "ca",
           "slug": "hack-of-immigration-departments-access-card-system-compromises-d",
-          "title": "Canada Watch: Hack of Immigration Department's access card system...",
-          "score": 30,
+          "title": "Hack of Immigration Department's access card system...",
+          "score": 25,
           "matched": [
             "canada",
             "immigration",
@@ -49,7 +49,7 @@
           "id": "ca-indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f",
           "region": "ca",
           "slug": "indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f",
-          "title": "Canada Watch: India's Modi to visit Canada Dec. 11-12 as countries...",
+          "title": "India's Modi to visit Canada Dec. 11-12 as countries...",
           "score": 23,
           "matched": [
             "canada",
@@ -62,8 +62,8 @@
           "id": "ca-trumps-biggest-oil-deal-ever-with-venezuela-is-hitting-canadas-b",
           "region": "ca",
           "slug": "trumps-biggest-oil-deal-ever-with-venezuela-is-hitting-canadas-b",
-          "title": "Canada Watch: Trump’s ‘biggest oil deal’ ever with Venezuela is...",
-          "score": 23,
+          "title": "Trump’s ‘biggest oil deal’ ever with Venezuela is...",
+          "score": 18,
           "matched": [
             "canada",
             "immigration",
@@ -86,8 +86,8 @@
           "id": "us-nvidia-controversy-complicates-us-china-relations",
           "region": "us",
           "slug": "nvidia-controversy-complicates-us-china-relations",
-          "title": "US Pulse: Nvidia controversy complicates US-China relations",
-          "score": 15,
+          "title": "Nvidia controversy complicates US-China relations",
+          "score": 17,
           "matched": [
             "trade",
             "relations"
@@ -97,7 +97,7 @@
           "id": "ca-indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f",
           "region": "ca",
           "slug": "indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f",
-          "title": "Canada Watch: India's Modi to visit Canada Dec. 11-12 as countries...",
+          "title": "India's Modi to visit Canada Dec. 11-12 as countries...",
           "score": 13,
           "matched": [
             "canada",
@@ -105,10 +105,10 @@
           ]
         },
         {
-          "id": "ca-canadians-win-1st-ever-world-title-in-womens-wheelchair-rugby",
+          "id": "ca-manitoba-premier-polls-as-most-popular-in-canada-albertas-leader",
           "region": "ca",
-          "slug": "canadians-win-1st-ever-world-title-in-womens-wheelchair-rugby",
-          "title": "Canada Watch: Canadians win 1st-ever world title in women's...",
+          "slug": "manitoba-premier-polls-as-most-popular-in-canada-albertas-leader",
+          "title": "Manitoba premier polls as most popular in Canada;...",
           "score": 11,
           "matched": [
             "canada"
@@ -129,8 +129,8 @@
           "id": "ca-canadians-want-more-cpp-money-invested-at-home-poll-finds",
           "region": "ca",
           "slug": "canadians-want-more-cpp-money-invested-at-home-poll-finds",
-          "title": "Canada Watch: Canadians want more CPP money invested at home, poll...",
-          "score": 19,
+          "title": "Canadians want more CPP money invested at home, poll...",
+          "score": 21,
           "matched": [
             "canadian",
             "cost",
@@ -141,8 +141,8 @@
           "id": "ca-canadian-economy-adds-24000-jobs-in-november-after-three-months",
           "region": "ca",
           "slug": "canadian-economy-adds-24000-jobs-in-november-after-three-months",
-          "title": "Canada Watch: Canadian economy adds 24,000 jobs in November after...",
-          "score": 19,
+          "title": "Canadian economy adds 24,000 jobs in November after...",
+          "score": 21,
           "matched": [
             "canadian",
             "cost",
@@ -153,7 +153,7 @@
           "id": "ca-canadians-win-1st-ever-world-title-in-womens-wheelchair-rugby",
           "region": "ca",
           "slug": "canadians-win-1st-ever-world-title-in-womens-wheelchair-rugby",
-          "title": "Canada Watch: Canadians win 1st-ever world title in women's...",
+          "title": "Canadians win 1st-ever world title in women's...",
           "score": 9,
           "matched": [
             "canadian"
@@ -174,7 +174,7 @@
           "id": "us-trump-pardons-jazz-singer-billie-holiday-dozens-of-others",
           "region": "us",
           "slug": "trump-pardons-jazz-singer-billie-holiday-dozens-of-others",
-          "title": "US Pulse: Trump pardons jazz singer Billie Holiday, dozens of others",
+          "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
           "score": 14,
           "matched": [
             "federal",
@@ -198,7 +198,7 @@
           "id": "us-historian-alexander-avia-examines-trump-administration-policies",
           "region": "us",
           "slug": "historian-alexander-avia-examines-trump-administration-policies",
-          "title": "US Pulse: Historian Alexander Aviña examines Trump administration...",
+          "title": "Historian Alexander Aviña examines Trump administration...",
           "score": 12,
           "matched": [
             "federal",

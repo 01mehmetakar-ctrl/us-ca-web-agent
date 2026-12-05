@@ -285,54 +285,150 @@ function ensureTopicImages(state: any): number {
 }
 const GENERIC_BOILERPLATE_RE = /(Key developments, policy impact, and why public debate is heating up right now|Supporters point to immediate policy momentum and practical outcomes|Critics warn about cost, implementation risks, and longer-term trade-offs|Updated search angle and debate framing for [A-Z]{2} readers)/i;
 
+const CA_KEYWORDS_RE = /\b(canada|canadian|ottawa|toronto|vancouver|montreal|carney|poilievre|rcmp|cbc|ontario|quebec|alberta|manitoba|cpp|bill[-\s]?c-?39)\b/i;
+const US_KEYWORDS_RE = /\b(us|u\.s\.|america|american|washington|trump|biden|congress|senate|white house|pentagon|fort hood|nidal hasan|centcom|nvidia)\b/i;
+const NICHE_HIGH_RE = /\b(housing|affordability|rent|mortgage|healthcare|health care|wait times|er|hospital|economy|economic|jobs|unemployment|inflation|cost of living|tariff|tariffs|trade|oil|bill|legislation|senate|congress|parliament|policy)\b/i;
+const NOISE_LOW_RE = /\b(pizzagate|streamer|disneyland|eurovision|wiretap|celebrity|gossip|tabloid|viral stunt)\b/i;
+
+function stripClickbaitPrefix(title: string): string {
+  return String(title || "")
+    .replace(/^(US Pulse|Canada Watch|US Debate|CA Debate)\s*:\s*/i, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function normalizeRegionFromContent(t: any, titleText: string, summaryText: string): "us" | "ca" {
+  const current: "us" | "ca" = String(t.region || "us").toLowerCase() === "ca" ? "ca" : "us";
+  const combined = `${titleText} ${summaryText} ${String(t.sourceName || "")} ${String(t.url || "")}`;
+  const hasCa = CA_KEYWORDS_RE.test(combined);
+  const hasUs = US_KEYWORDS_RE.test(combined);
+
+  if (current === "ca" && !hasCa && hasUs) {
+    return "us";
+  }
+  if (current === "us" && !hasUs && hasCa) {
+    return "ca";
+  }
+  return current;
+}
+
+function scoreTopicNiche(t: any): number {
+  const txt = `${String(t.title || "")} ${String(t.summary || "")} ${(Array.isArray(t.tags) ? t.tags.join(" ") : "")}`;
+  let s = 0;
+  if (NICHE_HIGH_RE.test(txt)) s += 25;
+  if (t.channel === "news") s += 5;
+  if (NOISE_LOW_RE.test(txt)) s -= 30;
+  return s;
+}
+
+function buildFallbackCleanSummary(t: any, cleanTitle: string): string {
+  const sourceLabel = String(t.sourceName || t.source || "public wire reports").trim();
+  const baseSentence = cleanTitle.endsWith(".") ? cleanTitle : `${cleanTitle}.`;
+  return `${baseSentence} According to ${sourceLabel}, the discussion centers on practical policy trade-offs, costs, and implementation details.`;
+}
+
+async function rewriteSummaryWithLlm(t: any, cleanTitle: string): Promise<string | null> {
+  const apiKey = String(process.env.OPENAI_API_KEY || process.env.OPENROUTER_API_KEY || "").trim();
+  if (!apiKey || typeof fetch !== "function") return null;
+
+  const baseUrl = String(
+    process.env.OPENAI_BASE_URL ||
+      (process.env.OPENROUTER_API_KEY ? "https://openrouter.ai/api/v1" : "https://api.openai.com/v1")
+  ).replace(/\/+$/, "");
+  const model = String(
+    process.env.OPENAI_MODEL || (process.env.OPENROUTER_API_KEY ? "openai/gpt-4o-mini" : "gpt-4o-mini")
+  ).trim();
+  const sourceLabel = String(t.sourceName || t.source || "source reporting").trim();
+  const rawContext = String(t.rawSummary || t.excerpt || t.summary || cleanTitle).slice(0, 800);
+
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 8000);
+  try {
+    const res = await fetch(`${baseUrl}/chat/completions`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${apiKey}`,
+      },
+      body: JSON.stringify({
+        model,
+        temperature: 0.2,
+        messages: [
+          {
+            role: "system",
+            content:
+              "Rewrite the news item in exactly 2 neutral, factual sentences in English and explicitly attribute the source. No hype or clickbait.",
+          },
+          {
+            role: "user",
+            content: `Headline: ${cleanTitle}\nSource: ${sourceLabel}\nContext: ${rawContext}`,
+          },
+        ],
+      }),
+      signal: controller.signal,
+    });
+    if (!res.ok) return null;
+    const data: any = await res.json();
+    const text = String(data?.choices?.[0]?.message?.content || "")
+      .replace(/\s+/g, " ")
+      .trim();
+    return text.length >= 40 ? text : null;
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 function buildGroundedSummary(t: any, rawTitle: string): string {
-  const src = String(t.sourceName || "").trim();
-  const reg = String(t.region || "us").toUpperCase() === "CA" ? "Canada" : "US";
-  const tags = Array.isArray(t.tags) ? t.tags.map((x: any) => String(x || "").trim()).filter(Boolean).slice(0, 3) : [];
-  const tagPart = tags.length ? ` Focus areas: ${tags.join(", ")}.` : "";
-  const srcPart = src ? ` Reported via ${src}.` : "";
-  return `${rawTitle} — ${reg} agenda coverage tracking official updates, concrete impacts, and key positions.${tagPart}${srcPart}`.trim();
+  const cleanTitle = stripClickbaitPrefix(rawTitle);
+  return buildFallbackCleanSummary(t, cleanTitle);
 }
 
 function buildGroundedPerspectives(t: any, rawTitle: string): string[] {
+  const cleanTitle = stripClickbaitPrefix(rawTitle);
   const reg = String(t.region || "us").toUpperCase() === "CA" ? "Canadian" : "US";
-  const src = String(t.sourceName || "").trim();
-  const tags = Array.isArray(t.tags) ? t.tags.map((x: any) => String(x || "").trim()).filter(Boolean).slice(0, 2) : [];
-  const topicCtx = tags.length ? `${rawTitle} (${tags.join(" / ")})` : rawTitle;
+  const src = String(t.sourceName || t.source || "").trim();
   const p1 = src
-    ? `${src} reporting highlights concrete developments around "${topicCtx}" and how ${reg} institutions or stakeholders are responding.`
-    : `Coverage of "${topicCtx}" centers on verifiable policy, economic, or regulatory steps affecting ${reg} stakeholders.`;
-  const p2 = `Key follow-up points for "${rawTitle}" include implementation timelines, measurable effects, and counterarguments raised by affected groups.`;
+    ? `${src} reports outline concrete developments around "${cleanTitle}" and how ${reg} policymakers and institutions are responding.`
+    : `Coverage of "${cleanTitle}" focuses on measurable policy, economic, and regulatory impacts for ${reg} residents.`;
+  const p2 = `Key points to watch on "${cleanTitle}" include implementation timelines, budget or cost trade-offs, and competing stakeholder positions.`;
   return [p1, p2];
 }
 
-function applySelfTreatment(state: AgentState, critique: SelfCritiqueResult): number {
+function applySelfTreatment(state: AgentState, _critique: SelfCritiqueResult): number {
   let healed = 0;
-  const needsViralBoost = (state.summary.totalViews || 0) === 0 || (state.summary.avgCtr || 0) < 1 || critique.score < 75;
 
   for (const t of state.topics) {
     let changed = false;
-    const rawTitle = (t.title || "").replace(/\s+/g, " ").trim();
-    if (needsViralBoost && rawTitle && !/[?!:]/.test(rawTitle) && rawTitle.length < 78) {
-      const tag = (t.region || "us").toUpperCase() === "CA" ? "Canada Watch" : "US Pulse";
-      t.title = `${tag}: ${rawTitle}`;
+    const cleanTitle = stripClickbaitPrefix(t.title || "");
+    if (cleanTitle && t.title !== cleanTitle) {
+      t.title = cleanTitle;
       changed = true;
     }
 
-    let rawSummary = (t.summary || "").replace(/\s+/g, " ").trim();
-    if (GENERIC_BOILERPLATE_RE.test(rawSummary)) {
+    const fixedRegion = normalizeRegionFromContent(t, cleanTitle, String(t.summary || ""));
+    if (t.region !== fixedRegion) {
+      t.region = fixedRegion;
+      changed = true;
+    }
+
+    let rawSummary = String(t.summary || "").replace(/\s+/g, " ").trim();
+    if (GENERIC_BOILERPLATE_RE.test(rawSummary) || rawSummary.includes("agenda coverage tracking official updates")) {
       rawSummary = "";
     }
-    if ((!rawSummary || rawSummary.length < 60) && rawTitle) {
-      t.summary = buildGroundedSummary(t, rawTitle);
+    if ((!rawSummary || rawSummary.length < 60) && cleanTitle) {
+      t.summary = buildGroundedSummary(t, cleanTitle);
       changed = true;
     }
 
     const cleanedPerspectives = Array.isArray(t.perspectives)
-      ? t.perspectives.map((x: any) => String(x || "").replace(/\s+/g, " ").trim()).filter((x: string) => x && !GENERIC_BOILERPLATE_RE.test(x))
+      ? t.perspectives
+          .map((x: any) => String(x || "").replace(/\s+/g, " ").trim())
+          .filter((x: string) => x && !GENERIC_BOILERPLATE_RE.test(x) && !x.includes("Refresh note ("))
       : [];
-    if (cleanedPerspectives.length < 2 && rawTitle) {
-      t.perspectives = buildGroundedPerspectives(t, rawTitle);
+    if (cleanedPerspectives.length < 2 && cleanTitle) {
+      t.perspectives = buildGroundedPerspectives(t, cleanTitle);
       changed = true;
     } else if (cleanedPerspectives.length !== (t.perspectives || []).length) {
       t.perspectives = cleanedPerspectives;
@@ -345,6 +441,7 @@ function applySelfTreatment(state: AgentState, critique: SelfCritiqueResult): nu
     }
   }
 
+  state.topics.sort((a: any, b: any) => scoreTopicNiche(b) - scoreTopicNiche(a));
   return healed;
 }
 

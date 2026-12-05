@@ -1,46 +1,46 @@
 US & CA AGENDA — FREE DISTRIBUTION & SHOWCASE PACK
-Generated: 2026-12-05T20:09:09.544Z
+Generated: 2026-12-05T20:29:15.713Z
 Hub URL: https://us-ca-agenda.pages.dev
 Usage: Copy/adapt concise briefs below for relevant communities, newsletters, forums, and directories.
 
-1. [CA] Canadians win 1st-ever world title in women's...
-   Brief: Canada captured gold at the inaugural women’s wheelchair rugby world championships on Saturday in Paris. The team scored a thrilling 52-43 victory over...
-   Tags: Canada public debate, policy & agenda analysis, canadians, ever
-   Hook: Key question (CA): Canadians win 1st-ever world title in women's... — what are the practical trade-offs?
-   Share: [CA] Canadians win 1st-ever world title in women's... | Canada captured gold at the inaugural women’s wheelchair rugby world championships on Saturday in Paris. The... -> https://us-ca-agenda.pages.dev/topics/canadians-win-1st-ever-world-title-in-womens-wheelchair-rugby.html
-   Link: https://us-ca-agenda.pages.dev/topics/canadians-win-1st-ever-world-title-in-womens-wheelchair-rugby.html
-
-2. [CA] U.S. army executes Fort Hood shooter by firing squad...
-   Brief: Former U.S. army major Nidal Malik Hasan was executed by firing squad Saturday at Fort Hood in Texas, the same military base where he fatally shot 13...
-   Tags: Canada public debate, policy & agenda analysis, army, executes
-   Hook: Key question (CA): U.S. army executes Fort Hood shooter by firing squad... — what are the practical trade-offs?
-   Share: [CA] U.S. army executes Fort Hood shooter by firing squad... | Former U.S. army major Nidal Malik Hasan was executed by firing squad Saturday at Fort Hood in Texas, the... -> https://us-ca-agenda.pages.dev/topics/us-army-executes-fort-hood-shooter-by-firing-squad-at-same-base.html
-   Link: https://us-ca-agenda.pages.dev/topics/us-army-executes-fort-hood-shooter-by-firing-squad-at-same-base.html
-
-3. [US] 'I am certainly not a hero.' Luigi Mangione pens apology...
-   Brief: In a court filing Saturday, Mangione said any admiration toward him is "unwarranted and misplaced." His lawyers are requesting a sentence of less than 25...
-   Tags: US public debate, policy & agenda analysis, certainly, hero
-   Hook: Key question (US): 'I am certainly not a hero.' Luigi Mangione pens apology... — what are the practical trade-offs?
-   Share: [US] 'I am certainly not a hero.' Luigi Mangione pens apology... | In a court filing Saturday, Mangione said any admiration toward him is "unwarranted and misplaced." His... -> https://us-ca-agenda.pages.dev/topics/i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe.html
-   Link: https://us-ca-agenda.pages.dev/topics/i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe.html
-
-4. [CA] ‘What equity looks like’: Toronto program teaches ICU staff...
-   Brief: Dannah Shillingford started an inclusive hair-care initiative out of Toronto General Hospital, teaching ICU staff how to care for textured hair after...
-   Tags: Canada public debate, policy & agenda analysis, equity, looks
-   Hook: Key question (CA): ‘What equity looks like’: Toronto program teaches ICU staff... — what are the practical trade-offs?
-   Share: [CA] ‘What equity looks like’: Toronto program teaches ICU staff... | Dannah Shillingford started an inclusive hair-care initiative out of Toronto General Hospital, teaching ICU... -> https://us-ca-agenda.pages.dev/topics/what-equity-looks-like-toronto-program-teaches-icu-staff-to-care.html
-   Link: https://us-ca-agenda.pages.dev/topics/what-equity-looks-like-toronto-program-teaches-icu-staff-to-care.html
-
-5. [CA] Manitoba premier polls as most popular in Canada;...
-   Brief: Manitoba’s Wab Kinew is the most popular premier in Canada — even among Albertans. And Danielle Smith is at the bottom of the list, a new poll from...
-   Tags: Canada public debate, policy & agenda analysis, manitoba, premier
-   Hook: Key question (CA): Manitoba premier polls as most popular in Canada;... — what are the practical trade-offs?
-   Share: [CA] Manitoba premier polls as most popular in Canada;... | Manitoba’s Wab Kinew is the most popular premier in Canada — even among Albertans. And Danielle Smith is at... -> https://us-ca-agenda.pages.dev/topics/manitoba-premier-polls-as-most-popular-in-canada-albertas-leader.html
-   Link: https://us-ca-agenda.pages.dev/topics/manitoba-premier-polls-as-most-popular-in-canada-albertas-leader.html
-
-6. [US] US sets rules for ultraprocessed food after months of debate
-   Brief: US Pulse: US sets rules for ultraprocessed food after months of debate — US agenda coverage tracking official updates, concrete impacts, and key...
+1. [US] US sets rules for ultraprocessed food after months of debate
+   Brief: US sets rules for ultraprocessed food after months of debate. According to US X/Twitter Debate Wire, the discussion centers on practical policy trade-offs, costs, and implementation details.
    Tags: US public debate, X/Twitter discussion trends, sets, rules
    Hook: Key question (US): US sets rules for ultraprocessed food after months of debate — what are the practical trade-offs?
-   Share: [US] US sets rules for ultraprocessed food after months of debate | US Pulse: US sets rules for ultraprocessed food after months of debate — US agenda coverage tracking official... -> https://us-ca-agenda.pages.dev/topics/us-sets-rules-for-ultraprocessed-food-after-months-of-debate.html
+   Share: [US] US sets rules for ultraprocessed food after months of debate | US sets rules for ultraprocessed food after months of debate. According to US X/Twitter Debate Wire, the... -> https://us-ca-agenda.pages.dev/topics/us-sets-rules-for-ultraprocessed-food-after-months-of-debate.html
    Link: https://us-ca-agenda.pages.dev/topics/us-sets-rules-for-ultraprocessed-food-after-months-of-debate.html
+
+2. [US] Trump pardons jazz singer Billie Holiday, dozens of others
+   Brief: The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.
+   Tags: US public debate, policy & agenda analysis, trump, pardons
+   Hook: Key question (US): Trump pardons jazz singer Billie Holiday, dozens of others — what are the practical trade-offs?
+   Share: [US] Trump pardons jazz singer Billie Holiday, dozens of others | The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction. -> https://us-ca-agenda.pages.dev/topics/trump-pardons-jazz-singer-billie-holiday-dozens-of-others.html
+   Link: https://us-ca-agenda.pages.dev/topics/trump-pardons-jazz-singer-billie-holiday-dozens-of-others.html
+
+3. [CA] Is C-39 a test of the trust Canadians have placed in Mark Carney?
+   Brief: A prime minister in Mark Carney's position has a great amount of leeway to act. The angst that emerged as Bill C-39 approached passage in the House this...
+   Tags: Canada public debate, policy & agenda analysis, test, trust
+   Hook: Key question (CA): Is C-39 a test of the trust Canadians have placed in Mark Carney? — what are the practical trade-offs?
+   Share: [CA] Is C-39 a test of the trust Canadians have placed in Mark Carney? | A prime minister in Mark Carney's position has a great amount of leeway to act. The angst that emerged as... -> https://us-ca-agenda.pages.dev/topics/is-c-39-a-test-of-the-trust-canadians-have-placed-in-mark-carney.html
+   Link: https://us-ca-agenda.pages.dev/topics/is-c-39-a-test-of-the-trust-canadians-have-placed-in-mark-carney.html
+
+4. [CA] Prosecutors urge jail time for ex-Porter flight...
+   Brief: A former Porter Airlines flight attendant should be jailed after posing as a pilot to claim at least 245 free flights around the world, U.S. prosecutors...
+   Tags: Canada public debate, policy & agenda analysis, prosecutors, urge
+   Hook: Key question (CA): Prosecutors urge jail time for ex-Porter flight... — what are the practical trade-offs?
+   Share: [CA] Prosecutors urge jail time for ex-Porter flight... | A former Porter Airlines flight attendant should be jailed after posing as a pilot to claim at least 245 free... -> https://us-ca-agenda.pages.dev/topics/prosecutors-urge-jail-time-for-ex-porter-flight-attendant-who-po.html
+   Link: https://us-ca-agenda.pages.dev/topics/prosecutors-urge-jail-time-for-ex-porter-flight-attendant-who-po.html
+
+5. [US] VIDEO: MNA holds English debate on 2026 US Midterm Elections
+   Brief: VIDEO: MNA holds English debate on 2026 US Midterm Elections. According to US X/Twitter Debate Wire, the discussion centers on practical policy trade-offs, costs, and implementation details.
+   Tags: US public debate, X/Twitter discussion trends, video, holds
+   Hook: Key question (US): VIDEO: MNA holds English debate on 2026 US Midterm Elections — what are the practical trade-offs?
+   Share: [US] VIDEO: MNA holds English debate on 2026 US Midterm Elections | VIDEO: MNA holds English debate on 2026 US Midterm Elections. According to US X/Twitter Debate Wire, the... -> https://us-ca-agenda.pages.dev/topics/video-mna-holds-english-debate-on-2026-us-midterm-elections.html
+   Link: https://us-ca-agenda.pages.dev/topics/video-mna-holds-english-debate-on-2026-us-midterm-elections.html
+
+6. [US] The U.S. said it deported a Nicaraguan to Mexico. He...
+   Brief: Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration's rapid deportation of migrants to countries...
+   Tags: US public debate, policy & agenda analysis, said, deported
+   Hook: Key question (US): The U.S. said it deported a Nicaraguan to Mexico. He... — what are the practical trade-offs?
+   Share: [US] The U.S. said it deported a Nicaraguan to Mexico. He... | Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration's... -> https://us-ca-agenda.pages.dev/topics/the-us-said-it-deported-a-nicaraguan-to-mexico-he-actually-ended.html
+   Link: https://us-ca-agenda.pages.dev/topics/the-us-said-it-deported-a-nicaraguan-to-mexico-he-actually-ended.html
