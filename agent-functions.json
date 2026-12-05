@@ -1,0 +1,157 @@
+{
+  "generatedAt": "2026-12-04T23:46:08.475Z",
+  "files": [
+    {
+      "file": "src/agent-cycle.ts",
+      "totalLines": 474,
+      "functions": [
+        {
+          "name": "readMetrics",
+          "params": "",
+          "line": 57
+        },
+        {
+          "name": "applySeoAutoOptimization",
+          "params": "state: any, critique: any",
+          "line": 64
+        },
+        {
+          "name": "applyMediaAndTrafficRules",
+          "params": "state: any, critique: any",
+          "line": 107
+        },
+        {
+          "name": "applyHighTrafficLayoutProfile",
+          "params": "state: any, critique: any",
+          "line": 127
+        },
+        {
+          "name": "main",
+          "params": "",
+          "line": 141
+        },
+        {
+          "name": "buildFallbackSvgDataUri",
+          "params": "title: string, region: string",
+          "line": 235
+        },
+        {
+          "name": "ensureTopicImages",
+          "params": "state: any",
+          "line": 241
+        },
+        {
+          "name": "applySelfTreatment",
+          "params": "state: AgentState, critique: SelfCritiqueResult",
+          "line": 260
+        },
+        {
+          "name": "runGrowthEngine",
+          "params": "st: any, cr: any",
+          "line": 298
+        },
+        {
+          "name": "runSelfCritique",
+          "params": "state: AgentState",
+          "line": 320
+        },
+        {
+          "name": "buildAdCritique",
+          "params": "state: any, critique: any",
+          "line": 385
+        }
+      ]
+    },
+    {
+      "file": "src/build-site.ts",
+      "totalLines": 561,
+      "functions": [
+        {
+          "name": "renderGrowthCss",
+          "params": "state?: any",
+          "line": 1
+        },
+        {
+          "name": "ensureDir",
+          "params": "dir: string",
+          "line": 55
+        },
+        {
+          "name": "decodeHtmlEntities",
+          "params": "input: string",
+          "line": 59
+        },
+        {
+          "name": "sanitizePlainText",
+          "params": "input?: string",
+          "line": 69
+        },
+        {
+          "name": "escapeHtml",
+          "params": "input: string",
+          "line": 79
+        },
+        {
+          "name": "splitTitleToTwoLines",
+          "params": "title: string, maxCharsPerLine = 38",
+          "line": 87
+        },
+        {
+          "name": "makeFallbackSvgDataUri",
+          "params": "topic: Topic",
+          "line": 122
+        },
+        {
+          "name": "pickStockPhotoUrl",
+          "params": "topic: Topic",
+          "line": 148
+        },
+        {
+          "name": "renderCardMedia",
+          "params": "topic: Topic",
+          "line": 169
+        },
+        {
+          "name": "renderAdSlot",
+          "params": "slotName: string",
+          "line": 186
+        },
+        {
+          "name": "buildJsonLd",
+          "params": "topic: Topic, canonicalUrl: string, regionLabel: string",
+          "line": 200
+        },
+        {
+          "name": "resolveDesignAttrs",
+          "params": "state: any",
+          "line": 236
+        },
+        {
+          "name": "renderTopicPage",
+          "params": "topic: Topic, baseUrl: string, relatedTopics: Topic[], state?: any",
+          "line": 242
+        },
+        {
+          "name": "renderIndexPage",
+          "params": "topics: Topic[], baseUrl: string, activeRegion?: \"us\" | \"ca\"",
+          "line": 351
+        },
+        {
+          "name": "main",
+          "params": "",
+          "line": 442
+        },
+        {
+          "name": "fitByWord",
+          "params": "text: string, maxLen: number",
+          "line": 481
+        },
+        {
+          "name": "writeFeedAndOutreachPack",
+          "params": "topics: Topic[]",
+          "line": 491
+        }
+      ]
+    }
+  ]
+}

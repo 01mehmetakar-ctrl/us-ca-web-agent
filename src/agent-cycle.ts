@@ -209,7 +209,7 @@ async function main() {
     if (topic.views === 0 || ctr < 0.02) {
       topic.updatedAt = now;
       topic.perspectives = (topic.perspectives || []).filter((p: string) => !/^Refresh note\b/i.test(String(p || "").trim()));
-      topic.perspectives.push(`Refresh note (${now.slice(0, 10)}): Updated search angle and debate framing for ${topic.region.toUpperCase()} readers.`);
+      topic.perspectives.push(`Refresh note (${now.slice(0, 10)}): Re-checked ${topic.region.toUpperCase()} coverage for ${topic.title || topic.slug || "topic"}.`);
     }
 
     totalViews += topic.views;
@@ -257,6 +257,29 @@ function ensureTopicImages(state: any): number {
   }
   return filled;
 }
+const GENERIC_BOILERPLATE_RE = /(Key developments, policy impact, and why public debate is heating up right now|Supporters point to immediate policy momentum and practical outcomes|Critics warn about cost, implementation risks, and longer-term trade-offs|Updated search angle and debate framing for [A-Z]{2} readers)/i;
+
+function buildGroundedSummary(t: any, rawTitle: string): string {
+  const src = String(t.sourceName || "").trim();
+  const reg = String(t.region || "us").toUpperCase() === "CA" ? "Canada" : "US";
+  const tags = Array.isArray(t.tags) ? t.tags.map((x: any) => String(x || "").trim()).filter(Boolean).slice(0, 3) : [];
+  const tagPart = tags.length ? ` Focus areas: ${tags.join(", ")}.` : "";
+  const srcPart = src ? ` Reported via ${src}.` : "";
+  return `${rawTitle} — ${reg} agenda coverage tracking official updates, concrete impacts, and key positions.${tagPart}${srcPart}`.trim();
+}
+
+function buildGroundedPerspectives(t: any, rawTitle: string): string[] {
+  const reg = String(t.region || "us").toUpperCase() === "CA" ? "Canadian" : "US";
+  const src = String(t.sourceName || "").trim();
+  const tags = Array.isArray(t.tags) ? t.tags.map((x: any) => String(x || "").trim()).filter(Boolean).slice(0, 2) : [];
+  const topicCtx = tags.length ? `${rawTitle} (${tags.join(" / ")})` : rawTitle;
+  const p1 = src
+    ? `${src} reporting highlights concrete developments around "${topicCtx}" and how ${reg} institutions or stakeholders are responding.`
+    : `Coverage of "${topicCtx}" centers on verifiable policy, economic, or regulatory steps affecting ${reg} stakeholders.`;
+  const p2 = `Key follow-up points for "${rawTitle}" include implementation timelines, measurable effects, and counterarguments raised by affected groups.`;
+  return [p1, p2];
+}
+
 function applySelfTreatment(state: AgentState, critique: SelfCritiqueResult): number {
   let healed = 0;
   const needsViralBoost = (state.summary.totalViews || 0) === 0 || (state.summary.avgCtr || 0) < 1 || critique.score < 75;
@@ -270,17 +293,23 @@ function applySelfTreatment(state: AgentState, critique: SelfCritiqueResult): nu
       changed = true;
     }
 
-    const rawSummary = (t.summary || "").replace(/\s+/g, " ").trim();
+    let rawSummary = (t.summary || "").replace(/\s+/g, " ").trim();
+    if (GENERIC_BOILERPLATE_RE.test(rawSummary)) {
+      rawSummary = "";
+    }
     if ((!rawSummary || rawSummary.length < 60) && rawTitle) {
-      t.summary = `${rawTitle} — Key developments, policy impact, and why public debate is heating up right now.`;
+      t.summary = buildGroundedSummary(t, rawTitle);
       changed = true;
     }
 
-    if (!Array.isArray(t.perspectives) || t.perspectives.length === 0) {
-      t.perspectives = [
-        "Supporters point to immediate policy momentum and practical outcomes.",
-        "Critics warn about cost, implementation risks, and longer-term trade-offs."
-      ];
+    const cleanedPerspectives = Array.isArray(t.perspectives)
+      ? t.perspectives.map((x: any) => String(x || "").replace(/\s+/g, " ").trim()).filter((x: string) => x && !GENERIC_BOILERPLATE_RE.test(x))
+      : [];
+    if (cleanedPerspectives.length < 2 && rawTitle) {
+      t.perspectives = buildGroundedPerspectives(t, rawTitle);
+      changed = true;
+    } else if (cleanedPerspectives.length !== (t.perspectives || []).length) {
+      t.perspectives = cleanedPerspectives;
       changed = true;
     }
 

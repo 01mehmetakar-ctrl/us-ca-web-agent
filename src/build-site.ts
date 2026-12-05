@@ -239,9 +239,25 @@ function resolveDesignAttrs(state: any): string {
   return `data-theme="${t}" data-font="${f}"`;
 }
 
+function buildMetaDescription(raw: string, fallback: string): string {
+  const clean = String(raw || fallback || "")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (!clean) return "US and Canada policy, economy, and public debate briefs.";
+  if (clean.length <= 160) return clean;
+  const sliced = clean.slice(0, 157);
+  const cut = sliced.lastIndexOf(" ");
+  return (cut > 90 ? sliced.slice(0, cut) : sliced).trim() + "...";
+}
+
 function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[], state?: any): string {
   const regionLabel = topic.region === "us" ? "United States" : "Canada";
   const canonicalUrl = `${baseUrl}/${topic.region}/${topic.slug}/`;
+  const topicTitleFull = `${topic.title} | ${regionLabel} Debate Brief`;
+  const topicMetaDesc = buildMetaDescription(topic.summary, `${topic.title} — ${regionLabel} policy and public debate brief.`);
+  const topicOgImg = String(topic.imageUrl || topic.image || "").trim();
+  const topicOgImgTag = topicOgImg && !topicOgImg.startsWith("data:") ? `\n  <meta property="og:image" content="${escapeHtml(topicOgImg)}" />` : "";
   const listItems = topic.perspectives
     .map((p) => `<li>${escapeHtml(p)}</li>`)
     .join("\n");
@@ -252,7 +268,11 @@ function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[], 
 
   const relatedHtml = relatedTopics.length > 0
     ? `<section class="related"><h2>Related ${regionLabel} Debates</h2><div class="grid">${relatedTopics
-        .map((r) => `<a class="mini-card" href="/${r.region}/${r.slug}/"><span class="pill">${r.region.toUpperCase()}</span><strong>${escapeHtml(r.title)}</strong></a>`)
+        .map((r) => {
+          const rDesc = escapeHtml(buildMetaDescription(r.summary, r.title));
+          const rTag = Array.isArray(r.tags) && r.tags[0] ? `<span class="tag">${escapeHtml(String(r.tags[0]))}</span>` : "";
+          return `<a class="mini-card" href="/${r.region}/${r.slug}/"><div class="meta"><span class="pill">${r.region.toUpperCase()}</span>${rTag}</div><strong>${escapeHtml(r.title)}</strong><p class="card-summary">${rDesc}</p></a>`;
+        })
         .join("\n")}</div></section>`
     : "";
 
@@ -265,10 +285,18 @@ function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[], 
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>${escapeHtml(topic.title)} | ${regionLabel} Debate Brief</title>
-  <meta name="description" content="${escapeHtml(topic.summary)}" />
+  <title>${escapeHtml(topicTitleFull)}</title>
+  <meta name="description" content="${escapeHtml(topicMetaDesc)}" />
   <meta name="keywords" content="${escapeHtml((topic.tags || []).join(", "))}" />
   <link rel="canonical" href="${canonicalUrl}" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="US/CA Agenda Brief" />
+  <meta property="og:title" content="${escapeHtml(topicTitleFull)}" />
+  <meta property="og:description" content="${escapeHtml(topicMetaDesc)}" />
+  <meta property="og:url" content="${escapeHtml(canonicalUrl)}" />${topicOgImgTag}
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="${escapeHtml(topicTitleFull)}" />
+  <meta name="twitter:description" content="${escapeHtml(topicMetaDesc)}" />
   ${buildJsonLd(topic, canonicalUrl, regionLabel)}
   <style>
     * { box-sizing: border-box; }
@@ -387,8 +415,16 @@ function renderIndexPage(topics: Topic[], baseUrl: string, activeRegion?: "us" |
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>${escapeHtml(pageTitle)}</title>
-  <meta name="description" content="Visual briefs, policy debates, and public discourse across the United States and Canada." />
+  <meta name="description" content="${escapeHtml(buildMetaDescription("Visual briefs, policy debates, and public discourse across the United States and Canada.", pageTitle))}" />
   <link rel="canonical" href="${baseUrl}/${activeRegion ? `${activeRegion}/` : ""}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="US/CA Agenda Brief" />
+  <meta property="og:title" content="${escapeHtml(pageTitle)}" />
+  <meta property="og:description" content="${escapeHtml(buildMetaDescription("Visual briefs, policy debates, and public discourse across the United States and Canada.", pageTitle))}" />
+  <meta property="og:url" content="${escapeHtml(`${baseUrl}/${activeRegion ? `${activeRegion}/` : ""}`)}" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="${escapeHtml(pageTitle)}" />
+  <meta name="twitter:description" content="${escapeHtml(buildMetaDescription("Visual briefs, policy debates, and public discourse across the United States and Canada.", pageTitle))}" />
   <style>
     * { box-sizing: border-box; }
     body { font-family: system-ui, -apple-system, sans-serif; background: #f1f5f9; color: #0f172a; margin: 0; line-height: 1.55; }
