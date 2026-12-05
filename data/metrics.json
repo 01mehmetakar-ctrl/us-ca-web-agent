@@ -1,10 +1,4 @@
 {
-  "updatedAt": "2026-12-04T00:00:00.000Z",
-  "adNetwork": {
-    "mode": "crypto-ready-offchain",
-    "provider": "pending-review-or-direct",
-    "minPayoutUsd": 10,
-    "notes": "Keep ad slots off until traffic/domain criteria are met; log realized crypto/ad revenue here."
-  },
-  "topicMetrics": {}
+  "housing-affordability-debate": { "views": 142, "clicks": 19 },
+  "healthcare-wait-times-reform": { "views": 98, "clicks": 11 }
 }

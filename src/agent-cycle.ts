@@ -217,8 +217,14 @@ async function main() {
   let totalClicks = 0;
   let totalRevenue = 0;
 
+  const verifiedMetrics = await loadVerifiedMetricsMap();
   for (const topic of state.topics) {
     const m = incoming[topic.id] || incoming[topic.slug];
+    const vm = verifiedMetrics[topic.slug] || verifiedMetrics[topic.id] || verifiedMetrics[`${topic.region}/${topic.slug}`];
+    if (vm) {
+      if (typeof vm.views === "number") topic.views = vm.views;
+      if (typeof vm.clicks === "number") topic.clicks = vm.clicks;
+    }
     if (m) {
       if (typeof m.views === "number") { topic.prevViews = Number(topic.views || 0); topic.deltaViews = m.views - Number(topic.views || 0); topic.views = m.views; }
       if (typeof m.clicks === "number") { topic.prevClicks = Number(topic.clicks || 0); topic.clicks = m.clicks; }
@@ -310,6 +316,56 @@ function normalizeRegionFromContent(t: any, titleText: string, summaryText: stri
     return "ca";
   }
   return current;
+}
+
+async function loadVerifiedMetricsMap(): Promise<Record<string, { views?: number; clicks?: number }>> {
+  const map: Record<string, { views?: number; clicks?: number }> = {};
+  const localMetricsPath = path.join(ROOT, "data", "metrics.json");
+
+  const ingestPayload = (payload: any) => {
+    if (!payload || typeof payload !== "object") return;
+    const entries = Array.isArray(payload.items)
+      ? payload.items
+      : payload.topics && typeof payload.topics === "object"
+      ? Object.entries(payload.topics).map(([k, v]: any) => ({ key: k, ...(v || {}) }))
+      : Object.entries(payload).map(([k, v]: any) => ({ key: k, ...(v || {}) }));
+
+    for (const raw of entries) {
+      if (!raw || typeof raw !== "object") continue;
+      const key = String(raw.slug || raw.id || raw.key || raw.path || "").trim().split("/").filter(Boolean).join("/");
+      if (!key) continue;
+      const v = Number(raw.views);
+      const c = Number(raw.clicks);
+      const next: { views?: number; clicks?: number } = {};
+      if (Number.isFinite(v) && v >= 0) next.views = Math.floor(v);
+      if (Number.isFinite(c) && c >= 0) next.clicks = Math.floor(c);
+      if (next.views !== undefined || next.clicks !== undefined) {
+        map[key] = next;
+      }
+    }
+  };
+
+  if (fs.existsSync(localMetricsPath)) {
+    try {
+      ingestPayload(JSON.parse(fs.readFileSync(localMetricsPath, "utf8")));
+    } catch {}
+  }
+
+  const metricsUrl = String(process.env.METRICS_JSON_URL || "").trim();
+  if (metricsUrl && typeof fetch === "function") {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 8000);
+    try {
+      const res = await fetch(metricsUrl, { signal: controller.signal });
+      if (res.ok) {
+        ingestPayload(await res.json());
+      }
+    } catch {} finally {
+      clearTimeout(timer);
+    }
+  }
+
+  return map;
 }
 
 function scoreTopicNiche(t: any): number {
