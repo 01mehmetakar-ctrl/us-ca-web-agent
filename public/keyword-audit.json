@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T19:35:46.896Z",
-  "totalTopics": 43,
+  "generatedAt": "2026-12-05T19:41:10.729Z",
+  "totalTopics": 46,
   "report": [
     {
       "query": "US housing affordability 2026",
@@ -105,10 +105,10 @@
           ]
         },
         {
-          "id": "ca-manitoba-premier-polls-as-most-popular-in-canada-albertas-leader",
+          "id": "ca-canadians-win-1st-ever-world-title-in-womens-wheelchair-rugby",
           "region": "ca",
-          "slug": "manitoba-premier-polls-as-most-popular-in-canada-albertas-leader",
-          "title": "Canada Watch: Manitoba premier polls as most popular in Canada; Alberta’s leader...",
+          "slug": "canadians-win-1st-ever-world-title-in-womens-wheelchair-rugby",
+          "title": "Canada Watch: Canadians win 1st-ever world title in women's wheelchair rugby",
           "score": 11,
           "matched": [
             "canada"
@@ -130,7 +130,7 @@
           "region": "ca",
           "slug": "canadians-want-more-cpp-money-invested-at-home-poll-finds",
           "title": "Canada Watch: Canadians want more CPP money invested at home, poll...",
-          "score": 19,
+          "score": 23,
           "matched": [
             "canadian",
             "cost",
@@ -142,7 +142,7 @@
           "region": "ca",
           "slug": "canadian-economy-adds-24000-jobs-in-november-after-three-months",
           "title": "Canada Watch: Canadian economy adds 24,000 jobs in November after...",
-          "score": 19,
+          "score": 23,
           "matched": [
             "canadian",
             "cost",
@@ -150,10 +150,10 @@
           ]
         },
         {
-          "id": "ca-is-c-39-a-test-of-the-trust-canadians-have-placed-in-mark-carney",
+          "id": "ca-canadians-win-1st-ever-world-title-in-womens-wheelchair-rugby",
           "region": "ca",
-          "slug": "is-c-39-a-test-of-the-trust-canadians-have-placed-in-mark-carney",
-          "title": "Is C-39 a test of the trust Canadians have placed in Mark Carney?",
+          "slug": "canadians-win-1st-ever-world-title-in-womens-wheelchair-rugby",
+          "title": "Canada Watch: Canadians win 1st-ever world title in women's wheelchair rugby",
           "score": 9,
           "matched": [
             "canadian"
