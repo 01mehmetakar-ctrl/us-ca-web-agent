@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:32:22.535Z",
+  "generatedAt": "2026-12-05T19:35:46.896Z",
   "totalTopics": 43,
   "report": [
     {
@@ -14,7 +14,7 @@
           "region": "us",
           "slug": "housing-affordability-debate",
           "title": "Is U.S. Housing Affordability a Supply or Rate Problem?",
-          "score": 10,
+          "score": 18,
           "matched": [
             "housing",
             "affordability"
@@ -37,33 +37,38 @@
           "region": "ca",
           "slug": "hack-of-immigration-departments-access-card-system-compromises-d",
           "title": "Canada Watch: Hack of Immigration Department's access card system...",
-          "score": 26,
+          "score": 30,
           "matched": [
             "canada",
             "immigration",
-            "policy"
+            "policy",
+            "updates"
           ]
         },
         {
-          "id": "ca-manitoba-premier-polls-as-most-popular-in-canada-albertas-leader",
+          "id": "ca-indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f",
           "region": "ca",
-          "slug": "manitoba-premier-polls-as-most-popular-in-canada-albertas-leader",
-          "title": "Canada Watch: Manitoba premier polls as most popular in Canada; Alberta’s leader...",
-          "score": 15,
+          "slug": "indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f",
+          "title": "Canada Watch: India's Modi to visit Canada Dec. 11-12 as countries...",
+          "score": 23,
           "matched": [
             "canada",
-            "policy"
+            "immigration",
+            "policy",
+            "updates"
           ]
         },
         {
-          "id": "ca-canada-woos-state-politicians-with-disneyland-diplomacy",
+          "id": "ca-trumps-biggest-oil-deal-ever-with-venezuela-is-hitting-canadas-b",
           "region": "ca",
-          "slug": "canada-woos-state-politicians-with-disneyland-diplomacy",
-          "title": "Canada Watch: Canada woos state politicians with Disneyland diplomacy",
-          "score": 15,
+          "slug": "trumps-biggest-oil-deal-ever-with-venezuela-is-hitting-canadas-b",
+          "title": "Canada Watch: Trump’s ‘biggest oil deal’ ever with Venezuela is...",
+          "score": 23,
           "matched": [
             "canada",
-            "policy"
+            "immigration",
+            "policy",
+            "updates"
           ]
         }
       ],
@@ -77,6 +82,17 @@
         "relations"
       ],
       "topMatches": [
+        {
+          "id": "us-nvidia-controversy-complicates-us-china-relations",
+          "region": "us",
+          "slug": "nvidia-controversy-complicates-us-china-relations",
+          "title": "US Pulse: Nvidia controversy complicates US-China relations",
+          "score": 15,
+          "matched": [
+            "trade",
+            "relations"
+          ]
+        },
         {
           "id": "ca-indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f",
           "region": "ca",
@@ -97,16 +113,6 @@
           "matched": [
             "canada"
           ]
-        },
-        {
-          "id": "ca-canada-woos-state-politicians-with-disneyland-diplomacy",
-          "region": "ca",
-          "slug": "canada-woos-state-politicians-with-disneyland-diplomacy",
-          "title": "Canada Watch: Canada woos state politicians with Disneyland diplomacy",
-          "score": 11,
-          "matched": [
-            "canada"
-          ]
         }
       ],
       "coverageGap": false
@@ -120,31 +126,35 @@
       ],
       "topMatches": [
         {
+          "id": "ca-canadians-want-more-cpp-money-invested-at-home-poll-finds",
+          "region": "ca",
+          "slug": "canadians-want-more-cpp-money-invested-at-home-poll-finds",
+          "title": "Canada Watch: Canadians want more CPP money invested at home, poll...",
+          "score": 19,
+          "matched": [
+            "canadian",
+            "cost",
+            "living"
+          ]
+        },
+        {
+          "id": "ca-canadian-economy-adds-24000-jobs-in-november-after-three-months",
+          "region": "ca",
+          "slug": "canadian-economy-adds-24000-jobs-in-november-after-three-months",
+          "title": "Canada Watch: Canadian economy adds 24,000 jobs in November after...",
+          "score": 19,
+          "matched": [
+            "canadian",
+            "cost",
+            "living"
+          ]
+        },
+        {
           "id": "ca-is-c-39-a-test-of-the-trust-canadians-have-placed-in-mark-carney",
           "region": "ca",
           "slug": "is-c-39-a-test-of-the-trust-canadians-have-placed-in-mark-carney",
           "title": "Is C-39 a test of the trust Canadians have placed in Mark Carney?",
           "score": 9,
-          "matched": [
-            "canadian"
-          ]
-        },
-        {
-          "id": "ca-canadian-streamer-jacob-hillhouse-detained-by-ice-after-idiotic",
-          "region": "ca",
-          "slug": "canadian-streamer-jacob-hillhouse-detained-by-ice-after-idiotic",
-          "title": "Canada Watch: Canadian streamer Jacob Hillhouse detained by ICE...",
-          "score": 7,
-          "matched": [
-            "canadian"
-          ]
-        },
-        {
-          "id": "ca-canadians-want-more-cpp-money-invested-at-home-poll-finds",
-          "region": "ca",
-          "slug": "canadians-want-more-cpp-money-invested-at-home-poll-finds",
-          "title": "Canada Watch: Canadians want more CPP money invested at home, poll...",
-          "score": 7,
           "matched": [
             "canadian"
           ]
@@ -165,30 +175,35 @@
           "region": "us",
           "slug": "trump-pardons-jazz-singer-billie-holiday-dozens-of-others",
           "title": "US Pulse: Trump pardons jazz singer Billie Holiday, dozens of others",
-          "score": 6,
+          "score": 14,
           "matched": [
             "federal",
-            "policy"
+            "policy",
+            "changes"
           ]
         },
         {
-          "id": "ca-what-equity-looks-like-toronto-program-teaches-icu-staff-to-care",
-          "region": "ca",
-          "slug": "what-equity-looks-like-toronto-program-teaches-icu-staff-to-care",
-          "title": "‘What equity looks like’: Toronto program teaches ICU staff...",
-          "score": 4,
+          "id": "us-week-in-politics-jensen-huangs-senate-hearing-sticking-points-on",
+          "region": "us",
+          "slug": "week-in-politics-jensen-huangs-senate-hearing-sticking-points-on",
+          "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points...",
+          "score": 12,
           "matched": [
-            "policy"
+            "federal",
+            "policy",
+            "changes"
           ]
         },
         {
-          "id": "ca-manitoba-premier-polls-as-most-popular-in-canada-albertas-leader",
-          "region": "ca",
-          "slug": "manitoba-premier-polls-as-most-popular-in-canada-albertas-leader",
-          "title": "Canada Watch: Manitoba premier polls as most popular in Canada; Alberta’s leader...",
-          "score": 4,
+          "id": "us-historian-alexander-avia-examines-trump-administration-policies",
+          "region": "us",
+          "slug": "historian-alexander-avia-examines-trump-administration-policies",
+          "title": "US Pulse: Historian Alexander Aviña examines Trump administration...",
+          "score": 12,
           "matched": [
-            "policy"
+            "federal",
+            "policy",
+            "changes"
           ]
         }
       ],
