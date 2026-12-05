@@ -487,9 +487,34 @@ function main() {
   const urls: string[] = [`${BASE_URL}/`, `${BASE_URL}/us/`, `${BASE_URL}/ca/`];
 
   for (const topic of sortedTopics) {
+    const baseTags = new Set((topic.tags || []).map((x) => String(x).toLowerCase().trim()).filter(Boolean));
+    const baseWords = new Set(
+      String(topic.title || "")
+        .toLowerCase()
+        .replace(/[^a-z0-9\s]/g, " ")
+        .split(/\s+/)
+        .filter((w) => w.length >= 4)
+    );
     const related = sortedTopics
-      .filter((t) => t.region === topic.region && t.id !== topic.id)
-      .slice(0, 3);
+      .filter((t) => t.id !== topic.id)
+      .map((t) => {
+        let score = t.region === topic.region ? 3 : 0;
+        for (const tag of (t.tags || [])) {
+          if (baseTags.has(String(tag).toLowerCase().trim())) score += 4;
+        }
+        const words = String(t.title || "")
+          .toLowerCase()
+          .replace(/[^a-z0-9\s]/g, " ")
+          .split(/\s+/)
+          .filter((w) => w.length >= 4);
+        for (const w of words) {
+          if (baseWords.has(w)) score += 2;
+        }
+        return { topic: t, score };
+      })
+      .sort((a, b) => b.score - a.score || Date.parse(b.topic.updatedAt) - Date.parse(a.topic.updatedAt))
+      .slice(0, 3)
+      .map((x) => x.topic);
     const dir = path.join(PUBLIC_DIR, topic.region, topic.slug);
     ensureDir(dir);
     fs.writeFileSync(path.join(dir, "index.html"), renderTopicPage(topic, BASE_URL, related), "utf8");

@@ -157,6 +157,20 @@ function extractKeywords(title: string, region: "us" | "ca", channel: "news" | "
   return [...baseTags, ...unique];
 }
 
+function extractConcreteFacts(title: string, summary: string): string[] {
+  const combined = `${title} ${summary}`.replace(/\s+/g, " ").trim();
+  const facts: string[] = [];
+  const figures = combined.match(/(?:\$\s?\d[\d,.]*(?:\s?(?:billion|million|thousand|k|m|b))?|\d[\d,.]*\s?%|\b20\d{2}\b)/gi);
+  if (figures && figures.length > 0) {
+    facts.push(`Key figures/dates mentioned: ${Array.from(new Set(figures.map((x) => x.trim()))).slice(0, 4).join(", ")}.`);
+  }
+  const entities = combined.match(/\b(?:Manitoba|Ontario|Alberta|Quebec|British Columbia|Ottawa|Toronto|Washington|California|Texas|New York|Congress|Senate|House|Supreme Court|Bank of Canada|Federal Reserve|ICE|FBI|NVIDIA|NATO)\b/g);
+  if (entities && entities.length > 0) {
+    facts.push(`Named actors/jurisdictions: ${Array.from(new Set(entities)).slice(0, 4).join(", ")}.`);
+  }
+  return facts;
+}
+
 function buildPerspectives(
   region: "us" | "ca",
   channel: "news" | "x-debate",
@@ -164,16 +178,25 @@ function buildPerspectives(
   summary: string
 ): string[] {
   const scope = region === "us" ? "U.S. federal, state, and local" : "Canadian federal, provincial, and municipal";
-  const conversationNote =
+  const facts = extractConcreteFacts(title, summary);
+  const lead = summary && summary.length > 25 ? summary : title;
+  const angle =
     channel === "x-debate"
-      ? "Social & X/Twitter discourse angle: Online commentators and policy voices are actively contesting framing, accountability, and real-world impact."
-      : "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.";
+      ? `Public discussion around "${title}" focuses on how ${scope} actors frame the issue and what immediate effects are being debated.`
+      : `Reporting on "${title}" examines concrete developments, institutional decisions, and practical consequences across ${scope} jurisdictions.`;
 
-  return [
-    "Core brief: " + summary,
-    conversationNote,
-    "Stakeholder tension across " + scope + " contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses."
+  const out: string[] = [
+    "Core brief: " + lead,
+    angle
   ];
+
+  if (facts.length > 0) {
+    out.push("Reported specifics: " + facts.join(" "));
+  } else {
+    out.push(`Follow-up focus for "${title}": official announcements, implementation details, and direct impacts on affected ${region === "us" ? "U.S." : "Canadian"} residents and sectors.`);
+  }
+
+  return out;
 }
 
 async function fetchSingleFeed(source: FeedSource, limitPerFeed = 3): Promise<FeedTopicCandidate[]> {
@@ -219,8 +242,8 @@ async function fetchSingleFeed(source: FeedSource, limitPerFeed = 3): Promise<Fe
         : new Date().toISOString();
 
       const summary = rawDesc && rawDesc.length > 25
-        ? rawDesc.slice(0, 260)
-        : "Ongoing " + (source.region === "us" ? "U.S." : "Canadian") + " discussion and debate around: " + title + ".";
+        ? rawDesc.slice(0, 260).trim()
+        : `${title} — ${source.name} (${source.region === "us" ? "United States" : "Canada"}).`;
 
       results.push({
         id: source.region + "-" + slug,

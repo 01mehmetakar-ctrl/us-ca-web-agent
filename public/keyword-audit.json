@@ -1,0 +1,198 @@
+{
+  "generatedAt": "2026-12-05T19:29:36.498Z",
+  "totalTopics": 43,
+  "report": [
+    {
+      "query": "US housing affordability 2026",
+      "tokens": [
+        "housing",
+        "affordability"
+      ],
+      "topMatches": [
+        {
+          "id": "us-housing-affordability",
+          "region": "us",
+          "slug": "housing-affordability-debate",
+          "title": "Is U.S. Housing Affordability a Supply or Rate Problem?",
+          "score": 10,
+          "matched": [
+            "housing",
+            "affordability"
+          ]
+        }
+      ],
+      "coverageGap": false
+    },
+    {
+      "query": "Canada immigration policy updates",
+      "tokens": [
+        "canada",
+        "immigration",
+        "policy",
+        "updates"
+      ],
+      "topMatches": [
+        {
+          "id": "ca-hack-of-immigration-departments-access-card-system-compromises-d",
+          "region": "ca",
+          "slug": "hack-of-immigration-departments-access-card-system-compromises-d",
+          "title": "Canada Watch: Hack of Immigration Department's access card system...",
+          "score": 26,
+          "matched": [
+            "canada",
+            "immigration",
+            "policy"
+          ]
+        },
+        {
+          "id": "ca-manitoba-premier-polls-as-most-popular-in-canada-albertas-leader",
+          "region": "ca",
+          "slug": "manitoba-premier-polls-as-most-popular-in-canada-albertas-leader",
+          "title": "Canada Watch: Manitoba premier polls as most popular in Canada; Alberta’s leader...",
+          "score": 15,
+          "matched": [
+            "canada",
+            "policy"
+          ]
+        },
+        {
+          "id": "ca-canada-woos-state-politicians-with-disneyland-diplomacy",
+          "region": "ca",
+          "slug": "canada-woos-state-politicians-with-disneyland-diplomacy",
+          "title": "Canada Watch: Canada woos state politicians with Disneyland diplomacy",
+          "score": 15,
+          "matched": [
+            "canada",
+            "policy"
+          ]
+        }
+      ],
+      "coverageGap": false
+    },
+    {
+      "query": "US Canada trade relations",
+      "tokens": [
+        "canada",
+        "trade",
+        "relations"
+      ],
+      "topMatches": [
+        {
+          "id": "ca-indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f",
+          "region": "ca",
+          "slug": "indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f",
+          "title": "Canada Watch: India's Modi to visit Canada Dec. 11-12 as countries...",
+          "score": 13,
+          "matched": [
+            "canada",
+            "trade"
+          ]
+        },
+        {
+          "id": "ca-manitoba-premier-polls-as-most-popular-in-canada-albertas-leader",
+          "region": "ca",
+          "slug": "manitoba-premier-polls-as-most-popular-in-canada-albertas-leader",
+          "title": "Canada Watch: Manitoba premier polls as most popular in Canada; Alberta’s leader...",
+          "score": 11,
+          "matched": [
+            "canada"
+          ]
+        },
+        {
+          "id": "ca-canada-woos-state-politicians-with-disneyland-diplomacy",
+          "region": "ca",
+          "slug": "canada-woos-state-politicians-with-disneyland-diplomacy",
+          "title": "Canada Watch: Canada woos state politicians with Disneyland diplomacy",
+          "score": 11,
+          "matched": [
+            "canada"
+          ]
+        }
+      ],
+      "coverageGap": false
+    },
+    {
+      "query": "Canadian cost of living",
+      "tokens": [
+        "canadian",
+        "cost",
+        "living"
+      ],
+      "topMatches": [
+        {
+          "id": "ca-is-c-39-a-test-of-the-trust-canadians-have-placed-in-mark-carney",
+          "region": "ca",
+          "slug": "is-c-39-a-test-of-the-trust-canadians-have-placed-in-mark-carney",
+          "title": "Is C-39 a test of the trust Canadians have placed in Mark Carney?",
+          "score": 9,
+          "matched": [
+            "canadian"
+          ]
+        },
+        {
+          "id": "ca-canadian-streamer-jacob-hillhouse-detained-by-ice-after-idiotic",
+          "region": "ca",
+          "slug": "canadian-streamer-jacob-hillhouse-detained-by-ice-after-idiotic",
+          "title": "Canada Watch: Canadian streamer Jacob Hillhouse detained by ICE...",
+          "score": 7,
+          "matched": [
+            "canadian"
+          ]
+        },
+        {
+          "id": "ca-canadians-want-more-cpp-money-invested-at-home-poll-finds",
+          "region": "ca",
+          "slug": "canadians-want-more-cpp-money-invested-at-home-poll-finds",
+          "title": "Canada Watch: Canadians want more CPP money invested at home, poll...",
+          "score": 7,
+          "matched": [
+            "canadian"
+          ]
+        }
+      ],
+      "coverageGap": false
+    },
+    {
+      "query": "US federal policy changes",
+      "tokens": [
+        "federal",
+        "policy",
+        "changes"
+      ],
+      "topMatches": [
+        {
+          "id": "us-trump-pardons-jazz-singer-billie-holiday-dozens-of-others",
+          "region": "us",
+          "slug": "trump-pardons-jazz-singer-billie-holiday-dozens-of-others",
+          "title": "US Pulse: Trump pardons jazz singer Billie Holiday, dozens of others",
+          "score": 6,
+          "matched": [
+            "federal",
+            "policy"
+          ]
+        },
+        {
+          "id": "ca-what-equity-looks-like-toronto-program-teaches-icu-staff-to-care",
+          "region": "ca",
+          "slug": "what-equity-looks-like-toronto-program-teaches-icu-staff-to-care",
+          "title": "‘What equity looks like’: Toronto program teaches ICU staff...",
+          "score": 4,
+          "matched": [
+            "policy"
+          ]
+        },
+        {
+          "id": "ca-manitoba-premier-polls-as-most-popular-in-canada-albertas-leader",
+          "region": "ca",
+          "slug": "manitoba-premier-polls-as-most-popular-in-canada-albertas-leader",
+          "title": "Canada Watch: Manitoba premier polls as most popular in Canada; Alberta’s leader...",
+          "score": 4,
+          "matched": [
+            "policy"
+          ]
+        }
+      ],
+      "coverageGap": false
+    }
+  ]
+}
