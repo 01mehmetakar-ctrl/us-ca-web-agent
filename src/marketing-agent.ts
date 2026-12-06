@@ -1,5 +1,6 @@
 import fs from "fs";
 import path from "path";
+import { execSync } from "child_process";
 
 const dataDir = path.join(process.cwd(), "data");
 const publicDir = path.join(process.cwd(), "public");
@@ -43,6 +44,7 @@ const campaigns = ranked.map(({ t, distScore }: any, i: number) => {
   const pageUrl = slug ? `${baseUrl}/${region.toLowerCase()}/${slug}/` : `${baseUrl}/${region.toLowerCase()}/`;
   const title = String(t?.title || "").trim();
   const matchedLead = leads.find((l: any) => String(l?.region || "US").toUpperCase() === region) || leads[0] || {};
+  const isMineCandidate = i < 4 || distScore >= 100;
 
   return {
     rank: i + 1,
@@ -52,9 +54,12 @@ const campaigns = ranked.map(({ t, distScore }: any, i: number) => {
     pageUrl,
     loopStage: "find-bring-enrich-send-watch-read",
     nicheSignalSource: matchedLead.channel || "regional-community-thread",
-    historicalEvidenceAngle: {
-      precedentFocus: matchedLead.historicalAngle || "Earlier regional records and prior cycles",
-      evidenceCheck: matchedLead.evidenceFocus || "Documented facts vs. competing explanations"
+    depthLoops: {
+      cycle1_initialBrief: `Initial brief & core context for "${title}" (${region}).`,
+      cycle2_precedentAndEvidence: matchedLead.historicalAngle || `Cross-check "${title}" against earlier regional records, prior cycles, and documented counter-evidence.`,
+      cycle3_mineDoubleDown: isMineCandidate
+        ? `High-traction candidate: push long-tail regional sub-angles, follow-up indicators, and targeted return notes back to ${matchedLead.channel || "active threads"}.`
+        : `Monitor initial dwell & click signal before escalating to a 3rd-wave expansion.`
     },
     okxFreeAgentTask: {
       budgetMode: "free-only-zero-spend",
@@ -63,8 +68,8 @@ const campaigns = ranked.map(({ t, distScore }: any, i: number) => {
     },
     returnDrafts: {
       threadValueReply: `Comparing "${title}" against earlier regional records and documented trade-offs changes what stands out—full historical & evidence breakdown here: ${pageUrl}`,
-      shortSocialNote: `[${region}] Not just today's headline on "${title}"—see past regional precedents & evidence here: ${pageUrl}`,
-      communityDigestNote: `Mapped earlier regional cases, documented counterpoints, and current claims for "${title}" so you can judge what repeats vs. what is new: ${pageUrl}`
+      cycle2FollowUpReply: `Follow-up check on "${title}": looking at past regional precedents alongside current claims highlights where evidence holds and where gaps remain: ${pageUrl}`,
+      shortSocialNote: `[${region}] Precedents + evidence on "${title}" — read full brief: ${pageUrl}`
     },
     gradualLevel: i < 4 ? "level-1-gradual-core" : i < 8 ? "level-2-gradual-expanded" : "level-3-gradual-tail"
   };
@@ -75,11 +80,12 @@ const plan = {
   agent: "marketing-growth-agent",
   costPolicy: "zero-spend-free-okx-only",
   loopModel: "find-bring-enrich-send-watch-read",
+  escalationPolicy: "double-down-on-high-traction-topics-via-2nd-and-3rd-cycles",
   antiClicheMode: "evidence-and-precedent-first",
   geoTargets: ["US", "CA"],
   pacingPolicy: {
     style: "gradual-stepwise-organic",
-    rule: "Increase reach gradually across tiers, prioritize real dwell and multi-section reading over raw bot clicks, and maintain US/CA geo consistency."
+    rule: "Scale gradually across tiers, double down with 2nd/3rd cycles where engagement/dwell rises, and keep US/CA geo consistency without artificial click spikes."
   },
   trackedKeywords: Array.isArray(audit?.results) ? audit.results.length : 0,
   nicheLeadsCount: leads.length,
@@ -88,4 +94,8 @@ const plan = {
 
 fs.writeFileSync(planOutPath, JSON.stringify(plan, null, 2), "utf8");
 fs.writeFileSync(pubOutPath, JSON.stringify({ generatedAt: plan.generatedAt, count: campaigns.length, campaigns }, null, 2), "utf8");
-console.log(`Generated ${campaigns.length} evidence-first campaigns -> data/marketing-plan.json`);
+console.log(`Generated ${campaigns.length} multi-cycle campaigns -> data/marketing-plan.json`);
+
+if (process.env.RUN_BUILD_AFTER_MARKETING === "1") {
+  execSync("npx tsx src/build-site.ts", { stdio: "inherit" });
+}

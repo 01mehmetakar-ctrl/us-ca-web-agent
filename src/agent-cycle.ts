@@ -682,3 +682,8 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
 }
 
 main();
+
+  try {
+    const { execSync } = require("child_process");
+    execSync("npx tsx src/marketing-agent.ts", { stdio: "inherit" });
+  } catch {}
