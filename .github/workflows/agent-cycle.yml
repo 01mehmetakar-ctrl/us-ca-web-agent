@@ -42,4 +42,14 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/ public/
-          git diff --staged --quiet || (git commit -m "chore: update agent state, briefs, and metrics" && git push)
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update agent state, briefs, and metrics"
+            if ! git pull --rebase --autostash origin main; then
+              git rebase --abort || true
+              git checkout --theirs -- data/ public/ || true
+              git add data/ public/
+              git commit --amend --no-edit || true
+              git pull --no-rebase origin main -X ours || true
+            fi
+            git push origin main
+          fi
