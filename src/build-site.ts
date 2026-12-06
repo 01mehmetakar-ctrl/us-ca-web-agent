@@ -215,75 +215,8 @@ const DIVERSE_FALLBACK_PHOTOS = [
 
 const USED_CARD_IMAGES = new Set<string>();
 
-const STRICT_UNIQUE_PHOTOS = [
-  "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1526470608268-f674ce90ebd4?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1501466044931-626978124377?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1444653614773-995cb1ef9efa?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
-];
 
-let CARD_RENDER_COUNTER = 0;
-
-function dedupeCardMediaUrl(rawUrl: string, topic: any, index = 0): string {
-  const seq = Number.isFinite(index) && index > 0 ? index : CARD_RENDER_COUNTER++;
-  const keyStr = String(topic?.slug || topic?.id || topic?.title || seq);
-  const hash = typeof hashCardKey === "function"
-    ? hashCardKey(keyStr + "::" + seq)
-    : Math.abs(keyStr.split("").reduce((a: number, c: string) => ((a << 5) - a + c.charCodeAt(0)) | 0, 23));
-
-  const clean = String(rawUrl || "").trim();
-  const isExternalPhoto = /^https:\/\/images\.unsplash\.com\//i.test(clean);
-
-  if (isExternalPhoto && !USED_CARD_IMAGES.has(clean)) {
-    USED_CARD_IMAGES.add(clean);
-    return clean;
-  }
-
-  for (let i = 0; i < STRICT_UNIQUE_PHOTOS.length; i++) {
-    const idx = (hash + seq + i) % STRICT_UNIQUE_PHOTOS.length;
-    const candidate = STRICT_UNIQUE_PHOTOS[idx];
-    if (!USED_CARD_IMAGES.has(candidate)) {
-      USED_CARD_IMAGES.add(candidate);
-      return candidate;
-    }
-  }
-
-  USED_CARD_IMAGES.clear();
-  const fallback = STRICT_UNIQUE_PHOTOS[(hash + seq) % STRICT_UNIQUE_PHOTOS.length];
-  USED_CARD_IMAGES.add(fallback);
-  return fallback;
-}
-
-function renderCardMedia(topic: Topic, index = 0): string {
-  const fallbackSvg = typeof makeFallbackSvgDataUri === "function" ? makeFallbackSvgDataUri(topic) : "";
-  const chosenUrl = dedupeCardMediaUrl(topic?.imageUrl || "", topic, index);
-  const primarySrc = escapeHtml(chosenUrl);
-  const fallbackSrc = escapeHtml(fallbackSvg || STRICT_UNIQUE_PHOTOS[0]);
-  const alt = escapeHtml(sanitizePlainText(topic?.title || "Agenda visual") || "Agenda visual");
-  return `<div class="card-media"><img src="${primarySrc}" alt="${alt}" loading="lazy" onerror="this.onerror=null;this.src='${fallbackSrc}';" /></div>`;
-}
-
-const TOPIC_HERO_GALLERY = [
+const UNIFIED_TOPIC_IMAGES = [
   "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&q=80",
   "https://images.unsplash.com/photo-1526470608268-f674ce90ebd4?auto=format&fit=crop&w=1200&q=80",
   "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
@@ -302,63 +235,35 @@ const TOPIC_HERO_GALLERY = [
   "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80"
 ];
 
-const INLINE_AI_SCENES = [
-  {
-    src: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    mood: "Cinematic Depth & Amber Rim FX",
-    caption: "AI-styled atmospheric frame highlighting institutional tension, policy signals, and real-world impact."
-  },
-  {
-    src: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
-    mood: "Atmospheric Glow & Vignette FX",
-    caption: "Visual interlude illustrating broader strategic shifts, cross-border dynamics, and public debate."
-  },
-  {
-    src: "https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=1200&q=80",
-    mood: "Soft Focus & Light Bloom FX",
-    caption: "Editorial mood frame framing everyday stakes, civic accountability, and emerging policy choices."
-  },
-  {
-    src: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80",
-    mood: "Dusk Contrast & Lens Haze FX",
-    caption: "Scene interlude capturing negotiation momentum, institutional scrutiny, and stakeholder trade-offs."
-  }
-];
-
-function stableTopicHash(seedStr: string): number {
-  const s = String(seedStr || "agenda");
+function fnv1aTopicHash(input: string): number {
+  const str = String(input || "agenda-item");
   let h = 2166136261;
-  for (let i = 0; i < s.length; i++) {
-    h ^= s.charCodeAt(i);
+  for (let i = 0; i < str.length; i++) {
+    h ^= str.charCodeAt(i);
     h = Math.imul(h, 16777619);
   }
   return Math.abs(h >>> 0);
 }
 
-function renderTopicHeroMedia(topic: Topic): string {
+function resolveTopicPrimaryImage(topic: any): string {
+  const key = String(topic?.slug || topic?.id || topic?.title || "topic");
+  const idx = fnv1aTopicHash(key) % UNIFIED_TOPIC_IMAGES.length;
   const raw = String(topic?.imageUrl || "").trim();
-  const h = stableTopicHash(String(topic?.slug || topic?.id || topic?.title || "hero"));
-  const chosen = /^https?:///i.test(raw) ? raw : TOPIC_HERO_GALLERY[h % TOPIC_HERO_GALLERY.length];
-  const fallback = TOPIC_HERO_GALLERY[(h + 1) % TOPIC_HERO_GALLERY.length];
-  const alt = escapeHtml(sanitizePlainText(topic?.title || "Story lead visual") || "Story lead visual");
-  return `<div class="hero-media" style="max-width:100%;overflow:hidden;border-radius:14px;"><img src="${escapeHtml(chosen)}" alt="${alt}" style="width:100%;max-height:360px;object-fit:cover;display:block;" onerror="this.onerror=null;this.src='${escapeHtml(fallback)}';" /></div>`;
+  if (/^https?:///i.test(raw) && !raw.includes("data:image")) {
+    return raw;
+  }
+  return UNIFIED_TOPIC_IMAGES[idx];
 }
 
-function renderSecondParagraphAiVisual(topic: Topic): string {
-  const h = stableTopicHash(String(topic?.slug || topic?.id || topic?.title || "inline") + "::second-visual");
-  const scene = INLINE_AI_SCENES[h % INLINE_AI_SCENES.length];
-  const alt = escapeHtml(sanitizePlainText((topic?.title || "Editorial scene") + " — " + scene.mood));
-  return `<figure class="ai-editorial-interlude" style="margin:20px 0;padding:12px;border-radius:14px;border:1px solid rgba(148,163,184,0.28);background:linear-gradient(135deg,rgba(15,23,42,0.06),rgba(30,41,59,0.03));box-shadow:0 10px 28px rgba(15,23,42,0.08);">
-    <div style="position:relative;overflow:hidden;border-radius:10px;">
-      <img src="${escapeHtml(scene.src)}" alt="${alt}" loading="lazy" style="width:100%;height:230px;object-fit:cover;display:block;filter:contrast(1.08) saturate(1.15);" />
-      <div style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 75% 25%, rgba(56,189,248,0.22), transparent 55%), linear-gradient(180deg, rgba(2,6,23,0.06) 0%, rgba(2,6,23,0.42) 100%);"></div>
-    </div>
-    <figcaption style="margin-top:8px;display:flex;flex-direction:column;gap:2px;">
-      <span style="font-size:11px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;color:#0284c7;">${escapeHtml(scene.mood)}</span>
-      <span style="font-size:12.5px;line-height:1.5;opacity:0.88;">${escapeHtml(scene.caption)}</span>
-    </figcaption>
-  </figure>`;
+function renderCardMedia(topic: Topic, _index = 0): string {
+  const primaryUrl = resolveTopicPrimaryImage(topic);
+  const key = String(topic?.slug || topic?.id || topic?.title || "topic");
+  const fallbackUrl = UNIFIED_TOPIC_IMAGES[(fnv1aTopicHash(key) + 1) % UNIFIED_TOPIC_IMAGES.length];
+  const alt = escapeHtml(sanitizePlainText(topic?.title || "Agenda visual") || "Agenda visual");
+  return `<div class="card-media"><img src="${escapeHtml(primaryUrl)}" alt="${alt}" loading="lazy" onerror="this.onerror=null;this.src='${escapeHtml(fallbackUrl)}';" /></div>`;
 }
+
+
 
 
 function renderAdSlot(slotName: string): string {
@@ -560,17 +465,7 @@ function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[], 
     </article>
     
 
-        <!-- ENGLISH_NARRATIVE_SECOND_VISUAL_V4 -->
-        <div class="dossier-narrative-block" style="margin:18px 0;padding:16px;border-radius:12px;border:1px solid rgba(148,163,184,0.25);">
-          <h3 style="margin:0 0 8px;font-size:1.02rem;">Policy Context &amp; Broader Developments</h3>
-          <p style="margin:0 0 12px;line-height:1.7;">${escapeHtml(sanitizePlainText(topic.summary || "") || (sanitizePlainText(topic.title) + " is drawing sustained attention across policy circles, institutions, and public commentators."))}</p>
-          ${renderSecondParagraphAiVisual(topic)}
-          <p style="margin:12px 0 0;line-height:1.7;opacity:0.92;">Decision-makers, advocacy groups, and regional stakeholders are weighing how near-term measures interact with longer-term governance, economic costs, and public trust across ${escapeHtml(String(topic.region || "US").toUpperCase())}.</p>
-        </div>
-        <div class="dossier-secondary-block" style="margin:18px 0;padding:16px;border-radius:12px;border:1px solid rgba(148,163,184,0.25);">
-          <h3 style="margin:0 0 8px;font-size:1.02rem;">Key Counterarguments &amp; What to Watch Next</h3>
-          <p style="margin:0;line-height:1.7;">Supporters point to urgency and institutional clarity, while critics raise concerns over implementation details, budget trade-offs, and downstream effects tracked in related briefs below.</p>
-        </div>
+        ${renderExtendedArticleBody(topic)}
 ${relatedHtml}
   </div>
   <script>
