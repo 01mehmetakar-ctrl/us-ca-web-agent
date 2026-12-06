@@ -214,46 +214,60 @@ const DIVERSE_FALLBACK_PHOTOS = [
 
 const USED_CARD_IMAGES = new Set<string>();
 
+const CURATED_DISTINCT_PHOTOS = [
+  "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1526470608268-f674ce90ebd4?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1501466044931-626978124377?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=900&q=80"
+];
+
+const USED_CARD_IMAGES = new Set<string>();
+
 function dedupeCardMediaUrl(rawUrl: string, topic: any, index = 0): string {
   const keyStr = String(topic?.slug || topic?.id || topic?.title || index);
   const hash = typeof hashCardKey === "function"
     ? hashCardKey(keyStr + "::" + index)
-    : Math.abs(keyStr.split("").reduce((a: number, c: string) => ((a << 5) - a + c.charCodeAt(0)) | 0, 13));
+    : Math.abs(keyStr.split("").reduce((a: number, c: string) => ((a << 5) - a + c.charCodeAt(0)) | 0, 17));
 
   const clean = String(rawUrl || "").trim();
-  const isValid = /^https?:///i.test(clean);
+  const isHttp = /^https?:///i.test(clean);
 
-  if (isValid && !USED_CARD_IMAGES.has(clean)) {
+  if (isHttp && !USED_CARD_IMAGES.has(clean)) {
     USED_CARD_IMAGES.add(clean);
     return clean;
   }
 
-  for (let offset = 0; offset < DIVERSE_FALLBACK_PHOTOS.length; offset++) {
-    const candidate = DIVERSE_FALLBACK_PHOTOS[(hash + offset) % DIVERSE_FALLBACK_PHOTOS.length];
+  for (let i = 0; i < CURATED_DISTINCT_PHOTOS.length; i++) {
+    const candidate = CURATED_DISTINCT_PHOTOS[(hash + index + i) % CURATED_DISTINCT_PHOTOS.length];
     if (!USED_CARD_IMAGES.has(candidate)) {
       USED_CARD_IMAGES.add(candidate);
       return candidate;
     }
   }
 
-  return DIVERSE_FALLBACK_PHOTOS[hash % DIVERSE_FALLBACK_PHOTOS.length];
+  return CURATED_DISTINCT_PHOTOS[(hash + index) % CURATED_DISTINCT_PHOTOS.length];
 }
 
-function renderCardMedia(topic: Topic): string {
-  const svgFallback = makeFallbackSvgDataUri(topic);
-  const hasTopicImage = Boolean(topic.imageUrl && /^https?:\/\//i.test(topic.imageUrl));
-  const stockPhoto = pickStockPhotoUrl(topic);
-  const primarySrc = escapeHtml(dedupeCardMediaUrl(hasTopicImage ? topic.imageUrl! : stockPhoto, topic, 0));
-  const fallbackSrc = hasTopicImage
-    ? escapeHtml(stockPhoto)
-    : svgFallback.replaceAll("'", "%27");
-  const alt = escapeHtml(topic.title);
-
-  return `
-    <div class="card-media">
-      <img src="${primarySrc}" alt="${alt}" loading="lazy" onerror="this.onerror=null;this.src='${fallbackSrc}';" />
-    </div>
-  `;
+function renderCardMedia(topic: Topic, index = 0): string {
+  const stockPhoto = typeof pickStockPhotoUrl === "function" ? pickStockPhotoUrl(topic) : CURATED_DISTINCT_PHOTOS[0];
+  const fallbackSvg = typeof makeFallbackSvgDataUri === "function" ? makeFallbackSvgDataUri(topic) : "";
+  const chosenUrl = dedupeCardMediaUrl(topic?.imageUrl || stockPhoto, topic, index);
+  const primarySrc = escapeHtml(chosenUrl);
+  const fallbackSrc = escapeHtml(fallbackSvg || stockPhoto);
+  const alt = escapeHtml(sanitizePlainText(topic?.title || "Agenda visual") || "Agenda visual");
+  return `<div class="card-media"><img src="${primarySrc}" alt="${alt}" loading="lazy" onerror="this.onerror=null;this.src='${fallbackSrc}';" /></div>`;
 }
 
 function renderAdSlot(slotName: string): string {
@@ -455,7 +469,23 @@ ${typeof renderCinematicInlineInterlude === "function" ? renderCinematicInlineIn
         ${renderAdSlot("mid-content")}
       </div>
     </article>
-    ${relatedHtml}
+    
+<!-- INNER_EDITORIAL_EXPANSION_V2 -->
+${typeof renderImportanceBadgeRow === "function" ? renderImportanceBadgeRow(topic) : ""}
+<section class="editorial-deep-narrative" style="margin:18px 0;padding:16px;border-radius:12px;border:1px solid rgba(148,163,184,0.24);">
+  <h2 style="margin:0 0 8px;font-size:1.08rem;">Sahne Bağlamı ve Gelişmelerin Seyri</h2>
+  <p style="margin:0 0 10px;line-height:1.7;">${escapeHtml(sanitizePlainText(topic.summary || topic.description || "") || (sanitizePlainText(topic.title) + " gelişmesine ilişkin kurumlar, yerel yönetimler ve kamuoyu arasındaki tartışma ekseni derinleşiyor."))}</p>
+  <p style="margin:0;line-height:1.7;opacity:0.92;">Bölgesel etkiler, yasal/idari adımlar ve sahadaki olası yansımalar ${escapeHtml(String(topic.region || "US").toUpperCase())} gündeminde yakından izlenirken, bağlantılı dosyalar okuyucunun konuyu çok boyutlu değerlendirmesini sağlar.</p>
+</section>
+${typeof renderCinematicInlineInterlude === "function" ? renderCinematicInlineInterlude(topic, 1, false) : ""}
+<section class="editorial-follow-up-notes" style="margin:18px 0;padding:16px;border-radius:12px;border:1px solid rgba(148,163,184,0.24);">
+  <h2 style="margin:0 0 8px;font-size:1.08rem;">İzlenecek Başlıklar ve Karşıt Görüşler</h2>
+  <p style="margin:0;line-height:1.7;">Karar alıcıların atacağı sonraki adımlar, kamuoyu tepkileri ve ilgili alt dosyalar aşağıdaki öneri katmanında sürdürülür.</p>
+</section>
+${typeof renderInnerDossierRichBlock === "function" ? renderInnerDossierRichBlock(topic, relatedTopics) : ""}
+${typeof renderHyperlocalLayerExpansion === "function" ? renderHyperlocalLayerExpansion(topic) : ""}
+
+${relatedHtml}
   </div>
   <script>
     (function () {
@@ -547,7 +577,7 @@ function renderIndexPage(topics: Topic[], baseUrl: string, activeRegion?: "us" |
       return `
         <article class="card">
           <a class="card-link" href="${href}">
-            ${renderCardMedia(t)}
+            ${renderCardMedia(t, typeof idx === 'number' ? idx : 0)}
             <div class="card-body">
               <div class="card-meta">
                 <span class="badge ${t.region}">${regionBadge}</span>
