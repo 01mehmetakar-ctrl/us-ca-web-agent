@@ -483,7 +483,7 @@ function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[], 
       });
     })();
   </script>
-${typeof topic !== "undefined" && typeof topics !== "undefined" ? renderRelatedDossiersBlock(topic, topics) : ""}
+${typeof topic !== "undefined" && typeof topics !== "undefined" ? renderInnerDossierRichBlock(topic, topics) + renderRelatedDossiersBlock(topic, topics) : ""}
 </body>
 </html>`;
 }
