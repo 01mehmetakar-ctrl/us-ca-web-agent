@@ -1,4 +1,87 @@
 
+function evaluateLocalImportance(item: any): {
+  importanceScore: number;
+  passedThreshold: boolean;
+  priorityTier: "high" | "medium" | "filtered";
+  reasons: string[];
+} {
+  const title = String(item?.title || "").trim();
+  const body = String(item?.summary || item?.excerpt || item?.description || "").trim();
+  const combined = (title + " " + body).toLowerCase();
+  const reasons: string[] = [];
+  let score = 20;
+
+  if (title.length >= 24) {
+    score += 10;
+    reasons.push("descriptive-title");
+  }
+  if (body.length >= 60) {
+    score += 12;
+    reasons.push("substantive-context");
+  }
+  if (/\b(fire|emergency|evacuation|outage|grid|water|transit|strike|court|hearing|policy|bill|health|hospital|outbreak|campus|university|college|cafeteria|canteen|municipal|mayor|council|county|provincial)\b/i.test(combined)) {
+    score += 24;
+    reasons.push("high-impact-civic-or-campus");
+  }
+  if (/\b(\d+(st|nd|rd|th)\s+(street|st|avenue|ave|road|rd|blvd)|wisconsin|ontario|quebec|british columbia|alberta|manitoba|toronto|vancouver|montreal|chicago|houston|seattle|boston)\b/i.test(combined)) {
+    score += 14;
+    reasons.push("specific-locale");
+  }
+  if (/\b(rumor|unverified|clickbait|sponsored|promo|ad)\b/i.test(combined)) {
+    score -= 25;
+    reasons.push("low-trust-penalty");
+  }
+  if (title.length < 12 && body.length < 25) {
+    score -= 20;
+    reasons.push("thin-content-penalty");
+  }
+
+  const importanceScore = Math.max(0, Math.min(100, score));
+  const passedThreshold = importanceScore >= 42;
+  const priorityTier: "high" | "medium" | "filtered" =
+    importanceScore >= 68 ? "high" : passedThreshold ? "medium" : "filtered";
+
+  return { importanceScore, passedThreshold, priorityTier, reasons };
+}
+
+function syncLocalDispatchesPool(items: any[]): void {
+  const list = Array.isArray(items) ? items : [];
+  const scored = list
+    .map((item: any, idx: number) => {
+      const local = typeof scoreHyperlocalSignal === "function"
+        ? scoreHyperlocalSignal(item)
+        : { isHyperlocal: false, localScope: "broader-agenda", demandBoost: 0 };
+      const imp = evaluateLocalImportance(item);
+      const totalPriority = imp.importanceScore + Number(local.demandBoost || 0);
+      return {
+        id: item?.id || item?.slug || ("item-" + idx),
+        slug: item?.slug || "",
+        region: String(item?.region || "us").toUpperCase(),
+        title: String(item?.title || "").trim(),
+        isHyperlocal: local.isHyperlocal,
+        localScope: local.localScope,
+        importanceScore: imp.importanceScore,
+        demandBoost: local.demandBoost,
+        totalPriority,
+        priorityTier: imp.priorityTier,
+        passedThreshold: imp.passedThreshold,
+        reasons: imp.reasons
+      };
+    })
+    .filter((x: any) => x.title && x.passedThreshold)
+    .sort((a: any, b: any) => b.totalPriority - a.totalPriority)
+    .slice(0, 40);
+
+  const dataDir = path.join(process.cwd(), "data");
+  if (!fs.existsSync(dataDir)) fs.mkdirSync(dataDir, { recursive: true });
+  fs.writeFileSync(
+    path.join(dataDir, "local-dispatches.json"),
+    JSON.stringify({ updatedAt: new Date().toISOString(), count: scored.length, items: scored }, null, 2),
+    "utf8"
+  );
+}
+
+
 function scoreHyperlocalSignal(item: any): { isHyperlocal: boolean; localScope: string; demandBoost: number } {
   const title = String(item?.title || "").trim();
   const text = (title + " " + String(item?.summary || "") + " " + String(item?.excerpt || "")).toLowerCase();
