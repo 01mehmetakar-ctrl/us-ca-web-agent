@@ -48,7 +48,8 @@ function buildCivicBriefsPages(topics: any[]): void {
       <a href="/civic-briefs/" style="padding:8px 14px;border-radius:8px;text-decoration:none;background:#0f766e;color:#ffffff;font-weight:600;">2. Civic, Relief &amp; Field Briefs</a>
     </nav>
     <p style="font-size:13px;color:#0f766e;font-weight:700;margin:0 0 6px;">${region} • ${source}</p>
-    <h1 style="font-size:28px;line-height:1.25;margin:0 0 14px;">${title}</h1>
+    <nav class="agenda-tabs" style="display:flex;gap:10px;align-items:center;margin:0 0 18px;flex-wrap:wrap;"><a href="/" style="padding:8px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;background:#111827;color:#ffffff;">1. Agenda Feed</a><a href="/civic-briefs/" style="padding:8px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;background:#f0fdfa;color:#0f766e;border:1px solid #99f6e4;">2. Civic, Relief &amp; Field Briefs</a></nav>
+<h1 style="font-size:28px;line-height:1.25;margin:0 0 14px;">${title}</h1>
     ${imgSrc ? `<img src="${String(imgSrc).replace(/"/g, "&quot;")}" alt="${title}" style="width:100%;max-height:420px;object-fit:cover;border-radius:12px;margin:0 0 18px;" />` : ""}
     <p style="font-size:17px;color:#1f2937;">${summary}</p>
     <div style="margin-top:20px;padding:16px;border-radius:10px;background:#f0fdfa;border:1px solid #ccfbf1;">
