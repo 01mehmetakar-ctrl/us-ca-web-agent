@@ -31,7 +31,7 @@ function scoreTopic(t: any, idx: number): number {
   return score;
 }
 
-function classifyAngle(title: string, region: string): "health" | "policy" | "regional" { {
+function classifyAngle(title: string, region: string): "health" | "policy" | "regional" {
   const low = title.toLowerCase();
   if (/\b(health|reproductive|tear gas|mystery illness|cough|aches|hospital|medical)\b/.test(low)) return "health";
   if (/\b(sighting|unusual|regional|local|provincial|housing|grid|energy)\b/.test(low)) return "regional";
