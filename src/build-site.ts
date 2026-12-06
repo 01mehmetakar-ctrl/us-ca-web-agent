@@ -366,6 +366,7 @@ function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[], 
     .pill { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 0.12rem 0.5rem; border-radius: 999px; background: #e2e8f0; }
   </style>
   ${renderGrowthCss(state)}
+<style>.similar-news-block{margin:28px 0;padding:18px;border:1px solid rgba(148,163,184,.25);border-radius:14px;background:rgba(15,23,42,.03)}.similar-news-header h2{margin:0 0 4px;font-size:1.15rem}.similar-news-header p{margin:0 0 14px;font-size:.9rem;opacity:.78}.similar-news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.related-dossier-card{display:flex;flex-direction:column;gap:6px;padding:14px;border-radius:10px;border:1px solid rgba(148,163,184,.28);text-decoration:none;color:inherit;transition:transform .15s ease,border-color .15s ease}.related-dossier-card:hover{transform:translateY(-2px);border-color:#2563eb}.related-meta{font-size:.75rem;font-weight:700;letter-spacing:.04em;opacity:.7}.related-title{font-size:.98rem;line-height:1.35}.related-cta{margin-top:auto;font-size:.82rem;font-weight:600;color:#2563eb}</style>
 </head>
 <body>
   <div class="container">
@@ -482,6 +483,7 @@ function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[], 
       });
     })();
   </script>
+${typeof topic !== "undefined" && typeof topics !== "undefined" ? renderRelatedDossiersBlock(topic, topics) : ""}
 </body>
 </html>`;
 }
