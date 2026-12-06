@@ -282,6 +282,84 @@ function renderCardMedia(topic: Topic, index = 0): string {
   return `<div class="card-media"><img src="${primarySrc}" alt="${alt}" loading="lazy" onerror="this.onerror=null;this.src='${fallbackSrc}';" /></div>`;
 }
 
+const TOPIC_HERO_GALLERY = [
+  "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1526470608268-f674ce90ebd4?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1501466044931-626978124377?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80"
+];
+
+const INLINE_AI_SCENES = [
+  {
+    src: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    mood: "Cinematic Depth & Amber Rim FX",
+    caption: "AI-styled atmospheric frame highlighting institutional tension, policy signals, and real-world impact."
+  },
+  {
+    src: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+    mood: "Atmospheric Glow & Vignette FX",
+    caption: "Visual interlude illustrating broader strategic shifts, cross-border dynamics, and public debate."
+  },
+  {
+    src: "https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=1200&q=80",
+    mood: "Soft Focus & Light Bloom FX",
+    caption: "Editorial mood frame framing everyday stakes, civic accountability, and emerging policy choices."
+  },
+  {
+    src: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80",
+    mood: "Dusk Contrast & Lens Haze FX",
+    caption: "Scene interlude capturing negotiation momentum, institutional scrutiny, and stakeholder trade-offs."
+  }
+];
+
+function stableTopicHash(seedStr: string): number {
+  const s = String(seedStr || "agenda");
+  let h = 2166136261;
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return Math.abs(h >>> 0);
+}
+
+function renderTopicHeroMedia(topic: Topic): string {
+  const raw = String(topic?.imageUrl || "").trim();
+  const h = stableTopicHash(String(topic?.slug || topic?.id || topic?.title || "hero"));
+  const chosen = /^https?:///i.test(raw) ? raw : TOPIC_HERO_GALLERY[h % TOPIC_HERO_GALLERY.length];
+  const fallback = TOPIC_HERO_GALLERY[(h + 1) % TOPIC_HERO_GALLERY.length];
+  const alt = escapeHtml(sanitizePlainText(topic?.title || "Story lead visual") || "Story lead visual");
+  return `<div class="hero-media" style="max-width:100%;overflow:hidden;border-radius:14px;"><img src="${escapeHtml(chosen)}" alt="${alt}" style="width:100%;max-height:360px;object-fit:cover;display:block;" onerror="this.onerror=null;this.src='${escapeHtml(fallback)}';" /></div>`;
+}
+
+function renderSecondParagraphAiVisual(topic: Topic): string {
+  const h = stableTopicHash(String(topic?.slug || topic?.id || topic?.title || "inline") + "::second-visual");
+  const scene = INLINE_AI_SCENES[h % INLINE_AI_SCENES.length];
+  const alt = escapeHtml(sanitizePlainText((topic?.title || "Editorial scene") + " — " + scene.mood));
+  return `<figure class="ai-editorial-interlude" style="margin:20px 0;padding:12px;border-radius:14px;border:1px solid rgba(148,163,184,0.28);background:linear-gradient(135deg,rgba(15,23,42,0.06),rgba(30,41,59,0.03));box-shadow:0 10px 28px rgba(15,23,42,0.08);">
+    <div style="position:relative;overflow:hidden;border-radius:10px;">
+      <img src="${escapeHtml(scene.src)}" alt="${alt}" loading="lazy" style="width:100%;height:230px;object-fit:cover;display:block;filter:contrast(1.08) saturate(1.15);" />
+      <div style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 75% 25%, rgba(56,189,248,0.22), transparent 55%), linear-gradient(180deg, rgba(2,6,23,0.06) 0%, rgba(2,6,23,0.42) 100%);"></div>
+    </div>
+    <figcaption style="margin-top:8px;display:flex;flex-direction:column;gap:2px;">
+      <span style="font-size:11px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;color:#0284c7;">${escapeHtml(scene.mood)}</span>
+      <span style="font-size:12.5px;line-height:1.5;opacity:0.88;">${escapeHtml(scene.caption)}</span>
+    </figcaption>
+  </figure>`;
+}
+
+
 function renderAdSlot(slotName: string): string {
   const showAds = process.env.ENABLE_AD_SLOTS === "true";
   if (!showAds) return "";
@@ -443,7 +521,7 @@ function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[], 
       <a href="/ca/">Canada</a>
     </nav>
     <article class="article">
-      <div class="hero-media">${renderCardMedia(topic)}</div>
+      ${renderTopicHeroMedia(topic)}
       <div class="article-body">
         <div class="meta">
           <span class="badge">${regionLabel}</span>
@@ -477,38 +555,21 @@ function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[], 
           ${listItems}
         </ul>
 
-        <!-- KEY_PERSPECTIVES_CINEMATIC_V3 -->
-        <div class="dossier-narrative-block" style="margin:18px 0;padding:16px;border-radius:12px;border:1px solid rgba(148,163,184,0.25);">
-          <h3 style="margin:0 0 8px;font-size:1rem;">Gündem Derinliği ve Sahadaki Etkiler</h3>
-          <p style="margin:0 0 10px;line-height:1.7;">${escapeHtml(sanitizePlainText(topic.summary || "") || (sanitizePlainText(topic.title) + " gelişmesinin politika, ekonomi ve günlük yaşam üzerindeki etkileri çok katmanlı olarak izleniyor."))}</p>
-          <p style="margin:0;line-height:1.7;opacity:0.92;">Kurumsal açıklamalar, yerel yansımalar ve kamuoyu tartışmaları birlikte değerlendirildiğinde konunun orta vadeli yönü ilgili alt başlıklarda netleşmektedir.</p>
         </div>
-        ${typeof renderCinematicInlineInterlude === "function" ? renderCinematicInlineInterlude(topic, 1, false) : ""}
-        <div class="dossier-secondary-block" style="margin:18px 0;padding:16px;border-radius:12px;border:1px solid rgba(148,163,184,0.25);">
-          <h3 style="margin:0 0 8px;font-size:1rem;">Karşıt Görüşler ve Takip Noktaları</h3>
-          <p style="margin:0;line-height:1.7;">Uygulama adımları, maliyet/fayda dengesi ve yerel ölçekteki olası tepkiler takip dosyalarında ve bağlantılı gündem başlıklarında güncellenmeye devam eder.</p>
-        </div>
-${typeof renderCinematicInlineInterlude === "function" ? renderCinematicInlineInterlude(topic, 1, false) : ""}
-        ${sourceBlock}
-        ${renderAdSlot("mid-content")}
-      </div>
     </article>
     
-<!-- INNER_EDITORIAL_EXPANSION_V2 -->
-${typeof renderImportanceBadgeRow === "function" ? renderImportanceBadgeRow(topic) : ""}
-<section class="editorial-deep-narrative" style="margin:18px 0;padding:16px;border-radius:12px;border:1px solid rgba(148,163,184,0.24);">
-  <h2 style="margin:0 0 8px;font-size:1.08rem;">Sahne Bağlamı ve Gelişmelerin Seyri</h2>
-  <p style="margin:0 0 10px;line-height:1.7;">${escapeHtml(sanitizePlainText(topic.summary || topic.description || "") || (sanitizePlainText(topic.title) + " gelişmesine ilişkin kurumlar, yerel yönetimler ve kamuoyu arasındaki tartışma ekseni derinleşiyor."))}</p>
-  <p style="margin:0;line-height:1.7;opacity:0.92;">Bölgesel etkiler, yasal/idari adımlar ve sahadaki olası yansımalar ${escapeHtml(String(topic.region || "US").toUpperCase())} gündeminde yakından izlenirken, bağlantılı dosyalar okuyucunun konuyu çok boyutlu değerlendirmesini sağlar.</p>
-</section>
-${typeof renderCinematicInlineInterlude === "function" ? renderCinematicInlineInterlude(topic, 1, false) : ""}
-<section class="editorial-follow-up-notes" style="margin:18px 0;padding:16px;border-radius:12px;border:1px solid rgba(148,163,184,0.24);">
-  <h2 style="margin:0 0 8px;font-size:1.08rem;">İzlenecek Başlıklar ve Karşıt Görüşler</h2>
-  <p style="margin:0;line-height:1.7;">Karar alıcıların atacağı sonraki adımlar, kamuoyu tepkileri ve ilgili alt dosyalar aşağıdaki öneri katmanında sürdürülür.</p>
-</section>
-${typeof renderInnerDossierRichBlock === "function" ? renderInnerDossierRichBlock(topic, relatedTopics) : ""}
-${typeof renderHyperlocalLayerExpansion === "function" ? renderHyperlocalLayerExpansion(topic) : ""}
 
+        <!-- ENGLISH_NARRATIVE_SECOND_VISUAL_V4 -->
+        <div class="dossier-narrative-block" style="margin:18px 0;padding:16px;border-radius:12px;border:1px solid rgba(148,163,184,0.25);">
+          <h3 style="margin:0 0 8px;font-size:1.02rem;">Policy Context &amp; Broader Developments</h3>
+          <p style="margin:0 0 12px;line-height:1.7;">${escapeHtml(sanitizePlainText(topic.summary || "") || (sanitizePlainText(topic.title) + " is drawing sustained attention across policy circles, institutions, and public commentators."))}</p>
+          ${renderSecondParagraphAiVisual(topic)}
+          <p style="margin:12px 0 0;line-height:1.7;opacity:0.92;">Decision-makers, advocacy groups, and regional stakeholders are weighing how near-term measures interact with longer-term governance, economic costs, and public trust across ${escapeHtml(String(topic.region || "US").toUpperCase())}.</p>
+        </div>
+        <div class="dossier-secondary-block" style="margin:18px 0;padding:16px;border-radius:12px;border:1px solid rgba(148,163,184,0.25);">
+          <h3 style="margin:0 0 8px;font-size:1.02rem;">Key Counterarguments &amp; What to Watch Next</h3>
+          <p style="margin:0;line-height:1.7;">Supporters point to urgency and institutional clarity, while critics raise concerns over implementation details, budget trade-offs, and downstream effects tracked in related briefs below.</p>
+        </div>
 ${relatedHtml}
   </div>
   <script>
