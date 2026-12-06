@@ -500,7 +500,6 @@ function renderIndexPage(topics: Topic[], baseUrl: string, activeRegion?: "us" |
       </nav>
     </header>
     ${renderAdSlot("home-top")}
-    <div class="agent-ad-slot" data-ad="top" data-ad-networks="coinzilla,bitmedia,aads" data-ad-zone="us-ca-top-banner">Ad Slot — Crypto Network Placement (Coinzilla / Bitmedia / A-ADS)</div>
     <section class="grid">
       ${cards}
     </section>
