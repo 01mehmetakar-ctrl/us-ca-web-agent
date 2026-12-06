@@ -214,7 +214,7 @@ const DIVERSE_FALLBACK_PHOTOS = [
 
 const USED_CARD_IMAGES = new Set<string>();
 
-const CURATED_DISTINCT_PHOTOS = [
+const STRICT_UNIQUE_PHOTOS = [
   "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=80",
   "https://images.unsplash.com/photo-1526470608268-f674ce90ebd4?auto=format&fit=crop&w=900&q=80",
   "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=80",
@@ -230,41 +230,55 @@ const CURATED_DISTINCT_PHOTOS = [
   "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80",
   "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80",
   "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80",
-  "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=900&q=80"
+  "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1444653614773-995cb1ef9efa?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
 ];
 
+const USED_CARD_IMAGES = new Set<string>();
+let CARD_RENDER_COUNTER = 0;
 
 function dedupeCardMediaUrl(rawUrl: string, topic: any, index = 0): string {
-  const keyStr = String(topic?.slug || topic?.id || topic?.title || index);
+  const seq = Number.isFinite(index) && index > 0 ? index : CARD_RENDER_COUNTER++;
+  const keyStr = String(topic?.slug || topic?.id || topic?.title || seq);
   const hash = typeof hashCardKey === "function"
-    ? hashCardKey(keyStr + "::" + index)
-    : Math.abs(keyStr.split("").reduce((a: number, c: string) => ((a << 5) - a + c.charCodeAt(0)) | 0, 17));
+    ? hashCardKey(keyStr + "::" + seq)
+    : Math.abs(keyStr.split("").reduce((a: number, c: string) => ((a << 5) - a + c.charCodeAt(0)) | 0, 23));
 
   const clean = String(rawUrl || "").trim();
-  const isHttp = /^https?:///i.test(clean);
+  const isExternalPhoto = /^https://images.unsplash.com//i.test(clean);
 
-  if (isHttp && !USED_CARD_IMAGES.has(clean)) {
+  if (isExternalPhoto && !USED_CARD_IMAGES.has(clean)) {
     USED_CARD_IMAGES.add(clean);
     return clean;
   }
 
-  for (let i = 0; i < CURATED_DISTINCT_PHOTOS.length; i++) {
-    const candidate = CURATED_DISTINCT_PHOTOS[(hash + index + i) % CURATED_DISTINCT_PHOTOS.length];
+  for (let i = 0; i < STRICT_UNIQUE_PHOTOS.length; i++) {
+    const idx = (hash + seq + i) % STRICT_UNIQUE_PHOTOS.length;
+    const candidate = STRICT_UNIQUE_PHOTOS[idx];
     if (!USED_CARD_IMAGES.has(candidate)) {
       USED_CARD_IMAGES.add(candidate);
       return candidate;
     }
   }
 
-  return CURATED_DISTINCT_PHOTOS[(hash + index) % CURATED_DISTINCT_PHOTOS.length];
+  USED_CARD_IMAGES.clear();
+  const fallback = STRICT_UNIQUE_PHOTOS[(hash + seq) % STRICT_UNIQUE_PHOTOS.length];
+  USED_CARD_IMAGES.add(fallback);
+  return fallback;
 }
 
 function renderCardMedia(topic: Topic, index = 0): string {
-  const stockPhoto = typeof pickStockPhotoUrl === "function" ? pickStockPhotoUrl(topic) : CURATED_DISTINCT_PHOTOS[0];
   const fallbackSvg = typeof makeFallbackSvgDataUri === "function" ? makeFallbackSvgDataUri(topic) : "";
-  const chosenUrl = dedupeCardMediaUrl(topic?.imageUrl || stockPhoto, topic, index);
+  const chosenUrl = dedupeCardMediaUrl(topic?.imageUrl || "", topic, index);
   const primarySrc = escapeHtml(chosenUrl);
-  const fallbackSrc = escapeHtml(fallbackSvg || stockPhoto);
+  const fallbackSrc = escapeHtml(fallbackSvg || STRICT_UNIQUE_PHOTOS[0]);
   const alt = escapeHtml(sanitizePlainText(topic?.title || "Agenda visual") || "Agenda visual");
   return `<div class="card-media"><img src="${primarySrc}" alt="${alt}" loading="lazy" onerror="this.onerror=null;this.src='${fallbackSrc}';" /></div>`;
 }
@@ -463,6 +477,18 @@ function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[], 
         <ul class="points">
           ${listItems}
         </ul>
+
+        <!-- KEY_PERSPECTIVES_CINEMATIC_V3 -->
+        <div class="dossier-narrative-block" style="margin:18px 0;padding:16px;border-radius:12px;border:1px solid rgba(148,163,184,0.25);">
+          <h3 style="margin:0 0 8px;font-size:1rem;">Gündem Derinliği ve Sahadaki Etkiler</h3>
+          <p style="margin:0 0 10px;line-height:1.7;">${escapeHtml(sanitizePlainText(topic.summary || "") || (sanitizePlainText(topic.title) + " gelişmesinin politika, ekonomi ve günlük yaşam üzerindeki etkileri çok katmanlı olarak izleniyor."))}</p>
+          <p style="margin:0;line-height:1.7;opacity:0.92;">Kurumsal açıklamalar, yerel yansımalar ve kamuoyu tartışmaları birlikte değerlendirildiğinde konunun orta vadeli yönü ilgili alt başlıklarda netleşmektedir.</p>
+        </div>
+        ${typeof renderCinematicInlineInterlude === "function" ? renderCinematicInlineInterlude(topic, 1, false) : ""}
+        <div class="dossier-secondary-block" style="margin:18px 0;padding:16px;border-radius:12px;border:1px solid rgba(148,163,184,0.25);">
+          <h3 style="margin:0 0 8px;font-size:1rem;">Karşıt Görüşler ve Takip Noktaları</h3>
+          <p style="margin:0;line-height:1.7;">Uygulama adımları, maliyet/fayda dengesi ve yerel ölçekteki olası tepkiler takip dosyalarında ve bağlantılı gündem başlıklarında güncellenmeye devam eder.</p>
+        </div>
 ${typeof renderCinematicInlineInterlude === "function" ? renderCinematicInlineInterlude(topic, 1, false) : ""}
         ${sourceBlock}
         ${renderAdSlot("mid-content")}
