@@ -88,7 +88,8 @@ function ensureDir(dir: string) {
   fs.mkdirSync(dir, { recursive: true });
 }
 
-function decodeHtmlEntities(input: string): string {
+function decodeHtmlEntities(input: any): string {
+  if (typeof input !== "string") return input == null ? "" : String(input);
   return input
     .replace(/&amp;/gi, "&")
     .replace(/&quot;/gi, '"')
