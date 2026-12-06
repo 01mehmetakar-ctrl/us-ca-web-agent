@@ -233,7 +233,6 @@ const CURATED_DISTINCT_PHOTOS = [
   "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=900&q=80"
 ];
 
-const USED_CARD_IMAGES = new Set<string>();
 
 function dedupeCardMediaUrl(rawUrl: string, topic: any, index = 0): string {
   const keyStr = String(topic?.slug || topic?.id || topic?.title || index);
