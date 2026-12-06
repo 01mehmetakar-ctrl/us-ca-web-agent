@@ -1,46 +1,46 @@
 US & CA AGENDA — FREE DISTRIBUTION & SHOWCASE PACK
-Generated: 2026-12-06T14:50:19.915Z
+Generated: 2026-12-06T14:52:46.964Z
 Hub URL: https://us-ca-agenda.pages.dev
 Usage: Copy/adapt concise briefs below for relevant communities, newsletters, forums, and directories.
 
-1. [CA] U.S. high school student took credit online...
+1. [CA] Canadian streamer Jacob Hillhouse detained by ICE...
+   Brief: Canadian streamer Jacob, who goes by SolJakey online, posted on Instagram Thursday that he had been arrested by U.S. Immigration and Customs Enforcement.
+   Tags: Canada public debate, policy & agenda analysis, streamer, jacob
+   Hook: Key question (CA): Canadian streamer Jacob Hillhouse detained by ICE... — what are the practical trade-offs?
+   Share: [CA] Canadian streamer Jacob Hillhouse detained by ICE... | Canadian streamer Jacob, who goes by SolJakey online, posted on Instagram Thursday that he had been arrested... -> https://us-ca-agenda.pages.dev/topics/canadian-streamer-jacob-hillhouse-detained-by-ice-after-idiotic.html
+   Link: https://us-ca-agenda.pages.dev/topics/canadian-streamer-jacob-hillhouse-detained-by-ice-after-idiotic.html
+
+2. [US] Nvidia's Huang said 'I do not recall' 138 times when...
+   Brief: U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering...
+   Tags: US public debate, policy & agenda analysis, nvidia, huang
+   Hook: Key question (US): Nvidia's Huang said 'I do not recall' 138 times when... — what are the practical trade-offs?
+   Share: [US] Nvidia's Huang said 'I do not recall' 138 times when... | U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door... -> https://us-ca-agenda.pages.dev/topics/nvidias-huang-said-i-do-not-recall-138-times-when-questioned-by.html
+   Link: https://us-ca-agenda.pages.dev/topics/nvidias-huang-said-i-do-not-recall-138-times-when-questioned-by.html
+
+3. [CA] Hack of Immigration Department's access card system...
+   Brief: Hackers infiltrated a system affecting about 18,000 people with Immigration, Refugees and Citizenship Canada access cards, CBC News has learned.
+   Tags: Canada public debate, policy & agenda analysis, hack, immigration
+   Hook: Key question (CA): Hack of Immigration Department's access card system... — what are the practical trade-offs?
+   Share: [CA] Hack of Immigration Department's access card system... | Hackers infiltrated a system affecting about 18,000 people with Immigration, Refugees and Citizenship Canada... -> https://us-ca-agenda.pages.dev/topics/hack-of-immigration-departments-access-card-system-compromises-d.html
+   Link: https://us-ca-agenda.pages.dev/topics/hack-of-immigration-departments-access-card-system-compromises-d.html
+
+4. [CA] U.S. high school student took credit online...
    Brief: A high school student charged with exploitation in the United States took credit online for the coerced suicide of a Canadian teenager, authorities say,...
    Tags: Canada public debate, policy & agenda analysis, high, school
    Hook: Key question (CA): U.S. high school student took credit online... — what are the practical trade-offs?
    Share: [CA] U.S. high school student took credit online... | A high school student charged with exploitation in the United States took credit online for the coerced... -> https://us-ca-agenda.pages.dev/topics/us-high-school-student-took-credit-online-for-coercing-canadian.html
    Link: https://us-ca-agenda.pages.dev/topics/us-high-school-student-took-credit-online-for-coercing-canadian.html
 
-2. [CA] Liberal government will defend Bill C-39 in court, if...
+5. [CA] Liberal government will defend Bill C-39 in court, if...
    Brief: Liberal House Leader Steven MacKinnon says the government is ready to defend Bill C-39 in court, should it come to that.
    Tags: Canada public debate, policy & agenda analysis, liberal, government
    Hook: Key question (CA): Liberal government will defend Bill C-39 in court, if... — what are the practical trade-offs?
    Share: [CA] Liberal government will defend Bill C-39 in court, if... | Liberal House Leader Steven MacKinnon says the government is ready to defend Bill C-39 in court, should it... -> https://us-ca-agenda.pages.dev/topics/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s.html
    Link: https://us-ca-agenda.pages.dev/topics/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s.html
 
-3. [US] Democrats learned lessons about investigating Trump. Can...
+6. [US] Democrats learned lessons about investigating Trump. Can...
    Brief: As Democrats prepare to take over committee gavels, lessons from the last time they held the majority are informing how they can get the administration...
    Tags: US public debate, policy & agenda analysis, democrats, learned
    Hook: Key question (US): Democrats learned lessons about investigating Trump. Can... — what are the practical trade-offs?
    Share: [US] Democrats learned lessons about investigating Trump. Can... | As Democrats prepare to take over committee gavels, lessons from the last time they held the majority are... -> https://us-ca-agenda.pages.dev/topics/democrats-learned-lessons-about-investigating-trump-can-they-app.html
    Link: https://us-ca-agenda.pages.dev/topics/democrats-learned-lessons-about-investigating-trump-can-they-app.html
-
-4. [US] CENTCOM forces struck another Iranian sea drone...
-   Brief: CENTCOM forces struck another Iranian sea drone... According to US Viral & X Policy Threads, the discussion centers on practical policy trade-offs, costs,...
-   Tags: US public debate, X/Twitter discussion trends, centcom, forces
-   Hook: Key question (US): CENTCOM forces struck another Iranian sea drone... — what are the practical trade-offs?
-   Share: [US] CENTCOM forces struck another Iranian sea drone... | CENTCOM forces struck another Iranian sea drone... According to US Viral & X Policy Threads, the discussion... -> https://us-ca-agenda.pages.dev/topics/centcom-forces-struck-another-iranian-sea-drone-attempting-to-la.html
-   Link: https://us-ca-agenda.pages.dev/topics/centcom-forces-struck-another-iranian-sea-drone-attempting-to-la.html
-
-5. [US] Supreme Court upholds execution of Nidal Hasan, Fort Hood...
-   Brief: Hasan and his legal team had filed an emergency request to halt the execution late Wednesday night.
-   Tags: US public debate, policy & agenda analysis, supreme, court
-   Hook: Key question (US): Supreme Court upholds execution of Nidal Hasan, Fort Hood... — what are the practical trade-offs?
-   Share: [US] Supreme Court upholds execution of Nidal Hasan, Fort Hood... | Hasan and his legal team had filed an emergency request to halt the execution late Wednesday night. -> https://us-ca-agenda.pages.dev/topics/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter.html
-   Link: https://us-ca-agenda.pages.dev/topics/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter.html
-
-6. [US] John Bolton sentenced to 6 months in prison over sharing...
-   Brief: Bolton was a former national security adviser to President Trump who later became a staunch critic of the president.
-   Tags: US public debate, policy & agenda analysis, john, bolton
-   Hook: Key question (US): John Bolton sentenced to 6 months in prison over sharing... — what are the practical trade-offs?
-   Share: [US] John Bolton sentenced to 6 months in prison over sharing... | Bolton was a former national security adviser to President Trump who later became a staunch critic of the... -> https://us-ca-agenda.pages.dev/topics/john-bolton-sentenced-to-6-months-in-prison-over-sharing-classif.html
-   Link: https://us-ca-agenda.pages.dev/topics/john-bolton-sentenced-to-6-months-in-prison-over-sharing-classif.html
