@@ -263,6 +263,15 @@ function renderCardMedia(topic: Topic, _index = 0): string {
   return `<div class="card-media"><img src="${escapeHtml(primaryUrl)}" alt="${alt}" loading="lazy" onerror="this.onerror=null;this.src='${escapeHtml(fallbackUrl)}';" /></div>`;
 }
 
+function renderTopicHeroMedia(topic: Topic): string {
+  const primaryUrl = resolveTopicPrimaryImage(topic);
+  const key = String(topic?.slug || topic?.id || topic?.title || "topic");
+  const fallbackUrl = UNIFIED_TOPIC_IMAGES[(fnv1aTopicHash(key) + 1) % UNIFIED_TOPIC_IMAGES.length];
+  const alt = escapeHtml(sanitizePlainText(topic?.title || "Story lead visual") || "Story lead visual");
+  return `<div class="hero-media" style="max-width:100%;overflow:hidden;border-radius:14px;"><img src="${escapeHtml(primaryUrl)}" alt="${alt}" style="width:100%;max-height:360px;object-fit:cover;display:block;" onerror="this.onerror=null;this.src='${escapeHtml(fallbackUrl)}';" /></div>`;
+}
+
+
 
 
 
