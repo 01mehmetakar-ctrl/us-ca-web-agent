@@ -3,6 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-82HDMN1HN5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-82HDMN1HN5');
+  </script>
   <title>Prime Minister Carney launches Net-Zero Action Agenda... | Canada Debate Brief</title>
   <meta name="description" content="Prime Minister Carney launches Net-Zero Action Agenda... According to Canada Policy &amp; Economy Wire, the discussion centers on practical policy trade-offs,..." />
   <meta name="keywords" content="Canada policy, policy brief" />
@@ -132,5 +140,73 @@ html:not([data-theme="dark-pulse"]) .source-ref { color: #1e293b !important; opa
 <a class="mini-card" href="/ca/is-c-39-a-test-of-the-trust-canadians-have-placed-in-mark-carney/"><div class="meta"><span class="pill">CA</span><span class="tag">Canada public debate</span></div><strong>Is C-39 a test of the trust Canadians have placed in Mark Carney?</strong><p class="card-summary">A prime minister in Mark Carney's position has a great amount of leeway to act. The angst that emerged as Bill C-39 approached passage in the House this...</p></a>
 <a class="mini-card" href="/us/senators-subpoena-nvidias-board-and-the-gulf-war-could-expand-af/"><div class="meta"><span class="pill">US</span><span class="tag">US policy</span></div><strong>Senators subpoena Nvidia's board. And, the Gulf war could...</strong><p class="card-summary">Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could...</p></a></div></section>
   </div>
+  <script>
+    (function () {
+      if (typeof window.gtag !== "function") return;
+      var startedAt = Date.now();
+      var activeMs = 0;
+      var lastTick = Date.now();
+      var sentDwell = false;
+
+      setInterval(function () {
+        var now = Date.now();
+        if (!document.hidden && document.hasFocus()) {
+          activeMs += Math.min(now - lastTick, 2000);
+        }
+        lastTick = now;
+      }, 500);
+
+      function flushDwell() {
+        if (sentDwell) return;
+        var totalActive = activeMs + (!document.hidden && document.hasFocus() ? Math.min(Date.now() - lastTick, 2000) : 0);
+        var secs = Math.round(totalActive / 1000);
+        if (secs >= 5) {
+          sentDwell = true;
+          window.gtag("event", "engaged_dwell", {
+            dwell_seconds: secs,
+            page_path: window.location.pathname,
+            transport_type: "beacon"
+          });
+        }
+      }
+
+      document.addEventListener("visibilitychange", function () {
+        if (document.hidden) flushDwell();
+        else lastTick = Date.now();
+      });
+      window.addEventListener("pagehide", flushDwell);
+
+      document.addEventListener("click", function (ev) {
+        var target = ev.target && ev.target.closest ? ev.target : null;
+        if (!target) return;
+
+        var adBox = target.closest(".ad-slot, .agent-ad-slot, [data-ad-zone]");
+        if (adBox) {
+          var anchor = target.closest("a");
+          window.gtag("event", "ad_slot_click", {
+            slot_name: adBox.getAttribute("data-ad-zone") || adBox.getAttribute("data-ad") || "ad-slot",
+            target_href: anchor ? anchor.getAttribute("href") : "",
+            page_path: window.location.pathname,
+            transport_type: "beacon"
+          });
+          return;
+        }
+
+        var cardLink = target.closest(".card-link");
+        if (cardLink) {
+          var card = cardLink.closest(".card");
+          var titleEl = card ? card.querySelector(".card-title") : null;
+          var badgeEl = card ? card.querySelector(".badge") : null;
+          window.gtag("event", "topic_card_click", {
+            card_title: titleEl ? (titleEl.textContent || "").trim() : "",
+            region: badgeEl ? (badgeEl.textContent || "").trim() : "",
+            link_url: cardLink.getAttribute("href") || "",
+            page_path: window.location.pathname,
+            transport_type: "beacon"
+          });
+        }
+      });
+    })();
+  </script>
 </body>
 </html>

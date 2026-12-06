@@ -3,6 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-82HDMN1HN5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-82HDMN1HN5');
+  </script>
   <title>Vancouver Island man who killed cyclist... | Canada Debate Brief</title>
   <meta name="description" content="A man from Cumberland, B.C., has been sentenced to life in prison with no chance of parole for 13 years for his role in the hit-and-run death of a cyclist..." />
   <meta name="keywords" content="Canada public debate, policy &amp; agenda analysis, vancouver, island, killed, cyclist" />
@@ -132,5 +140,73 @@ html:not([data-theme="dark-pulse"]) .source-ref { color: #1e293b !important; opa
 <a class="mini-card" href="/ca/will-ai-mammogram-technology-replace-doctors-these-radiologists/"><div class="meta"><span class="pill">CA</span><span class="tag">Canada public debate</span></div><strong>Will AI mammogram technology replace doctors? These radiologists aren't worried</strong><p class="card-summary">Will AI mammogram technology replace doctors? These radiologists aren't worried — CBC Top Stories (Canada).</p></a>
 <a class="mini-card" href="/ca/tumbler-ridge-shooters-chatgpt-logs-to-be-made-public-with-limit/"><div class="meta"><span class="pill">CA</span><span class="tag">Canada public debate</span></div><strong>Tumbler Ridge shooter's ChatGPT logs to be made public...</strong><p class="card-summary">A U.S. federal judge in the Tumbler Ridge mass-shooting lawsuits has rejected OpenAI’s request to keep ChatGPT communications with the shooter, Jesse Van...</p></a></div></section>
   </div>
+  <script>
+    (function () {
+      if (typeof window.gtag !== "function") return;
+      var startedAt = Date.now();
+      var activeMs = 0;
+      var lastTick = Date.now();
+      var sentDwell = false;
+
+      setInterval(function () {
+        var now = Date.now();
+        if (!document.hidden && document.hasFocus()) {
+          activeMs += Math.min(now - lastTick, 2000);
+        }
+        lastTick = now;
+      }, 500);
+
+      function flushDwell() {
+        if (sentDwell) return;
+        var totalActive = activeMs + (!document.hidden && document.hasFocus() ? Math.min(Date.now() - lastTick, 2000) : 0);
+        var secs = Math.round(totalActive / 1000);
+        if (secs >= 5) {
+          sentDwell = true;
+          window.gtag("event", "engaged_dwell", {
+            dwell_seconds: secs,
+            page_path: window.location.pathname,
+            transport_type: "beacon"
+          });
+        }
+      }
+
+      document.addEventListener("visibilitychange", function () {
+        if (document.hidden) flushDwell();
+        else lastTick = Date.now();
+      });
+      window.addEventListener("pagehide", flushDwell);
+
+      document.addEventListener("click", function (ev) {
+        var target = ev.target && ev.target.closest ? ev.target : null;
+        if (!target) return;
+
+        var adBox = target.closest(".ad-slot, .agent-ad-slot, [data-ad-zone]");
+        if (adBox) {
+          var anchor = target.closest("a");
+          window.gtag("event", "ad_slot_click", {
+            slot_name: adBox.getAttribute("data-ad-zone") || adBox.getAttribute("data-ad") || "ad-slot",
+            target_href: anchor ? anchor.getAttribute("href") : "",
+            page_path: window.location.pathname,
+            transport_type: "beacon"
+          });
+          return;
+        }
+
+        var cardLink = target.closest(".card-link");
+        if (cardLink) {
+          var card = cardLink.closest(".card");
+          var titleEl = card ? card.querySelector(".card-title") : null;
+          var badgeEl = card ? card.querySelector(".badge") : null;
+          window.gtag("event", "topic_card_click", {
+            card_title: titleEl ? (titleEl.textContent || "").trim() : "",
+            region: badgeEl ? (badgeEl.textContent || "").trim() : "",
+            link_url: cardLink.getAttribute("href") || "",
+            page_path: window.location.pathname,
+            transport_type: "beacon"
+          });
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
