@@ -251,7 +251,7 @@ function dedupeCardMediaUrl(rawUrl: string, topic: any, index = 0): string {
     : Math.abs(keyStr.split("").reduce((a: number, c: string) => ((a << 5) - a + c.charCodeAt(0)) | 0, 23));
 
   const clean = String(rawUrl || "").trim();
-  const isExternalPhoto = /^https://images.unsplash.com//i.test(clean);
+  const isExternalPhoto = /^https:\/\/images\.unsplash\.com\//i.test(clean);
 
   if (isExternalPhoto && !USED_CARD_IMAGES.has(clean)) {
     USED_CARD_IMAGES.add(clean);
