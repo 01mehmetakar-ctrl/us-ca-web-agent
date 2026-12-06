@@ -1,3 +1,101 @@
+
+function injectCivicTabNav(html: string, activeTab: "agenda" | "civic"): string {
+  const navHtml = `<nav class="site-tabs" style="display:flex;gap:10px;align-items:center;margin:12px 0 18px;flex-wrap:wrap"><a href="/" style="padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:600;${activeTab === "agenda" ? "background:#111827;color:#ffffff;" : "background:#f3f4f6;color:#111827;"}">1. Agenda Feed</a><a href="/civic-briefs/" style="padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:600;${activeTab === "civic" ? "background:#0f766e;color:#ffffff;" : "background:#f0fdfa;color:#0f766e;border:1px solid #99f6e4;"}">2. Civic, Relief &amp; Field Briefs</a></nav>`;
+  if (/<body[^>]*>/i.test(html)) {
+    return html.replace(/(<body[^>]*>)/i, `$1\n<div style="max-width:1200px;margin:0 auto;padding:0 16px;">${navHtml}</div>`);
+  }
+  return navHtml + html;
+}
+
+function buildCivicBriefsPages(topics: any[]): void {
+  const civicDir = path.join(process.cwd(), "public", "civic-briefs");
+  fs.mkdirSync(civicDir, { recursive: true });
+
+  const reliefRe = /(refund|rebate|tax|fee|waiver|grant|benefit|subsidy|discount|claim|settlement|court|tribunal|municipal|city|county|district|health|hospital|clinic|regulation|statute|ordinance|bylaw|cost|afford)/i;
+  const ranked = [...(Array.isArray(topics) ? topics : [])]
+    .sort((a, b) => {
+      const aHit = reliefRe.test(`${a?.title || ""} ${a?.summary || ""}`) ? 1 : 0;
+      const bHit = reliefRe.test(`${b?.title || ""} ${b?.summary || ""}`) ? 1 : 0;
+      if (bHit !== aHit) return bHit - aHit;
+      return (Number(b?.score) || 0) - (Number(a?.score) || 0);
+    })
+    .slice(0, 24);
+
+  const cardsHtml = ranked.map((item, idx) => {
+    const slug = String(item?.slug || item?.id || `brief-${idx + 1}`)
+      .toLowerCase()
+      .replace(/[^a-z0-9-]+/g, "-")
+      .replace(/^-+|-+$/g, "") || `brief-${idx + 1}`;
+    const title = String(item?.title || "Institutional & Relief Update").replace(/</g, "&lt;");
+    const summary = String(item?.summary || "").replace(/</g, "&lt;");
+    const region = String(item?.region || "US & CA").replace(/</g, "&lt;");
+    const source = String(item?.source || "Field & Institutional Desk").replace(/</g, "&lt;");
+    const imgSrc = item?.imageUrl || item?.image || "";
+    const detailDir = path.join(civicDir, slug);
+    fs.mkdirSync(detailDir, { recursive: true });
+
+    const detailHtml = `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>${title} — Civic &amp; Relief Field Briefs</title>
+</head>
+<body style="font-family:system-ui,-apple-system,sans-serif;line-height:1.65;color:#111827;background:#ffffff;margin:0;">
+  <div style="max-width:920px;margin:0 auto;padding:20px;">
+    <nav style="display:flex;gap:10px;margin-bottom:16px;flex-wrap:wrap;">
+      <a href="/" style="padding:8px 14px;border-radius:8px;text-decoration:none;background:#f3f4f6;color:#111827;font-weight:600;">1. Agenda Feed</a>
+      <a href="/civic-briefs/" style="padding:8px 14px;border-radius:8px;text-decoration:none;background:#0f766e;color:#ffffff;font-weight:600;">2. Civic, Relief &amp; Field Briefs</a>
+    </nav>
+    <p style="font-size:13px;color:#0f766e;font-weight:700;margin:0 0 6px;">${region} • ${source}</p>
+    <h1 style="font-size:28px;line-height:1.25;margin:0 0 14px;">${title}</h1>
+    ${imgSrc ? `<img src="${String(imgSrc).replace(/"/g, "&quot;")}" alt="${title}" style="width:100%;max-height:420px;object-fit:cover;border-radius:12px;margin:0 0 18px;" />` : ""}
+    <p style="font-size:17px;color:#1f2937;">${summary}</p>
+    <div style="margin-top:20px;padding:16px;border-radius:10px;background:#f0fdfa;border:1px solid #ccfbf1;">
+      <strong>Field &amp; Citizen Impact Focus:</strong> Covers municipal, court/judicial, healthcare, public/semi-public, and institutional notices with direct relevance to household budgets, refunds/rebates, fee waivers, health access, and regulatory rights across the US and Canada.
+    </div>
+    <p style="margin-top:24px;"><a href="/civic-briefs/">← Back to Civic, Relief &amp; Field Briefs</a></p>
+  </div>
+</body>
+</html>`;
+    fs.writeFileSync(path.join(detailDir, "index.html"), detailHtml, "utf8");
+
+    return `<article style="border:1px solid #e5e7eb;border-radius:12px;padding:16px;background:#ffffff;display:flex;flex-direction:column;gap:10px;">
+      ${imgSrc ? `<img src="${String(imgSrc).replace(/"/g, "&quot;")}" alt="${title}" style="width:100%;height:170px;object-fit:cover;border-radius:8px;" />` : ""}
+      <div style="font-size:12px;color:#0f766e;font-weight:700;">${region} • ${source}</div>
+      <h2 style="font-size:18px;line-height:1.35;margin:0;"><a href="/civic-briefs/${slug}/" style="color:#111827;text-decoration:none;">${title}</a></h2>
+      <p style="font-size:14px;color:#374151;margin:0;">${summary.slice(0, 220)}${summary.length > 220 ? "..." : ""}</p>
+      <a href="/civic-briefs/${slug}/" style="font-size:13px;font-weight:600;color:#0f766e;text-decoration:none;">Read Field Brief →</a>
+    </article>`;
+  }).join("\n");
+
+  const indexHtml = `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Civic, Relief &amp; Field Briefs — US &amp; CA</title>
+</head>
+<body style="font-family:system-ui,-apple-system,sans-serif;line-height:1.6;color:#111827;background:#f9fafb;margin:0;">
+  <div style="max-width:1200px;margin:0 auto;padding:20px;">
+    <nav style="display:flex;gap:10px;margin-bottom:16px;flex-wrap:wrap;">
+      <a href="/" style="padding:8px 14px;border-radius:8px;text-decoration:none;background:#ffffff;color:#111827;border:1px solid #e5e7eb;font-weight:600;">1. Agenda Feed</a>
+      <a href="/civic-briefs/" style="padding:8px 14px;border-radius:8px;text-decoration:none;background:#0f766e;color:#ffffff;font-weight:600;">2. Civic, Relief &amp; Field Briefs</a>
+    </nav>
+    <header style="background:#ffffff;border:1px solid #e5e7eb;border-radius:14px;padding:20px;margin-bottom:20px;">
+      <h1 style="margin:0 0 8px;font-size:26px;">Civic, Relief &amp; Field Briefs (US &amp; CA)</h1>
+      <p style="margin:0;color:#4b5563;">Field dispatches across municipalities, local/district courts, healthcare bodies, public &amp; semi-public institutions, statutes, regulations, and interviews — prioritized for refunds, fee/tax relief, discounts, health benefits, and direct household budget impact.</p>
+    </header>
+    <section style="display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;">
+      ${cardsHtml}
+    </section>
+  </div>
+</body>
+</html>`;
+
+  fs.writeFileSync(path.join(civicDir, "index.html"), indexHtml, "utf8");
+}
+
 function renderGrowthCss(state?: any): string {
   let s = state;
   if (!s) {
@@ -953,6 +1051,7 @@ function writeFeedAndOutreachPack(topics: Topic[]) {
   fs.writeFileSync(path.join(PUBLIC_DIR, "outreach-pack.txt"), outreachLines.join("\n"), "utf8");
 }
 writeFeedAndOutreachPack(state.topics);
+  buildCivicBriefsPages(Array.isArray(state?.topics) ? state.topics : []);
 console.log(`Built ${sortedTopics.length} topic pages + visual cards + JSON-LD + sitemap.xml + robots.txt + feed.xml + outreach-pack.txt`);
 }
 
