@@ -467,7 +467,7 @@ const GENERIC_BOILERPLATE_RE = /(Key developments, policy impact, and why public
 const CA_KEYWORDS_RE = /\b(canada|canadian|ottawa|toronto|vancouver|montreal|carney|poilievre|rcmp|cbc|ontario|quebec|alberta|manitoba|cpp|bill[-\s]?c-?39)\b/i;
 const US_KEYWORDS_RE = /\b(us|u\.s\.|america|american|washington|trump|biden|congress|senate|white house|pentagon|fort hood|nidal hasan|centcom|nvidia)\b/i;
 const NICHE_HIGH_RE = /\b(housing|affordability|rent|mortgage|healthcare|health care|wait times|er|hospital|economy|economic|jobs|unemployment|inflation|cost of living|tariff|tariffs|trade|oil|bill|legislation|senate|congress|parliament|policy)\b/i;
-const NOISE_LOW_RE = /\b(pizzagate|streamer|disneyland|eurovision|wiretap|celebrity|gossip|tabloid|viral stunt|mammogram|seniors' deals)\b/i;
+const NOISE_LOW_RE = /\b(pizzagate|streamer|disneyland|eurovision|wiretap|celebrity|gossip|tabloid|viral stunt|mammogram|seniors' deals|detained by ice)\b/i;
 
 function stripClickbaitPrefix(title: string): string {
   return String(title || "")
