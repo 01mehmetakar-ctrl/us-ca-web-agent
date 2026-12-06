@@ -60,7 +60,7 @@ function buildCivicBriefsPages(topics: any[]): void {
     <p style="font-size:13px;color:#0f766e;font-weight:700;margin:0 0 6px;">${region} • ${source}</p>
     <nav class="agenda-tabs" style="display:flex;gap:10px;align-items:center;margin:0 0 18px;flex-wrap:wrap;"><a href="/" style="padding:8px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;background:#111827;color:#ffffff;">1. Agenda Feed</a><a href="/civic-briefs/" style="padding:8px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;background:#f0fdfa;color:#0f766e;border:1px solid #99f6e4;">2. Civic, Relief &amp; Field Briefs</a></nav>
 <h1 style="font-size:28px;line-height:1.25;margin:0 0 14px;">${title}</h1>
-    ${imgSrc ? `<img src="${String(imgSrc).replace(/"/g, "&quot;")}" alt="${title}" style="width:100%;max-height:420px;object-fit:cover;border-radius:12px;margin:0 0 18px;" />` : ""}
+    ${imgSrc ? `<img src="${String(imgSrc).replace(/"/g, "&quot;")}" alt="${title}" style="width:100%;max-height:420px;object-fit:cover;border-radius:12px;margin:0 0 18px;" / onerror="this.onerror=null;this.style.background='linear-gradient(135deg,#0f766e,#1e293b)';this.removeAttribute('src');">` : ""}
     <p style="font-size:17px;color:#1f2937;">${summary}</p>
     <div style="margin-top:20px;padding:16px;border-radius:10px;background:#f0fdfa;border:1px solid #ccfbf1;">
       <strong>Field &amp; Citizen Impact Focus:</strong> Covers municipal, court/judicial, healthcare, public/semi-public, and institutional notices with direct relevance to household budgets, refunds/rebates, fee waivers, health access, and regulatory rights across the US and Canada.
@@ -72,7 +72,7 @@ function buildCivicBriefsPages(topics: any[]): void {
     fs.writeFileSync(path.join(detailDir, "index.html"), detailHtml, "utf8");
 
     return `<article style="border:1px solid #e5e7eb;border-radius:12px;padding:16px;background:#ffffff;display:flex;flex-direction:column;gap:10px;">
-      ${imgSrc ? `<img src="${String(imgSrc).replace(/"/g, "&quot;")}" alt="${title}" style="width:100%;height:170px;object-fit:cover;border-radius:8px;" />` : ""}
+      ${imgSrc ? `<img src="${String(imgSrc).replace(/"/g, "&quot;")}" alt="${title}" style="width:100%;height:170px;object-fit:cover;border-radius:8px;" / onerror="this.onerror=null;this.style.background='linear-gradient(135deg,#0f766e,#1e293b)';this.removeAttribute('src');">` : ""}
       <div style="font-size:12px;color:#0f766e;font-weight:700;">${region} • ${source}</div>
       <h2 style="font-size:18px;line-height:1.35;margin:0;"><a href="/civic-briefs/${slug}/" style="color:#111827;text-decoration:none;">${title}</a></h2>
       <p style="font-size:14px;color:#374151;margin:0;">${summary.slice(0, 220)}${summary.length > 220 ? "..." : ""}</p>
@@ -93,7 +93,8 @@ function buildCivicBriefsPages(topics: any[]): void {
       <a href="/" style="padding:8px 14px;border-radius:8px;text-decoration:none;background:#ffffff;color:#111827;border:1px solid #e5e7eb;font-weight:600;">1. Agenda Feed</a>
       <a href="/civic-briefs/" style="padding:8px 14px;border-radius:8px;text-decoration:none;background:#0f766e;color:#ffffff;font-weight:600;">2. Civic, Relief &amp; Field Briefs</a>
     </nav>
-    <header style="background:#ffffff;border:1px solid #e5e7eb;border-radius:14px;padding:20px;margin-bottom:20px;">
+    <div class="civic-nav-pill" style="display:flex;gap:10px;align-items:center;margin:0 0 14px;flex-wrap:wrap;"><a href="/" style="padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;background:#111827;color:#ffffff;">1. Agenda Feed</a><a href="/civic-briefs/" style="padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;background:#0f766e;color:#ffffff;">2. Civic, Relief &amp; Field Briefs</a></div>
+<header style="background:#ffffff;border:1px solid #e5e7eb;border-radius:14px;padding:20px;margin-bottom:20px;">
       <h1 style="margin:0 0 8px;font-size:26px;">Civic, Relief &amp; Field Briefs (US &amp; CA)</h1>
       <p style="margin:0;color:#4b5563;">Field dispatches across municipalities, local/district courts, healthcare bodies, public &amp; semi-public institutions, statutes, regulations, and interviews — prioritized for refunds, fee/tax relief, discounts, health benefits, and direct household budget impact.</p>
     </header>
@@ -369,7 +370,7 @@ function renderCardMedia(topic: Topic, _index = 0): string {
   const key = String(topic?.slug || topic?.id || topic?.title || "topic");
   const fallbackUrl = UNIFIED_TOPIC_IMAGES[(fnv1aTopicHash(key) + 1) % UNIFIED_TOPIC_IMAGES.length];
   const alt = escapeHtml(sanitizePlainText(topic?.title || "Agenda visual") || "Agenda visual");
-  return `<div class="card-media"><img src="${escapeHtml(primaryUrl)}" alt="${alt}" loading="lazy" onerror="this.onerror=null;this.src='${escapeHtml(fallbackUrl)}';" /></div>`;
+  return `<div class="card-media"><img src="${escapeHtml(primaryUrl)}" alt="${alt}" loading="lazy"  / onerror="this.onerror=null;this.style.background='linear-gradient(135deg,#0f766e,#1e293b)';this.removeAttribute('src');"></div>`;
 }
 
 function renderTopicHeroMedia(topic: Topic): string {
@@ -377,7 +378,7 @@ function renderTopicHeroMedia(topic: Topic): string {
   const key = String(topic?.slug || topic?.id || topic?.title || "topic");
   const fallbackUrl = UNIFIED_TOPIC_IMAGES[(fnv1aTopicHash(key) + 1) % UNIFIED_TOPIC_IMAGES.length];
   const alt = escapeHtml(sanitizePlainText(topic?.title || "Story lead visual") || "Story lead visual");
-  return `<div class="hero-media" style="max-width:100%;overflow:hidden;border-radius:14px;"><img src="${escapeHtml(primaryUrl)}" alt="${alt}" style="width:100%;max-height:360px;object-fit:cover;display:block;" onerror="this.onerror=null;this.src='${escapeHtml(fallbackUrl)}';" /></div>`;
+  return `<div class="hero-media" style="max-width:100%;overflow:hidden;border-radius:14px;"><img src="${escapeHtml(primaryUrl)}" alt="${alt}" style="width:100%;max-height:360px;object-fit:cover;display:block;"  / onerror="this.onerror=null;this.style.background='linear-gradient(135deg,#0f766e,#1e293b)';this.removeAttribute('src');"></div>`;
 }
 
 function renderTopicSecondaryVisual(topic: Topic): string {
@@ -426,7 +427,7 @@ function renderTopicSecondaryVisual(topic: Topic): string {
   }
 
   return `<figure class="story-secondary-visual" style="margin:22px 0 8px;padding:12px;border-radius:14px;border:1px solid rgba(148,163,184,0.25);background:rgba(15,23,42,0.03);">
-    <img src="${escapeHtml(selected.url)}" alt="${escapeHtml(title + " — " + selected.label)}" loading="lazy" style="width:100%;max-height:260px;object-fit:cover;border-radius:10px;display:block;" />
+    <img src="${escapeHtml(selected.url)}" alt="${escapeHtml(title + " — " + selected.label)}" loading="lazy" style="width:100%;max-height:260px;object-fit:cover;border-radius:10px;display:block;" / onerror="this.onerror=null;this.style.background='linear-gradient(135deg,#0f766e,#1e293b)';this.removeAttribute('src');">
     <figcaption style="margin-top:8px;display:flex;flex-direction:column;gap:2px;">
       <span style="font-size:11px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;color:#0f172a;opacity:0.75;">${escapeHtml(selected.label)}</span>
       <span style="font-size:12.5px;line-height:1.5;opacity:0.88;">${escapeHtml(selected.caption)}</span>
