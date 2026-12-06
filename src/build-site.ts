@@ -198,11 +198,52 @@ function pickStockPhotoUrl(topic: Topic): string {
     : "https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=900&q=80";
 }
 
+
+const DIVERSE_FALLBACK_PHOTOS = [
+  "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1526470608268-f674ce90ebd4?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1501466044931-626978124377?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=80"
+];
+
+const USED_CARD_IMAGES = new Set<string>();
+
+function dedupeCardMediaUrl(rawUrl: string, topic: any, index = 0): string {
+  const keyStr = String(topic?.slug || topic?.id || topic?.title || index);
+  const hash = typeof hashCardKey === "function"
+    ? hashCardKey(keyStr + "::" + index)
+    : Math.abs(keyStr.split("").reduce((a: number, c: string) => ((a << 5) - a + c.charCodeAt(0)) | 0, 13));
+
+  const clean = String(rawUrl || "").trim();
+  const isValid = /^https?:///i.test(clean);
+
+  if (isValid && !USED_CARD_IMAGES.has(clean)) {
+    USED_CARD_IMAGES.add(clean);
+    return clean;
+  }
+
+  for (let offset = 0; offset < DIVERSE_FALLBACK_PHOTOS.length; offset++) {
+    const candidate = DIVERSE_FALLBACK_PHOTOS[(hash + offset) % DIVERSE_FALLBACK_PHOTOS.length];
+    if (!USED_CARD_IMAGES.has(candidate)) {
+      USED_CARD_IMAGES.add(candidate);
+      return candidate;
+    }
+  }
+
+  return DIVERSE_FALLBACK_PHOTOS[hash % DIVERSE_FALLBACK_PHOTOS.length];
+}
+
 function renderCardMedia(topic: Topic): string {
   const svgFallback = makeFallbackSvgDataUri(topic);
   const hasTopicImage = Boolean(topic.imageUrl && /^https?:\/\//i.test(topic.imageUrl));
   const stockPhoto = pickStockPhotoUrl(topic);
-  const primarySrc = hasTopicImage ? escapeHtml(topic.imageUrl!) : escapeHtml(stockPhoto);
+  const primarySrc = escapeHtml(dedupeCardMediaUrl(hasTopicImage ? topic.imageUrl! : stockPhoto, topic, 0));
   const fallbackSrc = hasTopicImage
     ? escapeHtml(stockPhoto)
     : svgFallback.replaceAll("'", "%27");
@@ -409,6 +450,7 @@ function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[], 
         <ul class="points">
           ${listItems}
         </ul>
+${typeof renderCinematicInlineInterlude === "function" ? renderCinematicInlineInterlude(topic, 1, false) : ""}
         ${sourceBlock}
         ${renderAdSlot("mid-content")}
       </div>
