@@ -241,7 +241,6 @@ const STRICT_UNIQUE_PHOTOS = [
   "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
 ];
 
-const USED_CARD_IMAGES = new Set<string>();
 let CARD_RENDER_COUNTER = 0;
 
 function dedupeCardMediaUrl(rawUrl: string, topic: any, index = 0): string {
