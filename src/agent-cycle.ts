@@ -87,14 +87,14 @@ function applySeoAutoOptimization(state: any, critique: any): string[] {
   let trimmedTitles = 0;
   for (const item of items) {
     if (item && typeof item.title === "string") {
-      const nextTitle = cutAtWord(item.title, 70);
+      const nextTitle = cutAtWord(item.title, 100);
       if (nextTitle !== cleanCopy(item.title)) {
         item.title = nextTitle;
         trimmedTitles++;
       }
     }
     if (item && typeof item.summary === "string") {
-      item.summary = cutAtWord(item.summary, 158);
+      item.summary = cutAtWord(item.summary, 220);
     }
   }
   let taggedCount = 0;
@@ -289,12 +289,12 @@ function ensureTopicImages(state: any): number {
   }
   return filled;
 }
-const GENERIC_BOILERPLATE_RE = /(Key developments, policy impact, and why public debate is heating up right now|Supporters point to immediate policy momentum and practical outcomes|Critics warn about cost, implementation risks, and longer-term trade-offs|Updated search angle and debate framing for [A-Z]{2} readers)/i;
+const GENERIC_BOILERPLATE_RE = /(Key developments, policy impact, and why public debate is heating up right now|Supporters point to immediate policy momentum and practical outcomes|Critics warn about cost, implementation risks, and longer-term trade-offs|Updated search angle and debate framing for [A-Z]{2} readers|the discussion centers on practical policy trade-offs, costs, and implementation details|Ongoing (?:Canadian|US|U\.S\.) discussion and debate around)/i;
 
 const CA_KEYWORDS_RE = /\b(canada|canadian|ottawa|toronto|vancouver|montreal|carney|poilievre|rcmp|cbc|ontario|quebec|alberta|manitoba|cpp|bill[-\s]?c-?39)\b/i;
 const US_KEYWORDS_RE = /\b(us|u\.s\.|america|american|washington|trump|biden|congress|senate|white house|pentagon|fort hood|nidal hasan|centcom|nvidia)\b/i;
 const NICHE_HIGH_RE = /\b(housing|affordability|rent|mortgage|healthcare|health care|wait times|er|hospital|economy|economic|jobs|unemployment|inflation|cost of living|tariff|tariffs|trade|oil|bill|legislation|senate|congress|parliament|policy)\b/i;
-const NOISE_LOW_RE = /\b(pizzagate|streamer|disneyland|eurovision|wiretap|celebrity|gossip|tabloid|viral stunt)\b/i;
+const NOISE_LOW_RE = /\b(pizzagate|streamer|disneyland|eurovision|wiretap|celebrity|gossip|tabloid|viral stunt|golfers|wheelchair rugby|billie holiday|apology letter)\b|^video:/i;
 
 function stripClickbaitPrefix(title: string): string {
   return String(title || "")
@@ -380,7 +380,8 @@ function scoreTopicNiche(t: any): number {
 function buildFallbackCleanSummary(t: any, cleanTitle: string): string {
   const sourceLabel = String(t.sourceName || t.source || "public wire reports").trim();
   const baseSentence = cleanTitle.endsWith(".") ? cleanTitle : `${cleanTitle}.`;
-  return `${baseSentence} According to ${sourceLabel}, the discussion centers on practical policy trade-offs, costs, and implementation details.`;
+  const tagHint = Array.isArray(t.tags) && t.tags.length > 0 ? t.tags.slice(0, 2).join(" and ") : (t.region === "ca" ? "Canadian public policy" : "U.S. public policy");
+  return `${baseSentence} Reporting from ${sourceLabel} examines concrete developments and regulatory impacts tied to ${tagHint}.`;
 }
 
 async function rewriteSummaryWithLlm(t: any, cleanTitle: string): Promise<string | null> {
@@ -436,8 +437,10 @@ async function rewriteSummaryWithLlm(t: any, cleanTitle: string): Promise<string
   }
 }
 
-function buildGroundedSummary(t: any, rawTitle: string): string {
+async function buildGroundedSummary(t: any, rawTitle: string): Promise<string> {
   const cleanTitle = stripClickbaitPrefix(rawTitle);
+  const llmSummary = await rewriteSummaryWithLlm(t, cleanTitle);
+  if (llmSummary) return llmSummary;
   return buildFallbackCleanSummary(t, cleanTitle);
 }
 
@@ -452,7 +455,7 @@ function buildGroundedPerspectives(t: any, rawTitle: string): string[] {
   return [p1, p2];
 }
 
-function applySelfTreatment(state: AgentState, _critique: SelfCritiqueResult): number {
+async function applySelfTreatment(state: AgentState, _critique: SelfCritiqueResult): Promise<number> {
   let healed = 0;
 
   for (const t of state.topics) {
@@ -474,7 +477,7 @@ function applySelfTreatment(state: AgentState, _critique: SelfCritiqueResult): n
       rawSummary = "";
     }
     if ((!rawSummary || rawSummary.length < 60) && cleanTitle) {
-      t.summary = buildGroundedSummary(t, cleanTitle);
+      t.summary = await buildGroundedSummary(t, cleanTitle);
       changed = true;
     }
 
@@ -623,7 +626,7 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
   const growthLogs = runGrowthEngine(state, critique);
   const fallbackFilled = ensureTopicImages(state);
   if (fallbackFilled > 0) console.log("MEDIA_FALLBACK_FILLED:", fallbackFilled);
-  const healedCount = applySelfTreatment(state, critique);
+  const healedCount = await applySelfTreatment(state, critique);
   const tmpPath = `${DATA_PATH}.tmp`; fs.writeFileSync(tmpPath, JSON.stringify(state, null, 2), "utf8"); fs.renameSync(tmpPath, DATA_PATH);
   const tgToken = process.env.TELEGRAM_BOT_TOKEN?.trim();
   const tgChatId = process.env.TELEGRAM_CHAT_ID?.trim();

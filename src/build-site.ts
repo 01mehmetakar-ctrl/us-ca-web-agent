@@ -509,6 +509,14 @@ function renderIndexPage(topics: Topic[], baseUrl: string, activeRegion?: "us" |
 </html>`;
 }
 
+function scoreBuildNiche(t: Topic): number {
+  const txt = `${t.title || ""} ${t.summary || ""} ${(t.tags || []).join(" ")}`;
+  let s = 0;
+  if (/\b(housing|affordability|rent|mortgage|healthcare|health care|wait times|hospital|economy|economic|jobs|unemployment|inflation|cost of living|tariff|tariffs|trade|oil|bill|legislation|senate|congress|parliament|policy)\b/i.test(txt)) s += 25;
+  if (/\b(pizzagate|streamer|disneyland|eurovision|wiretap|celebrity|gossip|tabloid|viral stunt|golfers|wheelchair rugby|billie holiday|apology letter)\b|^video:/i.test(txt)) s -= 40;
+  return s;
+}
+
 function main() {
   const raw = fs.readFileSync(DATA_PATH, "utf8");
   const state: AgentState = JSON.parse(raw);

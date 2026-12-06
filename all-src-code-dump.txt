@@ -1,0 +1,1701 @@
+=== agent-cycle.ts ===
+import fs from "node:fs";
+import path from "node:path";
+import { fetchLiveAgendaCandidates } from "./feeds.js";
+
+interface TopicMetricInput {
+  views?: number;
+  clicks?: number;
+  adRevenueUsd?: number;
+}
+
+interface MetricsFile {
+  updatedAt?: string;
+  adNetwork?: {
+    mode?: string;
+    provider?: string;
+    minPayoutUsd?: number;
+    notes?: string;
+  };
+  topicMetrics?: Record<string, TopicMetricInput>;
+}
+
+interface Topic {
+  id: string;
+  region: "us" | "ca";
+  slug: string;
+  title: string;
+  summary: string;
+  imageUrl?: string;
+  perspectives: string[];
+  tags?: string[];
+  sourceName?: string;
+  sourceUrl?: string;
+  views: number;
+  clicks: number;
+  adRevenueUsd: number;
+  ctr?: number;
+  rpmUsd?: number;
+  updatedAt: string;
+}
+
+interface AgentState {
+  lastRun: string | null;
+  summary?: {
+    totalTopics: number;
+    totalViews: number;
+    totalClicks: number;
+    totalAdRevenueUsd: number;
+    avgCtr: number;
+  };
+  topics: Topic[];
+}
+
+const ROOT = process.cwd();
+const DATA_PATH = path.join(ROOT, "data", "state.json");
+const METRICS_PATH = path.join(ROOT, "data", "metrics.json");
+
+function readMetrics(): MetricsFile {
+  if (!fs.existsSync(METRICS_PATH)) {
+    return { topicMetrics: {} };
+  }
+  return JSON.parse(fs.readFileSync(METRICS_PATH, "utf8"));
+}
+
+function applySeoAutoOptimization(state: any, critique: any): string[] {
+  const applied: string[] = [];
+  const score = Number(critique?.score ?? 60);
+  if (score < 70) {
+    state.adPolicy = "reduced";
+    applied.push("SEO korumasi: Skor dusuk oldugu icin reklam yogunlugu otomatik kisildi (reduced).");
+  } else if (score < 85) {
+    state.adPolicy = "balanced";
+    applied.push("SEO dengesi: Reklam yuvasinin trafik ve okunabilirligi bozmayacagi dengeli mod secildi.");
+  } else {
+    state.adPolicy = "expanded";
+    applied.push("SEO genisleme: Yuksek kalite skorunda kontrollu reklam genisletmesi aktif.");
+  }
+  const items = Array.isArray(state?.topics) ? state.topics : Array.isArray(state?.articles) ? state.articles : [];
+  const cleanCopy = (txt: string) =>
+    txt.replace(/\s+/g, " ").replace(/\s+([.,!?;:])/g, "$1").trim();
+  const cutAtWord = (txt: string, maxLen: number) => {
+    const cleaned = cleanCopy(txt);
+    if (cleaned.length <= maxLen) return cleaned;
+    const sliced = cleaned.slice(0, maxLen - 3).replace(/\s+\S*$/, "").trim();
+    const withoutTrailingPrep = sliced.replace(/\b(to|for|with|in|on|at|of|and|or|the|a|an)$/i, "").trim();
+    return (withoutTrailingPrep.length >= 28 ? withoutTrailingPrep : sliced) + "...";
+  };
+  let trimmedTitles = 0;
+  for (const item of items) {
+    if (item && typeof item.title === "string") {
+      const nextTitle = cutAtWord(item.title, 70);
+      if (nextTitle !== cleanCopy(item.title)) {
+        item.title = nextTitle;
+        trimmedTitles++;
+      }
+    }
+    if (item && typeof item.summary === "string") {
+      item.summary = cutAtWord(item.summary, 158);
+    }
+  }
+  let taggedCount = 0;
+  for (const item of items) {
+    if (item && (!Array.isArray(item.tags) || item.tags.length === 0)) {
+      const regionTag = item.region === "ca" ? "Canada policy" : "US policy";
+      const fallbackTag = item.channel === "x-debate" ? "public debate" : "policy brief";
+      item.tags = [regionTag, fallbackTag];
+      taggedCount++;
+    }
+  }
+  if (trimmedTitles > 0) {
+    applied.push(`SEO baslik optimizasyonu: ${trimmedTitles} baslik arama snippet uzunluguna cekildi.`);
+  }
+  if (taggedCount > 0) {
+    applied.push(`SEO etiket tamamlama: ${taggedCount} konuya varsayilan konu etiketleri eklendi.`);
+  }
+  try {
+    const auditFile = "public/keyword-audit.json";
+    if (fs.existsSync(auditFile)) {
+      const audit = JSON.parse(fs.readFileSync(auditFile, "utf8"));
+      const weak = Array.isArray(audit?.report)
+        ? audit.report
+            .filter((r: any) => Number(r?.topMatches?.[0]?.score ?? 0) < 10)
+            .map((r: any) => String(r.query))
+        : [];
+      if (weak.length > 0) {
+        applied.push(`P2/P3 anahtar kelime uyarisi: Dusuk eslesme skorlu sorgular -> ${weak.join(", ")}`);
+      }
+    }
+  } catch {}
+  state.seoActions = applied;
+  return applied;
+}
+
+function applyMediaAndTrafficRules(state: any, critique: any): string[] {
+  const notes: string[] = [];
+  const items = Array.isArray(state?.topics) ? state.topics : Array.isArray(state?.articles) ? state.articles : [];
+  let missingMedia = 0;
+  for (const item of items) {
+    const hasImg = Boolean(item?.image || item?.imageUrl || item?.mediaUrl || item?.thumbnail);
+    if (!hasImg) missingMedia++;
+  }
+  state.mediaAudit = { missingMedia, totalChecked: items.length };
+  if (missingMedia > 0) {
+    notes.push(`Gorsel denetimi: ${missingMedia}/${items.length} konuda dogrudan gorsel eksik; kart sunumu ve tiklama orani icin gorsel kaynagi eklenmeli.`);
+  }
+  const score = Number(critique?.score ?? 60);
+  if (score < 75) {
+    notes.push("Dagitim kurali: Organik trafik artana kadar keskin basliklari topluluk, dizin ve tartisma kanallarindaki paylasim metinleriyle destekle.");
+  }
+  state.growthRules = notes;
+  return notes;
+}
+
+function applyHighTrafficLayoutProfile(state: any, critique: any): string {
+  const items = Array.isArray(state?.topics) ? state.topics : Array.isArray(state?.articles) ? state.articles : [];
+  const total = items.length || 1;
+  const missing = Number(state?.mediaAudit?.missingMedia ?? items.filter((i: any) => !(i?.image || i?.imageUrl || i?.mediaUrl || i?.thumbnail)).length);
+  const missingRatio = missing / total;
+  const score = Number(critique?.score ?? 60);
+  const profile = (missingRatio >= 0.5 || score < 75) ? "fast-scan-digest" : "high-ctr-grid";
+  state.layoutProfile = profile;
+  state.layoutProfileReason = profile === "fast-scan-digest"
+    ? `Yuksek trafikli hizli tarama iskeleti (eksik gorsel orani: ${(missingRatio * 100).toFixed(0)}%, skor: ${score}).`
+    : `Yuksek CTR gorsel-metin grid iskeleti (eksik gorsel orani: ${(missingRatio * 100).toFixed(0)}%, skor: ${score}).`;
+  return profile;
+}
+
+async function main() {
+  const now = new Date().toISOString();
+  const state: AgentState = JSON.parse(fs.readFileSync(DATA_PATH, "utf8"));
+  const metrics = readMetrics();
+  const incoming = metrics.topicMetrics || {};
+
+  let candidates: any[] = []; try { candidates = await fetchLiveAgendaCandidates(8); } catch (err) { console.error("fetchLiveAgendaCandidates failed:", err); }
+  let addedCount = 0;
+
+  for (const item of candidates) {
+    const alreadyExists = state.topics.some(
+      (t) =>
+        t.id === item.id ||
+        (t.region === item.region && t.slug === item.slug) ||
+        (item.sourceUrl && t.sourceUrl === item.sourceUrl));
+
+    if (!alreadyExists) {
+      state.topics.unshift({
+        id: item.id,
+        region: item.region,
+        slug: item.slug,
+        title: item.title,
+        summary: item.summary,
+        imageUrl: item.imageUrl,
+        perspectives: item.perspectives,
+        tags: item.tags,
+        sourceName: item.sourceName,
+        sourceUrl: item.sourceUrl,
+        views: 0,
+        clicks: 0,
+        adRevenueUsd: 0,
+        ctr: 0,
+        rpmUsd: 0,
+        updatedAt: item.publishedAt || now
+      });
+      addedCount++;
+    } else {
+      const existing = state.topics.find(
+        (t) =>
+          t.id === item.id ||
+          (t.region === item.region && t.slug === item.slug) ||
+          (item.sourceUrl && t.sourceUrl === item.sourceUrl));
+      if (existing && !existing.imageUrl && item.imageUrl) {
+        existing.imageUrl = item.imageUrl;
+      }
+    }
+  }
+
+  let refreshedCount = 0;
+  let totalViews = 0;
+  let totalClicks = 0;
+  let totalRevenue = 0;
+
+  const verifiedMetrics = await loadVerifiedMetricsMap();
+  for (const topic of state.topics) {
+    const m = incoming[topic.id] || incoming[topic.slug];
+    const vm = verifiedMetrics[topic.slug] || verifiedMetrics[topic.id] || verifiedMetrics[`${topic.region}/${topic.slug}`];
+    if (vm) {
+      if (typeof vm.views === "number") topic.views = vm.views;
+      if (typeof vm.clicks === "number") topic.clicks = vm.clicks;
+    }
+    if (m) {
+      if (typeof m.views === "number") { topic.prevViews = Number(topic.views || 0); topic.deltaViews = m.views - Number(topic.views || 0); topic.views = m.views; }
+      if (typeof m.clicks === "number") { topic.prevClicks = Number(topic.clicks || 0); topic.clicks = m.clicks; }
+      if (typeof m.adRevenueUsd === "number") {
+        if (typeof m.adRevenueUsd === "number") topic.adRevenueUsd = Number(m.adRevenueUsd.toFixed(4));
+      }
+    }
+
+    const ctr = topic.views > 0 ? topic.clicks / topic.views : 0;
+    const rpmUsd = topic.views > 0 ? (topic.adRevenueUsd / topic.views) * 1000 : 0;
+    topic.ctr = Number((ctr * 100).toFixed(2));
+    topic.rpmUsd = Number(rpmUsd.toFixed(4));
+
+    if (topic.views === 0 || ctr < 0.02) {
+      topic.updatedAt = now;
+      topic.perspectives = (topic.perspectives || []).filter((p: string) => !/^Refresh note\b/i.test(String(p || "").trim()));
+      topic.perspectives.push(`Refresh note (${now.slice(0, 10)}): Re-checked ${topic.region.toUpperCase()} coverage for ${topic.title || topic.slug || "topic"}.`);
+    }
+
+    totalViews += topic.views;
+    totalClicks += topic.clicks;
+    totalRevenue += topic.adRevenueUsd;
+  }
+
+  state.summary = {
+    totalTopics: state.topics.length,
+    totalViews,
+    totalClicks,
+    totalAdRevenueUsd: Number(totalRevenue.toFixed(4)),
+    avgCtr: totalViews > 0 ? Number(((totalClicks / totalViews) * 100).toFixed(2)) : 0
+  };
+  state.lastRun = now;
+
+interface SelfCritiqueResult {
+  score: number;
+  verdict: string;
+  actions: string[];
+}
+
+function buildFallbackSvgDataUri(title: string, region: string): string {
+  const safeTitle = String(title || "Agenda Brief").replace(/[<>&"']/g, "").slice(0, 44);
+  const safeRegion = String(region || "US/CA").replace(/[<>&"']/g, "").toUpperCase();
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420"><rect width="800" height="420" fill="#0f172a"/><rect x="36" y="36" width="728" height="348" rx="16" fill="#1e293b" stroke="#334155"/><text x="68" y="96" fill="#38bdf8" font-family="sans-serif" font-size="22" font-weight="700">${safeRegion} AGENDA</text><text x="68" y="185" fill="#f8fafc" font-family="sans-serif" font-size="34" font-weight="700">${safeTitle}</text><text x="68" y="330" fill="#94a3b8" font-family="sans-serif" font-size="18">Auto-generated editorial card</text></svg>`;
+  return `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
+}
+function ensureTopicImages(state: any): number {
+  const items = Array.isArray(state?.topics) ? state.topics : Array.isArray(state?.articles) ? state.articles : [];
+  let filled = 0;
+  for (const t of items) {
+    if (!t) continue;
+    const existing = t.imageUrl || t.image || t.mediaUrl || t.thumbnail;
+    if (!existing || !String(existing).trim()) {
+      const uri = buildFallbackSvgDataUri(t.title || t.headline || "Topic", t.region || t.country || "US/CA");
+      t.imageUrl = uri;
+      t.image = uri;
+      t.hasFallbackImage = true;
+      filled++;
+    } else {
+      if (!t.imageUrl) t.imageUrl = existing;
+      if (!t.image) t.image = existing;
+    }
+  }
+  return filled;
+}
+const GENERIC_BOILERPLATE_RE = /(Key developments, policy impact, and why public debate is heating up right now|Supporters point to immediate policy momentum and practical outcomes|Critics warn about cost, implementation risks, and longer-term trade-offs|Updated search angle and debate framing for [A-Z]{2} readers)/i;
+
+const CA_KEYWORDS_RE = /\b(canada|canadian|ottawa|toronto|vancouver|montreal|carney|poilievre|rcmp|cbc|ontario|quebec|alberta|manitoba|cpp|bill[-\s]?c-?39)\b/i;
+const US_KEYWORDS_RE = /\b(us|u\.s\.|america|american|washington|trump|biden|congress|senate|white house|pentagon|fort hood|nidal hasan|centcom|nvidia)\b/i;
+const NICHE_HIGH_RE = /\b(housing|affordability|rent|mortgage|healthcare|health care|wait times|er|hospital|economy|economic|jobs|unemployment|inflation|cost of living|tariff|tariffs|trade|oil|bill|legislation|senate|congress|parliament|policy)\b/i;
+const NOISE_LOW_RE = /\b(pizzagate|streamer|disneyland|eurovision|wiretap|celebrity|gossip|tabloid|viral stunt)\b/i;
+
+function stripClickbaitPrefix(title: string): string {
+  return String(title || "")
+    .replace(/^(US Pulse|Canada Watch|US Debate|CA Debate)\s*:\s*/i, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function normalizeRegionFromContent(t: any, titleText: string, summaryText: string): "us" | "ca" {
+  const current: "us" | "ca" = String(t.region || "us").toLowerCase() === "ca" ? "ca" : "us";
+  const combined = `${titleText} ${summaryText} ${String(t.sourceName || "")} ${String(t.url || "")}`;
+  const hasCa = CA_KEYWORDS_RE.test(combined);
+  const hasUs = US_KEYWORDS_RE.test(combined);
+
+  if (current === "ca" && !hasCa && hasUs) {
+    return "us";
+  }
+  if (current === "us" && !hasUs && hasCa) {
+    return "ca";
+  }
+  return current;
+}
+
+async function loadVerifiedMetricsMap(): Promise<Record<string, { views?: number; clicks?: number }>> {
+  const map: Record<string, { views?: number; clicks?: number }> = {};
+  const localMetricsPath = path.join(ROOT, "data", "metrics.json");
+
+  const ingestPayload = (payload: any) => {
+    if (!payload || typeof payload !== "object") return;
+    const entries = Array.isArray(payload.items)
+      ? payload.items
+      : payload.topics && typeof payload.topics === "object"
+      ? Object.entries(payload.topics).map(([k, v]: any) => ({ key: k, ...(v || {}) }))
+      : Object.entries(payload).map(([k, v]: any) => ({ key: k, ...(v || {}) }));
+
+    for (const raw of entries) {
+      if (!raw || typeof raw !== "object") continue;
+      const key = String(raw.slug || raw.id || raw.key || raw.path || "").trim().split("/").filter(Boolean).join("/");
+      if (!key) continue;
+      const v = Number(raw.views);
+      const c = Number(raw.clicks);
+      const next: { views?: number; clicks?: number } = {};
+      if (Number.isFinite(v) && v >= 0) next.views = Math.floor(v);
+      if (Number.isFinite(c) && c >= 0) next.clicks = Math.floor(c);
+      if (next.views !== undefined || next.clicks !== undefined) {
+        map[key] = next;
+      }
+    }
+  };
+
+  if (fs.existsSync(localMetricsPath)) {
+    try {
+      ingestPayload(JSON.parse(fs.readFileSync(localMetricsPath, "utf8")));
+    } catch {}
+  }
+
+  const metricsUrl = String(process.env.METRICS_JSON_URL || "").trim();
+  if (metricsUrl && typeof fetch === "function") {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 8000);
+    try {
+      const res = await fetch(metricsUrl, { signal: controller.signal });
+      if (res.ok) {
+        ingestPayload(await res.json());
+      }
+    } catch {} finally {
+      clearTimeout(timer);
+    }
+  }
+
+  return map;
+}
+
+function scoreTopicNiche(t: any): number {
+  const txt = `${String(t.title || "")} ${String(t.summary || "")} ${(Array.isArray(t.tags) ? t.tags.join(" ") : "")}`;
+  let s = 0;
+  if (NICHE_HIGH_RE.test(txt)) s += 25;
+  if (t.channel === "news") s += 5;
+  if (NOISE_LOW_RE.test(txt)) s -= 30;
+  return s;
+}
+
+function buildFallbackCleanSummary(t: any, cleanTitle: string): string {
+  const sourceLabel = String(t.sourceName || t.source || "public wire reports").trim();
+  const baseSentence = cleanTitle.endsWith(".") ? cleanTitle : `${cleanTitle}.`;
+  return `${baseSentence} According to ${sourceLabel}, the discussion centers on practical policy trade-offs, costs, and implementation details.`;
+}
+
+async function rewriteSummaryWithLlm(t: any, cleanTitle: string): Promise<string | null> {
+  const apiKey = String(process.env.OPENAI_API_KEY || process.env.OPENROUTER_API_KEY || "").trim();
+  if (!apiKey || typeof fetch !== "function") return null;
+
+  const baseUrl = String(
+    process.env.OPENAI_BASE_URL ||
+      (process.env.OPENROUTER_API_KEY ? "https://openrouter.ai/api/v1" : "https://api.openai.com/v1")
+  ).replace(/\/+$/, "");
+  const model = String(
+    process.env.OPENAI_MODEL || (process.env.OPENROUTER_API_KEY ? "openai/gpt-4o-mini" : "gpt-4o-mini")
+  ).trim();
+  const sourceLabel = String(t.sourceName || t.source || "source reporting").trim();
+  const rawContext = String(t.rawSummary || t.excerpt || t.summary || cleanTitle).slice(0, 800);
+
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 8000);
+  try {
+    const res = await fetch(`${baseUrl}/chat/completions`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${apiKey}`,
+      },
+      body: JSON.stringify({
+        model,
+        temperature: 0.2,
+        messages: [
+          {
+            role: "system",
+            content:
+              "Rewrite the news item in exactly 2 neutral, factual sentences in English and explicitly attribute the source. No hype or clickbait.",
+          },
+          {
+            role: "user",
+            content: `Headline: ${cleanTitle}\nSource: ${sourceLabel}\nContext: ${rawContext}`,
+          },
+        ],
+      }),
+      signal: controller.signal,
+    });
+    if (!res.ok) return null;
+    const data: any = await res.json();
+    const text = String(data?.choices?.[0]?.message?.content || "")
+      .replace(/\s+/g, " ")
+      .trim();
+    return text.length >= 40 ? text : null;
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+function buildGroundedSummary(t: any, rawTitle: string): string {
+  const cleanTitle = stripClickbaitPrefix(rawTitle);
+  return buildFallbackCleanSummary(t, cleanTitle);
+}
+
+function buildGroundedPerspectives(t: any, rawTitle: string): string[] {
+  const cleanTitle = stripClickbaitPrefix(rawTitle);
+  const reg = String(t.region || "us").toUpperCase() === "CA" ? "Canadian" : "US";
+  const src = String(t.sourceName || t.source || "").trim();
+  const p1 = src
+    ? `${src} reports outline concrete developments around "${cleanTitle}" and how ${reg} policymakers and institutions are responding.`
+    : `Coverage of "${cleanTitle}" focuses on measurable policy, economic, and regulatory impacts for ${reg} residents.`;
+  const p2 = `Key points to watch on "${cleanTitle}" include implementation timelines, budget or cost trade-offs, and competing stakeholder positions.`;
+  return [p1, p2];
+}
+
+function applySelfTreatment(state: AgentState, _critique: SelfCritiqueResult): number {
+  let healed = 0;
+
+  for (const t of state.topics) {
+    let changed = false;
+    const cleanTitle = stripClickbaitPrefix(t.title || "");
+    if (cleanTitle && t.title !== cleanTitle) {
+      t.title = cleanTitle;
+      changed = true;
+    }
+
+    const fixedRegion = normalizeRegionFromContent(t, cleanTitle, String(t.summary || ""));
+    if (t.region !== fixedRegion) {
+      t.region = fixedRegion;
+      changed = true;
+    }
+
+    let rawSummary = String(t.summary || "").replace(/\s+/g, " ").trim();
+    if (GENERIC_BOILERPLATE_RE.test(rawSummary) || rawSummary.includes("agenda coverage tracking official updates")) {
+      rawSummary = "";
+    }
+    if ((!rawSummary || rawSummary.length < 60) && cleanTitle) {
+      t.summary = buildGroundedSummary(t, cleanTitle);
+      changed = true;
+    }
+
+    const cleanedPerspectives = Array.isArray(t.perspectives)
+      ? t.perspectives
+          .map((x: any) => String(x || "").replace(/\s+/g, " ").trim())
+          .filter((x: string) => x && !GENERIC_BOILERPLATE_RE.test(x) && !x.includes("Refresh note ("))
+      : [];
+    if (cleanedPerspectives.length < 2 && cleanTitle) {
+      t.perspectives = buildGroundedPerspectives(t, cleanTitle);
+      changed = true;
+    } else if (cleanedPerspectives.length !== (t.perspectives || []).length) {
+      t.perspectives = cleanedPerspectives;
+      changed = true;
+    }
+
+    if (changed) {
+      t.updatedAt = new Date().toISOString();
+      healed++;
+    }
+  }
+
+  state.topics.sort((a: any, b: any) => scoreTopicNiche(b) - scoreTopicNiche(a));
+  return healed;
+}
+
+const THEMES = ["editorial-light", "high-contrast-wire", "dark-pulse"];
+const FONTS = ["sans-clean", "serif-authority", "condensed-impact"];
+function runGrowthEngine(st: any, cr: any) {
+  if (!st.sitePurpose) st.sitePurpose = { model: "ad-monetization", goal: "Maximize views, clicks, CTR, and ad revenue" };
+  if (!st.design) st.design = { theme: "editorial-light", font: "sans-clean" };
+  if (!st.prevSnap) st.prevSnap = { views: Number(st.summary?.totalViews || 0), clicks: Number(st.summary?.totalClicks || 0), rev: Number(st.summary?.totalAdRevenueUsd || 0) };
+  const v = Number(st.summary?.totalViews || 0), c = Number(st.summary?.totalClicks || 0), r = Number(st.summary?.totalAdRevenueUsd || 0);
+  const dv = v - st.prevSnap.views, dc = c - st.prevSnap.clicks, dr = r - st.prevSnap.rev, out = [];
+  if ((v === 0 || c === 0 || (cr?.score ?? 100) < 70) && dv <= 0 && dc <= 0 && dr <= 0) {
+    st.design.theme = THEMES[(THEMES.indexOf(st.design.theme) + 1) % THEMES.length];
+    st.design.font = FONTS[(FONTS.indexOf(st.design.font) + 1) % FONTS.length];
+    out.push("Auto-switched Theme=" + st.design.theme + ", Font=" + st.design.font + " (Ad-CTR push)");
+  }
+  st.prevSnap = { views: v, clicks: c, rev: r };
+  if (dv > 0 || dc > 0 || dr > 0) {
+    const w = [];
+    if (dv > 0) w.push("+" + dv + " views");
+    if (dc > 0) w.push("+" + dc + " clicks");
+    if (dr > 0) w.push("+$" + dr.toFixed(2) + " revenue");
+    out.push("CELEBRATION: Growth (" + w.join(", ") + ") on " + st.design.theme + "/" + st.design.font);
+  }
+  return out;
+}
+
+function runSelfCritique(state: AgentState): SelfCritiqueResult {
+  const topics = state.topics || [];
+  const total = topics.length;
+  const totalViews = state.summary?.totalViews ?? 0;
+  const totalClicks = state.summary?.totalClicks ?? 0;
+  const avgCtr = state.summary?.avgCtr ?? 0;
+
+  const usCount = topics.filter((t) => t.region === "us").length;
+  const caCount = topics.filter((t) => t.region === "ca").length;
+  const missingImageCount = topics.filter((t) => !t.imageUrl || !t.imageUrl.trim()).length;
+  const shortSummaryCount = topics.filter((t) => (t.summary || "").trim().length < 90).length;
+  const thinPerspectivesCount = topics.filter((t) => (t.perspectives || []).length < 2).length;
+
+  let score = 100;
+  const actions: string[] = [];
+
+  if (total === 0) {
+    score -= 40;
+    actions.push("Konsept/Besleme Alarmi: Yayinda hic konu yok; kaynak beslemeleri ve filtre kurallari acilen incelenmeli.");
+  }
+
+  if (totalViews === 0 || totalClicks === 0) {
+    score -= 25;
+    actions.push("Trafik & Konsept Sorgusu: Gelen ziyaretci veya tiklama yok/cok dusuk; mevcut format yeterli ilgiyi cekmiyor. Sadece metni suslemek yetmez: keskin basliklar, SEO ve konsept degisiminin yaninda ucretsiz gosterim/dagitim kanallarinda (ilgili topluluklar, bultenler, dizinler ve sosyal/tartisma alanlari) dikkat cekici ozetlerle gorunurluk uretilmeli.");
+  } else if (avgCtr < 2) {
+    score -= 15;
+    actions.push(`SEO & Baslik Iyilestirme: Ortalama CTR %${avgCtr} seviyesinde; meta/baslik vaadini ve ilk paragraf kancasini guclendirerek arama/liste tiklanabilirligini artirmali.`);
+  }
+
+  if (total > 0 && Math.abs(usCount - caCount) > Math.max(3, Math.floor(total * 0.35))) {
+    score -= 10;
+    const weakerRegion = usCount < caCount ? "US (ABD)" : "CA (Kanada)";
+    actions.push(`Bolge Dengesi: ${weakerRegion} kapsami geride kaldi; bir sonraki dongude bu bolgenin yuksek ilgi ceken gundemlerine agirlik verilmeli.`);
+  }
+
+  if (missingImageCount > 0) {
+    score -= Math.min(15, missingImageCount * 2);
+    if (missingImageCount > 0) {
+      actions.push(`Gorsel Kalitesi: ${missingImageCount} konuda dogrudan kaynak gorseli eksik; gorsel yakalama ve kart sunum tutarliligi gelistirilmeli.`);
+    } else {
+      actions.push("Gorsel Kalitesi: Tum konularda gorsel/fallback kart sunumu tamamlandi; organik CTR ve ozgun baslik/ozet derinligi artirilmali.");
+    }
+  }
+
+  if (shortSummaryCount > 0 || thinPerspectivesCount > 0) {
+    score -= 10;
+    actions.push(`Icerik Derinligi: ${shortSummaryCount} kisa ozet ve ${thinPerspectivesCount} zayif perspektif listesi var; karsit gorus ve politika etkisi detaylari derinlestirilmeli.`);
+  }
+
+  score = Math.max(15, Math.min(100, score));
+
+  if (actions.length === 0) {
+    actions.push("Citayi Yukari Tasi: Mevcut kalite ve etkilesim dengesi iyi; yeni yuksek potansiyelli alt-konseptler ve uzun kuyruk SEO anahtar kelimeleri test edilmeli.");
+  }
+
+  const verdict =
+    score >= 80
+      ? "Iyi ama gelisime acik: Mevcut duzen calisiyor, daha fazla organik buyume icin yeni acilar denenmeli."
+      : score >= 55
+      ? "Kendini begenmeyen mod: Eksik ve zayif noktalar var; SEO, baslik ve icerik kalitesinde degisime gidilmeli."
+      : "Kritik revizyon gerekli: Ziyaretci/icerik performansinda belirgin acik var; konsept ve SEO stratejisi yeniden kurgulanmali.";
+
+  return { score, verdict, actions };
+}
+
+  function buildAdCritique(state: any, critique: any): { policy: "reduced" | "balanced" | "expanded"; review: string } {
+  const activeSlots = Array.isArray(state?.adSlots) ? state.adSlots.length : 1;
+  const score = Number(critique?.score ?? 60);
+  if (score < 70) {
+    return {
+      policy: "reduced",
+      review: `Reklam yorumu (${activeSlots} slot): Reklamları kısın, çok fazla/baskın olabilir. Amacımız ne olursa olsun önce trafik çekmek ve kullanıcıyı sayfada tutmak; puan ${score}/100 iken reklamı minimumda tutun.`
+    };
+  }
+  if (score < 85) {
+    return {
+      policy: "balanced",
+      review: `Reklam yorumu (${activeSlots} slot): Dengeli mod. Öncelik trafik ve okunma süresi; reklamları artırmadan mevcut yerleşimi koruyun (puan ${score}/100).`
+    };
+  }
+  return {
+    policy: "expanded",
+    review: `Reklam yorumu (${activeSlots} slot): Trafik ve kalite eşiği güçlü (${score}/100); ana trafik hedefini bozmadan kademeli reklam genişletmesi değerlendirilebilir.`
+  };
+}
+  const critique = runSelfCritique(state);
+  const adCritique = buildAdCritique(state, critique);
+  (state as any).adPolicy = adCritique.policy;
+  (state as any).adReview = adCritique.review;
+  const seoApplied = applySeoAutoOptimization(state, critique);
+  console.log("SEO_AUTO:", seoApplied.join(" | "));
+  const extraNotes = applyMediaAndTrafficRules(state, critique);
+  console.log("GROWTH_RULES:", extraNotes.join(" | "));
+  const activeLayout = applyHighTrafficLayoutProfile(state, critique);
+  console.log("LAYOUT_PROFILE:", activeLayout, "-", state.layoutProfileReason);
+  const growthLogs = runGrowthEngine(state, critique);
+  const fallbackFilled = ensureTopicImages(state);
+  if (fallbackFilled > 0) console.log("MEDIA_FALLBACK_FILLED:", fallbackFilled);
+  const healedCount = applySelfTreatment(state, critique);
+  const tmpPath = `${DATA_PATH}.tmp`; fs.writeFileSync(tmpPath, JSON.stringify(state, null, 2), "utf8"); fs.renameSync(tmpPath, DATA_PATH);
+  const tgToken = process.env.TELEGRAM_BOT_TOKEN?.trim();
+  const tgChatId = process.env.TELEGRAM_CHAT_ID?.trim();
+  if (tgToken && tgChatId) {
+    try {
+      const reportLines: string[] = [
+        "US & CA Agenda Agent — Cycle Report",
+        `Time: ${now}`,
+        `Added: ${addedCount} | Refreshed: ${refreshedCount}`,
+        `Total topics: ${state.summary.totalTopics}`,
+        `Views: ${state.summary.totalViews} | Clicks: ${state.summary.totalClicks} | CTR: ${state.summary.avgCtr}%`,
+        `Revenue: $${state.summary.totalAdRevenueUsd}`,
+        `Self-Critique Score: ${critique.score}/100`,
+        `Verdict: ${critique.verdict}`,
+        adCritique.review,
+        adCritique.review
+      ];
+      const actionList = Array.isArray(critique.actions)
+        ? critique.actions
+        : critique.actions
+        ? [String(critique.actions)]
+        : [];
+      for (let i = 0; i < actionList.length; i++) {
+        reportLines.push(`Action ${i + 1}: ${actionList[i]}`);
+      }
+      const res = await fetch(`https://api.telegram.org/bot${tgToken}/sendMessage`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          chat_id: tgChatId,
+          text: reportLines.join("\n")
+        })
+      });
+      if (res.ok) {
+        console.log("[Telegram sent]");
+      } else {
+        const bodyText = await res.text();
+        console.warn(`[Telegram warn] HTTP ${res.status}: ${bodyText}`);
+      }
+    } catch (err) {
+      console.error("[Telegram error]", err);
+    }
+  } else {
+    console.log("[Telegram skip] Missing TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID");
+  }
+
+  console.log(
+        `Revenue: $${state.summary.totalAdRevenueUsd}`,
+        `Self-Critique Score: ${critique.score}/100`,
+        `Verdict: ${critique.verdict}`,
+        ...(Array.isArray(critique.actions) ? critique.actions.map((a, idx) => `Action ${idx + 1}: ${a}`) : [String(critique.actions || "Action 1: Review content and free traffic channels.")])
+  );
+}
+
+main();
+=== build-site.ts ===
+function renderGrowthCss(state?: any): string {
+  let s = state;
+  if (!s) {
+    try { s = JSON.parse(fs.readFileSync("data/state.json", "utf8")); } catch { s = {}; }
+  }
+  const th = s?.design?.theme || "editorial-light";
+  const adPol = s?.adPolicy || "reduced";
+  const lp = s?.layoutProfile || "fast-scan-digest";
+  const layoutCss = lp === "high-ctr-grid"
+    ? ".topic-card,.card,.news-card{border-radius:12px;padding:1rem 1.15rem;gap:.65rem}.topic-card h2,.card h2,.news-card h2{font-size:1.12rem;line-height:1.32;font-weight:700}"
+    : ".topic-card,.card,.news-card{border-radius:8px;padding:.85rem 1rem;gap:.45rem}.topic-card h2,.card h2,.news-card h2{font-size:1.06rem;line-height:1.3;font-weight:700}.topic-card img,.card img,.news-card img{max-height:180px;object-fit:cover}";
+  const adCss = adPol === "reduced" ? ".agent-ad-slot{opacity:.52!important;padding:.45rem .75rem!important;margin:.6rem 0!important;font-size:.78rem!important}" : adPol === "balanced" ? ".agent-ad-slot{opacity:.85!important}" : ".agent-ad-slot{opacity:1!important}";
+  const fn = s?.design?.font || "sans-clean";
+  const ff = fn === "serif-authority" ? "Georgia, serif" : fn === "condensed-impact" ? "Impact, sans-serif" : "Inter, system-ui, sans-serif";
+  const pal = th === "dark-pulse"
+    ? { bg: "#0b1120", card: "#111827", tx: "#f8fafc", mu: "#94a3b8", ab: "#172554", abd: "#3b82f6" }
+    : th === "high-contrast-wire"
+    ? { bg: "#f8fafc", card: "#ffffff", tx: "#090d16", mu: "#334155", ab: "#fef9c3", abd: "#ca8a04" }
+    : { bg: "#f1f5f9", card: "#ffffff", tx: "#0f172a", mu: "#475569", ab: "#f8fafc", abd: "#cbd5e1" };
+  return `<style id="growth-css" data-theme="${th}" data-font="${fn}" data-ad-policy="${adPol}" data-layout-profile="${lp}">body{background:${pal.bg}!important;color:${pal.tx}!important;font-family:${ff}!important}.card,.article,.mini-card{background:${pal.card}!important}.card-title,h1,h2{color:${pal.tx}!important}.card-summary,.lead,.card-meta,.meta{color:${pal.mu}!important}.agent-ad-slot{margin:1rem 0;padding:.75rem 1rem;border:1px dashed ${pal.abd};border-radius:12px;background:${pal.ab};text-align:center;font-size:.85rem}${adCss}${layoutCss}/* THEME-FONT-SYNC */html[data-theme="dark-pulse"] body, body[data-theme="dark-pulse"]{background:#0b1120!important;color:#f8fafc!important}html[data-theme="dark-pulse"] .card, html[data-theme="dark-pulse"] .topic-card, html[data-theme="dark-pulse"] .news-card, html[data-theme="dark-pulse"] .article, html[data-theme="dark-pulse"] .mini-card{background:#111827!important;color:#f8fafc!important;border-color:#1e293b!important}html[data-theme="dark-pulse"] .card-title, html[data-theme="dark-pulse"] h1, html[data-theme="dark-pulse"] h2, html[data-theme="dark-pulse"] h3{color:#f8fafc!important}html[data-theme="dark-pulse"] .card-summary, html[data-theme="dark-pulse"] .card-meta, html[data-theme="dark-pulse"] .meta, html[data-theme="dark-pulse"] .lead, html[data-theme="dark-pulse"] .sub{color:#cbd5e1!important}html[data-theme="dark-pulse"] .tag, html[data-theme="dark-pulse"] .pill{background:#1e293b!important;color:#e2e8f0!important}html[data-theme="dark-pulse"] ul.points li, html[data-theme="dark-pulse"] .source-ref, html[data-theme="dark-pulse"] .mini-card strong, html[data-theme="dark-pulse"] nav a{color:#e2e8f0!important}html[data-theme="dark-pulse"] .share-box{background:#0f172a!important;border-color:#334155!important}html[data-theme="dark-pulse"] .share-box span{color:#e2e8f0!important}html[data-theme="editorial-light"] body, html[data-theme="high-contrast-wire"] body{background:#f8fafc!important;color:#0f172a!important}html[data-font="serif-authority"] body, html[data-font="serif-authority"] .card-title, html[data-font="serif-authority"] h1, html[data-font="serif-authority"] h2{font-family:Georgia, "Times New Roman", serif!important}html[data-font="condensed-impact"] body{font-family:Impact, "Arial Narrow", "Segoe UI", sans-serif!important;letter-spacing:-0.01em}html[data-font="sans-clean"] body{font-family:system-ui, -apple-system, "Segoe UI", Roboto, sans-serif!important}
+/* STRONG-CONTRAST-GUARD */
+.article, .article-body, .card, .topic-card, .news-card, .mini-card { overflow-wrap: anywhere; word-break: break-word; }
+.article ul.points li, .article-body li, .card ul li { color: inherit !important; opacity: 1 !important; }
+html[data-theme="dark-pulse"], html[data-theme="dark-pulse"] body, body.theme-dark { background-color: #0b1120 !important; color: #f8fafc !important; }
+html[data-theme="dark-pulse"] .article,
+html[data-theme="dark-pulse"] .card,
+html[data-theme="dark-pulse"] .topic-card,
+html[data-theme="dark-pulse"] .news-card,
+html[data-theme="dark-pulse"] .mini-card { background-color: #111827 !important; color: #f8fafc !important; border-color: #334155 !important; }
+html[data-theme="dark-pulse"] .article p,
+html[data-theme="dark-pulse"] .article li,
+html[data-theme="dark-pulse"] .article-body,
+html[data-theme="dark-pulse"] .lead,
+html[data-theme="dark-pulse"] .meta,
+html[data-theme="dark-pulse"] .source-ref,
+html[data-theme="dark-pulse"] .mini-card p,
+html[data-theme="dark-pulse"] .mini-card span { color: #e2e8f0 !important; opacity: 1 !important; }
+html[data-theme="dark-pulse"] h1,
+html[data-theme="dark-pulse"] h2,
+html[data-theme="dark-pulse"] h3,
+html[data-theme="dark-pulse"] .card-title,
+html[data-theme="dark-pulse"] .mini-card strong,
+html[data-theme="dark-pulse"] nav a { color: #ffffff !important; opacity: 1 !important; }
+html[data-theme="dark-pulse"] .share-box { background-color: #0f172a !important; border-color: #475569 !important; color: #f8fafc !important; }
+html[data-theme="dark-pulse"] .share-box span,
+html[data-theme="dark-pulse"] .share-box strong { color: #f8fafc !important; }
+html:not([data-theme="dark-pulse"]) .article,
+html:not([data-theme="dark-pulse"]) .mini-card { background-color: #ffffff !important; color: #0f172a !important; }
+html:not([data-theme="dark-pulse"]) .article ul.points li,
+html:not([data-theme="dark-pulse"]) .article p,
+html:not([data-theme="dark-pulse"]) .source-ref { color: #1e293b !important; opacity: 1 !important; }
+</style>`;
+}
+
+﻿import fs from "node:fs";
+import path from "node:path";
+
+interface Topic {
+  id: string;
+  region: "us" | "ca";
+  slug: string;
+  title: string;
+  summary: string;
+  imageUrl?: string;
+  perspectives: string[];
+  tags?: string[];
+  sourceName?: string;
+  sourceUrl?: string;
+  views: number;
+  clicks: number;
+  adRevenueUsd: number;
+  ctr?: number;
+  rpmUsd?: number;
+  updatedAt: string;
+}
+
+interface AgentState {
+  lastRun: string | null;
+  topics: Topic[];
+}
+
+const BASE_URL = process.env.SITE_BASE_URL || "https://us-ca-agenda.pages.dev";
+const ROOT = process.cwd();
+const DATA_PATH = path.join(ROOT, "data", "state.json");
+const PUBLIC_DIR = path.join(ROOT, "public");
+
+function ensureDir(dir: string) {
+  fs.mkdirSync(dir, { recursive: true });
+}
+
+function decodeHtmlEntities(input: string): string {
+  return input
+    .replace(/&amp;/gi, "&")
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;|&apos;/gi, "'")
+    .replace(/&lt;/gi, "<")
+    .replace(/&gt;/gi, ">")
+    .replace(/&nbsp;/gi, " ");
+}
+
+function sanitizePlainText(input?: string): string {
+  if (!input) return "";
+  let text = decodeHtmlEntities(input);
+  text = text.replace(/<[^>]+>/g, " ");
+  text = text.replace(/<a\b[^>]*>?/gi, " ");
+  text = text.replace(/<\/a>/gi, " ");
+  text = decodeHtmlEntities(text);
+  return text.replace(/\s+/g, " ").trim();
+}
+
+function escapeHtml(input: string): string {
+  return sanitizePlainText(input)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
+}
+
+function splitTitleToTwoLines(title: string, maxCharsPerLine = 38): [string, string] {
+  const clean = sanitizePlainText(title);
+  const words = clean.split(/\s+/).filter(Boolean);
+  let line1 = "";
+  let line2 = "";
+  let idx = 0;
+
+  while (idx < words.length) {
+    const next = line1 ? `${line1} ${words[idx]}` : words[idx];
+    if (next.length <= maxCharsPerLine || !line1) {
+      line1 = next;
+      idx++;
+    } else {
+      break;
+    }
+  }
+
+  while (idx < words.length) {
+    const next = line2 ? `${line2} ${words[idx]}` : words[idx];
+    if (next.length <= maxCharsPerLine || !line2) {
+      line2 = next;
+      idx++;
+    } else {
+      line2 = `${line2.slice(0, Math.max(0, maxCharsPerLine - 1)).trim()}…`;
+      break;
+    }
+  }
+
+  if (idx < words.length && line2 && !line2.endsWith("…")) {
+    line2 = `${line2.slice(0, Math.max(0, maxCharsPerLine - 1)).trim()}…`;
+  }
+
+  return [escapeHtml(line1), escapeHtml(line2)];
+}
+
+function makeFallbackSvgDataUri(topic: Topic): string {
+  const isUs = topic.region === "us";
+  const c1 = isUs ? "#0f172a" : "#111827";
+  const c2 = isUs ? "#1e3a8a" : "#7f1d1d";
+  const accent = isUs ? "#38bdf8" : "#f87171";
+  const regionCode = isUs ? "US POLICY BRIEF" : "CA POLICY BRIEF";
+  const sourceLabel = escapeHtml((topic.sourceName || "AGENDA").slice(0, 32).toUpperCase());
+
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="${c1}"/>
+        <stop offset="100%" stop-color="${c2}"/>
+      </linearGradient>
+    </defs>
+    <rect width="800" height="420" fill="url(#bg)"/>
+    <circle cx="660" cy="95" r="175" fill="${accent}" opacity="0.16"/>
+    <circle cx="140" cy="340" r="190" fill="#ffffff" opacity="0.05"/>
+    <rect x="40" y="36" width="168" height="30" rx="15" fill="#ffffff" opacity="0.14"/>
+    <text x="124" y="56" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1.2">${regionCode}</text>
+    <text x="40" y="376" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" letter-spacing="0.8">${sourceLabel}</text>
+  </svg>`;
+
+  return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+}
+
+function pickStockPhotoUrl(topic: Topic): string {
+  const text = `${topic.title} ${topic.summary} ${(topic.tags || []).join(" ")}`.toLowerCase();
+
+  if (/\b(court|supreme|law|judge|prison|sentenc|crime|police|legal|security)\b/.test(text)) {
+    return "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=80";
+  }
+  if (/\b(russia|ukraine|war|military|nato|diplomacy|summit|border|tariff|trade|foreign)\b/.test(text)) {
+    return "https://images.unsplash.com/photo-1526470608268-f674ce90ebd4?auto=format&fit=crop&w=900&q=80";
+  }
+  if (/\b(economy|market|inflation|bank|rate|oil|gas|energy|power|grid|housing|strike|union|airline)\b/.test(text)) {
+    return "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=80";
+  }
+  if (/\b(health|hospital|care|climate|tech|ai|data|science)\b/.test(text)) {
+    return "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80";
+  }
+
+  return topic.region === "us"
+    ? "https://images.unsplash.com/photo-1501466044931-626978124377?auto=format&fit=crop&w=900&q=80"
+    : "https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=900&q=80";
+}
+
+function renderCardMedia(topic: Topic): string {
+  const svgFallback = makeFallbackSvgDataUri(topic);
+  const hasTopicImage = Boolean(topic.imageUrl && /^https?:\/\//i.test(topic.imageUrl));
+  const stockPhoto = pickStockPhotoUrl(topic);
+  const primarySrc = hasTopicImage ? escapeHtml(topic.imageUrl!) : escapeHtml(stockPhoto);
+  const fallbackSrc = hasTopicImage
+    ? escapeHtml(stockPhoto)
+    : svgFallback.replaceAll("'", "%27");
+  const alt = escapeHtml(topic.title);
+
+  return `
+    <div class="card-media">
+      <img src="${primarySrc}" alt="${alt}" loading="lazy" onerror="this.onerror=null;this.src='${fallbackSrc}';" />
+    </div>
+  `;
+}
+
+function renderAdSlot(slotName: string): string {
+  const showAds = process.env.ENABLE_AD_SLOTS === "true";
+  if (!showAds) return "";
+  const customSnippet = process.env.AD_SCRIPT_HTML?.trim();
+  if (customSnippet) {
+    return `<aside class="ad-slot" data-slot="${escapeHtml(slotName)}">${customSnippet}</aside>`;
+  }
+  return `
+    <aside class="ad-slot" data-slot="${escapeHtml(slotName)}">
+      <span>Sponsored / Partner Slot (${escapeHtml(slotName)})</span>
+    </aside>
+  `;
+}
+
+function buildJsonLd(topic: Topic, canonicalUrl: string, regionLabel: string): string {
+  const cleanTitle = sanitizePlainText(topic.title);
+  const cleanSummary = sanitizePlainText(topic.summary);
+  const faqEntities = topic.perspectives.slice(0, 2).map((p, idx) => ({
+    "@type": "Question",
+    name: idx === 0
+      ? `What is the core debate around "${cleanTitle}" in ${regionLabel}?`
+      : `What are the competing viewpoints on "${cleanTitle}"?`,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: sanitizePlainText(p)
+    }
+  }));
+
+  const graph = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        headline: cleanTitle,
+        description: cleanSummary,
+        ...(topic.imageUrl ? { image: [topic.imageUrl] } : {}),
+        dateModified: topic.updatedAt,
+        mainEntityOfPage: canonicalUrl,
+        keywords: (topic.tags || []).map((t) => sanitizePlainText(t)).join(", ")
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: faqEntities
+      }
+    ]
+  };
+
+  return `<script type="application/ld+json">${JSON.stringify(graph)}</script>`;
+}
+
+function resolveDesignAttrs(state: any): string {
+  const t = String(state?.design?.theme || "editorial-light").replace(/["'<>]/g, "");
+  const f = String(state?.design?.font || "sans-clean").replace(/["'<>]/g, "");
+  return `data-theme="${t}" data-font="${f}"`;
+}
+
+function buildMetaDescription(raw: string, fallback: string): string {
+  const clean = String(raw || fallback || "")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (!clean) return "US and Canada policy, economy, and public debate briefs.";
+  if (clean.length <= 160) return clean;
+  const sliced = clean.slice(0, 157);
+  const cut = sliced.lastIndexOf(" ");
+  return (cut > 90 ? sliced.slice(0, cut) : sliced).trim() + "...";
+}
+
+function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[], state?: any): string {
+
+  const regionLabel = topic.region === "us" ? "United States" : "Canada";
+  const canonicalUrl = `${baseUrl}/${topic.region}/${topic.slug}/`;
+  const topicTitleFull = `${topic.title} | ${regionLabel} Debate Brief`;
+  const topicMetaDesc = buildMetaDescription(topic.summary, `${topic.title} — ${regionLabel} policy and public debate brief.`);
+  const topicOgImg = String(topic.imageUrl || topic.image || "").trim();
+  const topicOgImgTag = topicOgImg && !topicOgImg.startsWith("data:") ? `\n  <meta property="og:image" content="${escapeHtml(topicOgImg)}" />` : "";
+  const listItems = topic.perspectives
+    .map((p) => `<li>${escapeHtml(p)}</li>`)
+    .join("\n");
+
+  const tagChips = (topic.tags || [])
+    .map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`)
+    .join(" ");
+
+  const relatedHtml = relatedTopics.length > 0
+    ? `<section class="related"><h2>Related ${regionLabel} Debates</h2><div class="grid">${relatedTopics
+        .map((r) => {
+          const rDesc = escapeHtml(buildMetaDescription(r.summary, r.title));
+          const rTag = Array.isArray(r.tags) && r.tags[0] ? `<span class="tag">${escapeHtml(String(r.tags[0]))}</span>` : "";
+          return `<a class="mini-card" href="/${r.region}/${r.slug}/"><div class="meta"><span class="pill">${r.region.toUpperCase()}</span>${rTag}</div><strong>${escapeHtml(r.title)}</strong><p class="card-summary">${rDesc}</p></a>`;
+        })
+        .join("\n")}</div></section>`
+    : "";
+
+  const sourceBlock = topic.sourceUrl
+    ? `<p class="source-ref">Source wire: <a href="${escapeHtml(topic.sourceUrl)}" rel="nofollow noopener noreferrer" target="_blank">${escapeHtml(topic.sourceName || "Original Report")}</a></p>`
+    : "";
+
+  return `<!doctype html>
+<html ${typeof designAttrs !== "undefined" ? designAttrs : (typeof state !== "undefined" ? resolveDesignAttrs(state) : "data-theme=\"editorial-light\" data-font=\"sans-clean\"")} lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>${escapeHtml(topicTitleFull)}</title>
+  <meta name="description" content="${escapeHtml(topicMetaDesc)}" />
+  <meta name="keywords" content="${escapeHtml((topic.tags || []).join(", "))}" />
+  <link rel="canonical" href="${canonicalUrl}" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="US/CA Agenda Brief" />
+  <meta property="og:title" content="${escapeHtml(topicTitleFull)}" />
+  <meta property="og:description" content="${escapeHtml(topicMetaDesc)}" />
+  <meta property="og:url" content="${escapeHtml(canonicalUrl)}" />${topicOgImgTag}
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="${escapeHtml(topicTitleFull)}" />
+  <meta name="twitter:description" content="${escapeHtml(topicMetaDesc)}" />
+  ${buildJsonLd(topic, canonicalUrl, regionLabel)}
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; margin: 0; color: #0f172a; line-height: 1.65; }
+    .container { max-width: 880px; margin: 0 auto; padding: 1.5rem 1rem 3.5rem; }
+    nav { display: flex; gap: 1rem; align-items: center; margin-bottom: 1.5rem; padding-bottom: 0.75rem; border-bottom: 1px solid #e2e8f0; }
+    nav a { text-decoration: none; color: #1d4ed8; font-weight: 600; font-size: 0.95rem; }
+    .article { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04); }
+    .hero-media img { width: 100%; max-height: 380px; object-fit: cover; display: block; }
+    .article-body { padding: 1.5rem; }
+    .meta { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; font-size: 0.85rem; color: #475569; margin-bottom: 0.75rem; }
+    .badge { padding: 0.2rem 0.7rem; border-radius: 999px; background: #dbeafe; color: #1e40af; font-weight: 700; font-size: 0.78rem; }
+    h1 { font-size: 1.75rem; line-height: 1.25; margin: 0.25rem 0 0.85rem; }
+    .lead { font-size: 1.05rem; color: #334155; margin-bottom: 1rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1.25rem; }
+    .tag { padding: 0.2rem 0.6rem; border-radius: 999px; background: #f1f5f9; color: #334155; font-size: 0.78rem; font-weight: 500; }
+    ul.points { padding-left: 1.25rem; }
+    ul.points li { margin-bottom: 0.75rem; color: #1e293b; }
+    html[data-theme="dark-pulse"] ul.points li { color: #e2e8f0 !important; }
+    .ad-slot { border: 1px dashed #cbd5e1; border-radius: 12px; padding: 0.85rem; margin: 1.25rem 0; text-align: center; color: #64748b; font-size: 0.85rem; background: #f8fafc; }
+    .source-ref { margin-top: 1.25rem; font-size: 0.9rem; color: #475569; }
+    .related { margin-top: 2rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.85rem; }
+    .mini-card { display: block; text-decoration: none; color: inherit; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 0.9rem; }
+    .mini-card strong { display: block; margin-top: 0.4rem; font-size: 0.95rem; color: #0f172a; }
+    html[data-theme="dark-pulse"] .mini-card strong { color: #f8fafc !important; }
+    .pill { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 0.12rem 0.5rem; border-radius: 999px; background: #e2e8f0; }
+  </style>
+  ${renderGrowthCss(state)}
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="/">All Briefs</a>
+      <a href="/us/">United States</a>
+      <a href="/ca/">Canada</a>
+    </nav>
+    <article class="article">
+      <div class="hero-media">${renderCardMedia(topic)}</div>
+      <div class="article-body">
+        <div class="meta">
+          <span class="badge">${regionLabel}</span>
+          <span>${escapeHtml(topic.sourceName || "Agenda Wire")}</span>
+          <span>· Updated ${escapeHtml(topic.updatedAt.slice(0, 16).replace("T", " "))}</span>
+        </div>
+        <h1>${escapeHtml(topic.title)}</h1>
+        <p class="lead">${escapeHtml(topic.summary)}</p>
+      <div class="share-box" style="margin:1rem 0;padding:0.85rem 1rem;border:1px solid #cbd5e1;border-radius:12px;background:#f8fafc;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem;">
+        <span style="font-size:0.9rem;color:#334155;"><strong>Share this brief:</strong> Copy title &amp; link for communities or discussions.</span>
+        <button type="button" id="copy-share-btn" style="padding:0.45rem 0.85rem;border:0;border-radius:8px;background:#0f172a;color:#ffffff;font-weight:600;cursor:pointer;">Copy Share Brief</button>
+      </div>
+      <script>
+        (function(){
+          var btn = document.getElementById("copy-share-btn");
+          if (!btn) return;
+          btn.addEventListener("click", function(){
+            var txt = document.title + " - " + window.location.href;
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(txt).catch(function(){});
+            }
+            btn.textContent = "Copied!";
+            setTimeout(function(){ btn.textContent = "Copy Share Brief"; }, 1800);
+          });
+        })();
+      </script>
+        <div class="tags">${tagChips}</div>
+        ${renderAdSlot("top-banner")}
+        <h2>Key Perspectives</h2>
+        <ul class="points">
+          ${listItems}
+        </ul>
+        ${sourceBlock}
+        ${renderAdSlot("mid-content")}
+      </div>
+    </article>
+    ${relatedHtml}
+  </div>
+</body>
+</html>`;
+}
+
+function renderIndexPage(topics: Topic[], baseUrl: string, activeRegion?: "us" | "ca"): string {
+  const designAttrs = resolveDesignAttrs(topics);
+  const pageTitle = activeRegion === "us"
+    ? "United States Debate & Agenda Briefs"
+    : activeRegion === "ca"
+      ? "Canada Debate & Agenda Briefs"
+      : "US & Canada Debate & Agenda Briefs";
+
+  const cards = topics
+    .map((t) => {
+      const href = `/${t.region}/${t.slug}/`;
+      const regionBadge = t.region === "us" ? "US" : "CA";
+      const topTags = (t.tags || []).slice(0, 2).map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`).join("");
+
+      return `
+        <article class="card">
+          <a class="card-link" href="${href}">
+            ${renderCardMedia(t)}
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="badge ${t.region}">${regionBadge}</span>
+                <span class="source">${escapeHtml(t.sourceName || "Agenda Wire")}</span>
+              </div>
+              <h2 class="card-title">${escapeHtml(t.title)}</h2>
+              <p class="card-summary">${escapeHtml(t.summary)}</p>
+              <div class="tags">${topTags}</div>
+            </div>
+          </a>
+        </article>
+      `;
+    })
+    .join("\n");
+
+  return `<!doctype html>
+<html ${typeof designAttrs !== "undefined" ? designAttrs : (typeof state !== "undefined" ? resolveDesignAttrs(state) : "data-theme=\"editorial-light\" data-font=\"sans-clean\"")} lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>${escapeHtml(pageTitle)}</title>
+  <meta name="description" content="${escapeHtml(buildMetaDescription("Visual briefs, policy debates, and public discourse across the United States and Canada.", pageTitle))}" />
+  <link rel="canonical" href="${baseUrl}/${activeRegion ? `${activeRegion}/` : ""}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="US/CA Agenda Brief" />
+  <meta property="og:title" content="${escapeHtml(pageTitle)}" />
+  <meta property="og:description" content="${escapeHtml(buildMetaDescription("Visual briefs, policy debates, and public discourse across the United States and Canada.", pageTitle))}" />
+  <meta property="og:url" content="${escapeHtml(`${baseUrl}/${activeRegion ? `${activeRegion}/` : ""}`)}" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="${escapeHtml(pageTitle)}" />
+  <meta name="twitter:description" content="${escapeHtml(buildMetaDescription("Visual briefs, policy debates, and public discourse across the United States and Canada.", pageTitle))}" />
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: #f1f5f9; color: #0f172a; margin: 0; line-height: 1.55; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
+    header.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 1.5rem; }
+    h1 { margin: 0; font-size: 1.85rem; letter-spacing: -0.02em; }
+    .sub { margin: 0.25rem 0 0; color: #475569; font-size: 0.95rem; }
+    .nav-pills { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .nav-pills a { text-decoration: none; padding: 0.45rem 0.9rem; border-radius: 999px; background: #ffffff; border: 1px solid #cbd5e1; color: #1e293b; font-weight: 600; font-size: 0.88rem; }
+    .nav-pills a.active { background: #0f172a; color: #ffffff; border-color: #0f172a; }
+    .ad-slot { border: 1px dashed #94a3b8; border-radius: 12px; padding: 0.8rem; margin-bottom: 1.5rem; text-align: center; color: #475569; background: #ffffff; font-size: 0.85rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.25rem; }
+    .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05); transition: transform 0.16s ease, box-shadow 0.16s ease; }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 10px 26px rgba(15, 23, 42, 0.09); }
+    .card-link { text-decoration: none; color: inherit; display: flex; flex-direction: column; height: 100%; }
+    .card-media img { width: 100%; height: 185px; object-fit: cover; display: block; background: #0f172a; }
+    .card-body { padding: 1rem 1.1rem 1.2rem; display: flex; flex-direction: column; gap: 0.55rem; flex: 1; }
+    .card-meta { display: flex; align-items: center; gap: 0.5rem; font-size: 0.78rem; color: #64748b; }
+    .badge { padding: 0.15rem 0.55rem; border-radius: 999px; font-weight: 700; font-size: 0.72rem; }
+    .badge.us { background: #dbeafe; color: #1d4ed8; }
+    .badge.ca { background: #fee2e2; color: #b91c1c; }
+    .card-title { margin: 0; font-size: 1.08rem; line-height: 1.35; color: #0f172a; }
+    .card-summary { margin: 0; font-size: 0.9rem; color: #475569; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: auto; padding-top: 0.35rem; }
+    .tag { font-size: 0.74rem; background: #f1f5f9; color: #334155; padding: 0.15rem 0.5rem; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <div>
+        <h1>${escapeHtml(pageTitle)}</h1>
+        <p class="sub">Automated agenda &amp; discourse briefs · ${topics.length} active items</p>
+      </div>
+      <nav class="nav-pills">
+        <a href="/" class="${!activeRegion ? "active" : ""}">All</a>
+        <a href="/us/" class="${activeRegion === "us" ? "active" : ""}">United States</a>
+        <a href="/ca/" class="${activeRegion === "ca" ? "active" : ""}">Canada</a>
+      </nav>
+    </header>
+    ${renderAdSlot("home-top")}
+    <div class="agent-ad-slot" data-ad="top" data-ad-networks="coinzilla,bitmedia,aads" data-ad-zone="us-ca-top-banner">Ad Slot — Crypto Network Placement (Coinzilla / Bitmedia / A-ADS)</div>
+    <section class="grid">
+      ${cards}
+    </section>
+  </div>
+</body>
+</html>`;
+}
+
+function main() {
+  const raw = fs.readFileSync(DATA_PATH, "utf8");
+  const state: AgentState = JSON.parse(raw);
+  ensureDir(PUBLIC_DIR);
+
+  const sortedTopics = [...state.topics].sort(
+    (a, b) => Date.parse(b.updatedAt) - Date.parse(a.updatedAt)
+  );
+
+  const urls: string[] = [`${BASE_URL}/`, `${BASE_URL}/us/`, `${BASE_URL}/ca/`];
+
+  for (const topic of sortedTopics) {
+    const baseTags = new Set((topic.tags || []).map((x) => String(x).toLowerCase().trim()).filter(Boolean));
+    const baseWords = new Set(
+      String(topic.title || "")
+        .toLowerCase()
+        .replace(/[^a-z0-9\s]/g, " ")
+        .split(/\s+/)
+        .filter((w) => w.length >= 4)
+    );
+    const related = sortedTopics
+      .filter((t) => t.id !== topic.id)
+      .map((t) => {
+        let score = t.region === topic.region ? 3 : 0;
+        for (const tag of (t.tags || [])) {
+          if (baseTags.has(String(tag).toLowerCase().trim())) score += 4;
+        }
+        const words = String(t.title || "")
+          .toLowerCase()
+          .replace(/[^a-z0-9\s]/g, " ")
+          .split(/\s+/)
+          .filter((w) => w.length >= 4);
+        for (const w of words) {
+          if (baseWords.has(w)) score += 2;
+        }
+        return { topic: t, score };
+      })
+      .sort((a, b) => b.score - a.score || Date.parse(b.topic.updatedAt) - Date.parse(a.topic.updatedAt))
+      .slice(0, 3)
+      .map((x) => x.topic);
+    const dir = path.join(PUBLIC_DIR, topic.region, topic.slug);
+    ensureDir(dir);
+    fs.writeFileSync(path.join(dir, "index.html"), renderTopicPage(topic, BASE_URL, related), "utf8");
+    urls.push(`${BASE_URL}/${topic.region}/${topic.slug}/`);
+  }
+
+  for (const region of ["us", "ca"] as const) {
+    const filtered = sortedTopics.filter((t) => t.region === region);
+    const regionDir = path.join(PUBLIC_DIR, region);
+    ensureDir(regionDir);
+    fs.writeFileSync(path.join(regionDir, "index.html"), renderIndexPage(filtered, BASE_URL, region), "utf8");
+  }
+
+  fs.writeFileSync(path.join(PUBLIC_DIR, "index.html"), renderIndexPage(sortedTopics, BASE_URL), "utf8");
+
+  const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.map((u) => `  <url><loc>${u}</loc></url>`).join("\n")}
+</urlset>`;
+  fs.writeFileSync(path.join(PUBLIC_DIR, "sitemap.xml"), sitemapXml, "utf8");
+
+  const robotsTxt = `User-agent: *\nAllow: /\nSitemap: ${BASE_URL}/sitemap.xml\n`;
+  fs.writeFileSync(path.join(PUBLIC_DIR, "robots.txt"), robotsTxt, "utf8");
+
+  function fitByWord(text: string, maxLen: number): string {
+  const clean = sanitizePlainText(text).replace(/\s+/g, " ").trim();
+  if (!clean || clean.length <= maxLen) return clean;
+  const slice = clean.slice(0, maxLen);
+  const lastSpace = slice.lastIndexOf(" ");
+  const cut = lastSpace > 25 ? slice.slice(0, lastSpace) : slice;
+  return cut.replace(/[,;:\-]+$/, "").trim() + "...";
+}
+
+
+function writeFeedAndOutreachPack(topics: Topic[]) {
+  const sorted = [...topics].sort((a, b) => (b.updatedAt || "").localeCompare(a.updatedAt || ""));
+  const topForOutreach = sorted.slice(0, 6);
+
+  const rssItems = sorted.slice(0, 25).map((t) => {
+    const link = `${BASE_URL}/topics/${t.slug}.html`;
+    const title = escapeHtml(t.title);
+    const desc = escapeHtml(t.summary || t.title);
+    const pubDate = t.updatedAt ? new Date(t.updatedAt).toUTCString() : new Date().toUTCString();
+    return [
+      "    <item>",
+      `      <title>${title}</title>`,
+      `      <link>${link}</link>`,
+      `      <guid isPermaLink="true">${link}</guid>`,
+      `      <pubDate>${pubDate}</pubDate>`,
+      `      <description>${desc}</description>`,
+      "    </item>"
+    ].join("\n");
+  }).join("\n");
+
+  const rssXml = [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<rss version="2.0">',
+    "  <channel>",
+    "    <title>US &amp; CA Agenda Brief</title>",
+    `    <link>${BASE_URL}</link>`,
+    "    <description>Daily US and Canada policy, economy, and public debate briefs.</description>",
+    rssItems,
+    "  </channel>",
+    "</rss>"
+  ].join("\n");
+
+  fs.writeFileSync(path.join(PUBLIC_DIR, "feed.xml"), rssXml, "utf8");
+
+  const outreachLines: string[] = [
+    "US & CA AGENDA — FREE DISTRIBUTION & SHOWCASE PACK",
+    `Generated: ${new Date().toISOString()}`,
+    `Hub URL: ${BASE_URL}`,
+    "Usage: Copy/adapt concise briefs below for relevant communities, newsletters, forums, and directories.",
+    ""
+  ];
+
+  topForOutreach.forEach((t, idx) => {
+    const url = `${BASE_URL}/topics/${t.slug}.html`;
+    const regionTag = (t.region || "us").toUpperCase();
+    const rawTitle = sanitizePlainText(t.title).replace(/^(US Pulse|Canada Watch|US Debate|CA Debate):\s*/i, "").trim();
+    const cleanTitle = fitByWord(rawTitle, 95);
+    const cleanSummary = fitByWord(t.summary || "", 210);
+    const tagsList = Array.isArray(t.tags) && t.tags.length ? t.tags.slice(0, 4).join(", ") : `${regionTag}, Policy, Economy`;
+    const hookLine = `Key question (${regionTag}): ${fitByWord(cleanTitle, 68)} — what are the practical trade-offs?`;
+    const shareLine = `[${regionTag}] ${cleanTitle} | ${fitByWord(cleanSummary, 110)} -> ${url}`;
+
+    outreachLines.push(`${idx + 1}. [${regionTag}] ${cleanTitle}`);
+    if (cleanSummary && cleanSummary.toLowerCase() !== cleanTitle.toLowerCase()) {
+      outreachLines.push(`   Brief: ${cleanSummary}`);
+    }
+    outreachLines.push(`   Tags: ${tagsList}`);
+    outreachLines.push(`   Hook: ${hookLine}`);
+    outreachLines.push(`   Share: ${shareLine}`);
+    outreachLines.push(`   Link: ${url}`);
+    outreachLines.push("");
+  });
+
+  fs.writeFileSync(path.join(PUBLIC_DIR, "outreach-pack.txt"), outreachLines.join("\n"), "utf8");
+}
+writeFeedAndOutreachPack(state.topics);
+console.log(`Built ${sortedTopics.length} topic pages + visual cards + JSON-LD + sitemap.xml + robots.txt + feed.xml + outreach-pack.txt`);
+}
+
+main();
+=== feeds.ts ===
+export interface FeedTopicCandidate {
+  id: string;
+  region: "us" | "ca";
+  slug: string;
+  title: string;
+  summary: string;
+  imageUrl?: string;
+  perspectives: string[];
+  tags: string[];
+  sourceName: string;
+  sourceUrl: string;
+  publishedAt: string;
+}
+
+interface FeedSource {
+  name: string;
+  region: "us" | "ca";
+  channel: "news" | "x-debate";
+  url: string;
+}
+
+const FEED_SOURCES: FeedSource[] = [
+  { name: "NPR Politics", region: "us", channel: "news", url: "https://feeds.npr.org/1014/rss.xml" },
+  { name: "PBS NewsHour Politics", region: "us", channel: "news", url: "https://www.pbs.org/newshour/feeds/rss/politics" },
+  {
+    name: "US X/Twitter Debate Wire",
+    region: "us",
+    channel: "x-debate",
+    url: "https://news.google.com/rss/search?q=(US+OR+America)+(debate+OR+backlash+OR+controversy)+when:2d&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+    name: "US Viral & X Policy Threads",
+    region: "us",
+    channel: "x-debate",
+    url: "https://news.google.com/rss/search?q=site:x.com+(US+OR+Congress+OR+economy+OR+AI)+when:3d&hl=en-US&gl=US&ceid=US:en"
+  },
+  { name: "CBC Top Stories", region: "ca", channel: "news", url: "https://www.cbc.ca/webfeed/rss/rss-topstories" },
+  { name: "CBC Politics", region: "ca", channel: "news", url: "https://www.cbc.ca/webfeed/rss/rss-politics" },
+  { name: "Global News Canada", region: "ca", channel: "news", url: "https://globalnews.ca/canada/feed/" },
+  { name: "Global News Politics", region: "ca", channel: "news", url: "https://globalnews.ca/politics/feed/" },
+  { name: "iPolitics Canada", region: "ca", channel: "news", url: "https://ipolitics.ca/feed" },
+  { name: "Angus Reid Public Opinion", region: "ca", channel: "news", url: "https://angusreid.org/feed" },
+  {
+    name: "Canada X/Twitter Debate Wire",
+    region: "ca",
+    channel: "x-debate",
+    url: "https://news.google.com/rss/search?q=(Canada+OR+Ottawa+OR+provinces)+(debate+OR+backlash+OR+affordability)+when:2d&hl=en-CA&gl=CA&ceid=CA:en"
+  },
+  {
+    name: "Canada X Policy & Public Threads",
+    region: "ca",
+    channel: "x-debate",
+    url: "https://news.google.com/rss/search?q=site:x.com+(Canada+OR+Ottawa+OR+Trudeau+OR+Carney+OR+housing)+when:3d&hl=en-CA&gl=CA&ceid=CA:en"
+  }
+];
+
+function decodeEntities(text: string): string {
+  return text
+    .replace(/&amp;/g, "&")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">");
+}
+
+function stripCdataAndTags(raw: string): string {
+  const withoutCdata = raw.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1");
+  const withoutTags = withoutCdata.replace(/<[^>]+>/g, " ");
+  return decodeEntities(withoutTags).replace(/\s+/g, " ").trim();
+}
+
+function extractTag(block: string, tagName: string): string {
+  const openTag = "<" + tagName + "[^>]*>";
+  const closeTag = "</" + tagName + ">";
+  const regex = new RegExp(openTag + "([\\s\\S]*?)" + closeTag, "i");
+  const match = block.match(regex);
+  return match ? stripCdataAndTags(match[1]) : "";
+}
+
+function extractImageUrl(itemXml: string): string | undefined {
+  const mediaRegex = /<(?:media:content|media:thumbnail|enclosure)[^>]*\burl=["']([^"']+)["'][^>]*>/i;
+  const mediaMatch = itemXml.match(mediaRegex);
+  if (mediaMatch && mediaMatch[1]) {
+    const url = decodeEntities(mediaMatch[1]).trim();
+    if (/^https?:\/\//i.test(url)) return url;
+  }
+
+  const cdataMatch = itemXml.match(/<!\[CDATA\[([\s\S]*?)\]\]>/i);
+  const rawContent = cdataMatch ? cdataMatch[1] : itemXml;
+  const imgRegex = /<img[^>]*\bsrc=["']([^"']+)["'][^>]*>/i;
+  const imgMatch = rawContent.match(imgRegex);
+  if (imgMatch && imgMatch[1]) {
+    const url = decodeEntities(imgMatch[1]).trim();
+    if (/^https?:\/\//i.test(url)) return url;
+  }
+
+  return undefined;
+}
+
+async function fetchOgImage(pageUrl: string): Promise<string | undefined> {
+  if (!pageUrl || pageUrl.includes("news.google.com") || pageUrl.includes("x.com/")) {
+    return undefined;
+  }
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 3500);
+  try {
+    const res = await fetch(pageUrl, {
+      signal: controller.signal,
+      headers: {
+        "User-Agent": "Mozilla/5.0 (compatible; AgendaBriefBot/1.0)"
+      }
+    });
+    if (!res.ok) return undefined;
+    const html = (await res.text()).slice(0, 60000);
+    const ogMatch = html.match(/<meta[^>]+(?:property=["']og:image["']|name=["']twitter:image["'])[^>]*\bcontent=["']([^"']+)["'][^>]*>/i)
+      || html.match(/<meta[^>]+content=["']([^"']+)["'][^>]*(?:property=["']og:image["']|name=["']twitter:image["'])[^>]*>/i);
+    if (ogMatch && ogMatch[1]) {
+      const candidate = decodeEntities(ogMatch[1]).trim();
+      if (/^https?:\/\//i.test(candidate)) return candidate;
+    }
+    return undefined;
+  } catch {
+    return undefined;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+function toSlug(title: string): string {
+  return title
+    .toLowerCase()
+    .replace(/[^a-z0-9\s-]/g, "")
+    .trim()
+    .replace(/\s+/g, "-")
+    .replace(/-+/g, "-")
+    .slice(0, 64)
+    .replace(/^-|-$/g, "");
+}
+
+function extractKeywords(title: string, region: "us" | "ca", channel: "news" | "x-debate"): string[] {
+  const stopWords = new Set([
+    "the", "and", "for", "with", "from", "that", "this", "into", "over", "after",
+    "amid", "says", "say", "are", "was", "were", "will", "how", "why", "what",
+    "debate", "news", "canada", "canadian", "united", "states"
+  ]);
+  const words = title
+    .toLowerCase()
+    .replace(/[^a-z0-9\s]/g, " ")
+    .split(/\s+/)
+    .filter((w) => w.length >= 4 && !stopWords.has(w));
+
+  const unique = [...new Set(words)].slice(0, 4);
+  const baseTags = [
+    region === "us" ? "US public debate" : "Canada public debate",
+    channel === "x-debate" ? "X/Twitter discussion trends" : "policy & agenda analysis"
+  ];
+  return [...baseTags, ...unique];
+}
+
+function extractConcreteFacts(title: string, summary: string): string[] {
+  const combined = `${title} ${summary}`.replace(/\s+/g, " ").trim();
+  const facts: string[] = [];
+  const figures = combined.match(/(?:\$\s?\d[\d,.]*(?:\s?(?:billion|million|thousand|k|m|b))?|\d[\d,.]*\s?%|\b20\d{2}\b)/gi);
+  if (figures && figures.length > 0) {
+    facts.push(`Key figures/dates mentioned: ${Array.from(new Set(figures.map((x) => x.trim()))).slice(0, 4).join(", ")}.`);
+  }
+  const entities = combined.match(/\b(?:Manitoba|Ontario|Alberta|Quebec|British Columbia|Ottawa|Toronto|Washington|California|Texas|New York|Congress|Senate|House|Supreme Court|Bank of Canada|Federal Reserve|ICE|FBI|NVIDIA|NATO)\b/g);
+  if (entities && entities.length > 0) {
+    facts.push(`Named actors/jurisdictions: ${Array.from(new Set(entities)).slice(0, 4).join(", ")}.`);
+  }
+  return facts;
+}
+
+function buildPerspectives(
+  region: "us" | "ca",
+  channel: "news" | "x-debate",
+  title: string,
+  summary: string
+): string[] {
+  const scope = region === "us" ? "U.S. federal, state, and local" : "Canadian federal, provincial, and municipal";
+  const facts = extractConcreteFacts(title, summary);
+  const lead = summary && summary.length > 25 ? summary : title;
+  const angle =
+    channel === "x-debate"
+      ? `Public discussion around "${title}" focuses on how ${scope} actors frame the issue and what immediate effects are being debated.`
+      : `Reporting on "${title}" examines concrete developments, institutional decisions, and practical consequences across ${scope} jurisdictions.`;
+
+  const out: string[] = [
+    "Core brief: " + lead,
+    angle
+  ];
+
+  if (facts.length > 0) {
+    out.push("Reported specifics: " + facts.join(" "));
+  } else {
+    out.push(`Follow-up focus for "${title}": official announcements, implementation details, and direct impacts on affected ${region === "us" ? "U.S." : "Canadian"} residents and sectors.`);
+  }
+
+  return out;
+}
+
+async function fetchSingleFeed(source: FeedSource, limitPerFeed = 3): Promise<FeedTopicCandidate[]> {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 10000);
+
+  try {
+    const res = await fetch(source.url, {
+      signal: controller.signal,
+      headers: {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "Accept": "application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8"
+      }
+    });
+    if (!res.ok) {
+      console.warn("[Feed skip] " + source.name + " returned HTTP " + res.status);
+      return [];
+    }
+
+    const xml = await res.text();
+    const itemMatches = xml.match(/<item\b[\s\S]*?<\/item>/gi) || [];
+    const results: FeedTopicCandidate[] = [];
+
+    for (const itemXml of itemMatches.slice(0, limitPerFeed)) {
+      const rawTitle = extractTag(itemXml, "title");
+      const title = rawTitle.replace(/\s+-\s+[^-]+$/, "").trim();
+      const link = extractTag(itemXml, "link");
+      const rawDesc = extractTag(itemXml, "description");
+      const pubDateRaw = extractTag(itemXml, "pubDate");
+      let imageUrl = extractImageUrl(itemXml);
+
+      if (!title || title.length < 15 || !link) continue;
+
+      if (!imageUrl) {
+        imageUrl = await fetchOgImage(link);
+      }
+
+      const slug = toSlug(title);
+      if (!slug) continue;
+
+      const publishedAt = pubDateRaw && !Number.isNaN(Date.parse(pubDateRaw))
+        ? new Date(pubDateRaw).toISOString()
+        : new Date().toISOString();
+
+      const summary = rawDesc && rawDesc.length > 25
+        ? rawDesc.slice(0, 260).trim()
+        : `${title} — ${source.name} (${source.region === "us" ? "United States" : "Canada"}).`;
+
+      results.push({
+        id: source.region + "-" + slug,
+        region: source.region,
+        slug,
+        title,
+        summary,
+        imageUrl,
+        perspectives: buildPerspectives(source.region, source.channel, title, summary),
+        tags: extractKeywords(title, source.region, source.channel),
+        sourceName: source.name,
+        sourceUrl: link,
+        publishedAt
+      });
+    }
+
+    return results;
+  } catch (err) {
+    console.warn("[Feed error] " + source.name + ": " + (err as Error).message);
+    return [];
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+export async function fetchLiveAgendaCandidates(maxNewPerCycle = 8): Promise<FeedTopicCandidate[]> {
+  const settled = await Promise.all(FEED_SOURCES.map((src) => fetchSingleFeed(src, 3)));
+  const usItems = settled.filter((_, i) => FEED_SOURCES[i].region === "us").flat();
+  const caItems = settled.filter((_, i) => FEED_SOURCES[i].region === "ca").flat();
+
+  const balanced: FeedTopicCandidate[] = [];
+  const half = Math.ceil(maxNewPerCycle / 2);
+  balanced.push(...usItems.slice(0, half), ...caItems.slice(0, half));
+  return balanced.slice(0, maxNewPerCycle);
+}
+=== keyword-audit.ts ===
+import fs from "node:fs";
+import path from "node:path";
+
+interface TopicItem {
+  id: string;
+  region: "us" | "ca";
+  slug: string;
+  title: string;
+  summary: string;
+  tags?: string[];
+  updatedAt?: string;
+}
+
+const DEFAULT_QUERIES = [
+  "US housing affordability 2026",
+  "Canada immigration policy updates",
+  "US Canada trade relations",
+  "Canadian cost of living",
+  "US federal policy changes"
+];
+
+const dataFile = fs.existsSync("data/state.json") ? "data/state.json" : "data/topics.json";
+if (!fs.existsSync(dataFile)) {
+  console.error("No state/topics JSON found in data/");
+  process.exit(1);
+}
+
+const raw = JSON.parse(fs.readFileSync(dataFile, "utf8"));
+const topics: TopicItem[] = Array.isArray(raw.topics) ? raw.topics : Array.isArray(raw) ? raw : [];
+const queries = process.argv.slice(2).length > 0 ? process.argv.slice(2) : DEFAULT_QUERIES;
+
+const report = queries.map((q) => {
+  const tokens = q
+    .toLowerCase()
+    .replace(/[^a-z0-9\s]/g, " ")
+    .split(/\s+/)
+    .filter((w) => w.length >= 3 && !/^20\d{2}$/.test(w));
+
+  const scored = topics
+    .map((t) => {
+      const title = String(t.title || "").toLowerCase();
+      const summary = String(t.summary || "").toLowerCase();
+      const tags = (t.tags || []).join(" ").toLowerCase();
+      let score = 0;
+      const matched: string[] = [];
+
+      for (const tok of tokens) {
+        let hit = false;
+        if (title.includes(tok)) { score += 5; hit = true; }
+        if (tags.includes(tok)) { score += 4; hit = true; }
+        if (summary.includes(tok)) { score += 2; hit = true; }
+        if (hit) matched.push(tok);
+      }
+
+      return { id: t.id, region: t.region, slug: t.slug, title: t.title, score, matched };
+    })
+    .filter((x) => x.score > 0)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 3);
+
+  return {
+    query: q,
+    tokens,
+    topMatches: scored,
+    coverageGap: scored.length === 0
+  };
+});
+
+fs.mkdirSync("public", { recursive: true });
+const outPath = path.join("public", "keyword-audit.json");
+fs.writeFileSync(outPath, JSON.stringify({ generatedAt: new Date().toISOString(), totalTopics: topics.length, report }, null, 2), "utf8");
+
+for (const item of report) {
+  const top = item.topMatches[0];
+  console.log(
+    `[${item.coverageGap ? "GAP" : "OK "}] "${item.query}" -> matches=${item.topMatches.length} | top=${top ? `${top.title} (score:${top.score})` : "none"}`
+  );
+}
+console.log("Saved " + outPath);

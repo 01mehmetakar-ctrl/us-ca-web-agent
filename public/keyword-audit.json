@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T20:39:17.651Z",
-  "totalTopics": 48,
+  "generatedAt": "2026-12-06T11:41:36.396Z",
+  "totalTopics": 56,
   "report": [
     {
       "query": "US housing affordability 2026",
@@ -63,7 +63,7 @@
           "region": "ca",
           "slug": "trumps-biggest-oil-deal-ever-with-venezuela-is-hitting-canadas-b",
           "title": "Trump’s ‘biggest oil deal’ ever with Venezuela is...",
-          "score": 18,
+          "score": 20,
           "matched": [
             "canada",
             "immigration",
@@ -150,10 +150,10 @@
           ]
         },
         {
-          "id": "ca-canadians-win-1st-ever-world-title-in-womens-wheelchair-rugby",
+          "id": "ca-is-c-39-a-test-of-the-trust-canadians-have-placed-in-mark-carney",
           "region": "ca",
-          "slug": "canadians-win-1st-ever-world-title-in-womens-wheelchair-rugby",
-          "title": "Canadians win 1st-ever world title in women's...",
+          "slug": "is-c-39-a-test-of-the-trust-canadians-have-placed-in-mark-carney",
+          "title": "Is C-39 a test of the trust Canadians have placed in Mark Carney?",
           "score": 9,
           "matched": [
             "canadian"
