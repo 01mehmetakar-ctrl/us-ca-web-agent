@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T15:55:38.998Z",
-  "totalTopics": 62,
+  "generatedAt": "2026-12-06T18:36:33.661Z",
+  "totalTopics": 57,
   "report": [
     {
       "query": "US housing affordability 2026",
@@ -36,8 +36,8 @@
           "id": "ca-hack-of-immigration-departments-access-card-system-compromises-d",
           "region": "ca",
           "slug": "hack-of-immigration-departments-access-card-system-compromises-d",
-          "title": "Hack of Immigration Department's access card system...",
-          "score": 25,
+          "title": "Hack of Immigration Department's access card system",
+          "score": 23,
           "matched": [
             "canada",
             "immigration",
@@ -49,7 +49,7 @@
           "id": "ca-indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f",
           "region": "ca",
           "slug": "indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f",
-          "title": "India's Modi to visit Canada Dec. 11-12 as countries...",
+          "title": "India's Modi to visit Canada Dec. 11-12 as countries",
           "score": 23,
           "matched": [
             "canada",
@@ -62,8 +62,8 @@
           "id": "ca-trumps-biggest-oil-deal-ever-with-venezuela-is-hitting-canadas-b",
           "region": "ca",
           "slug": "trumps-biggest-oil-deal-ever-with-venezuela-is-hitting-canadas-b",
-          "title": "Trump’s ‘biggest oil deal’ ever with Venezuela is...",
-          "score": 20,
+          "title": "Trump’s ‘biggest oil deal’ ever with Venezuela is",
+          "score": 16,
           "matched": [
             "canada",
             "immigration",
@@ -87,28 +87,27 @@
           "region": "us",
           "slug": "nvidia-controversy-complicates-us-china-relations",
           "title": "Nvidia controversy complicates US-China relations",
-          "score": 17,
+          "score": 15,
           "matched": [
             "trade",
             "relations"
           ]
         },
         {
-          "id": "ca-indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f",
-          "region": "ca",
-          "slug": "indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f",
-          "title": "India's Modi to visit Canada Dec. 11-12 as countries...",
-          "score": 13,
-          "matched": [
-            "canada",
-            "trade"
-          ]
-        },
-        {
           "id": "ca-manitoba-premier-polls-as-most-popular-in-canada-albertas-leader",
           "region": "ca",
           "slug": "manitoba-premier-polls-as-most-popular-in-canada-albertas-leader",
-          "title": "Manitoba premier polls as most popular in Canada;...",
+          "title": "Manitoba premier polls as most popular in Canada;",
+          "score": 11,
+          "matched": [
+            "canada"
+          ]
+        },
+        {
+          "id": "ca-indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f",
+          "region": "ca",
+          "slug": "indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f",
+          "title": "India's Modi to visit Canada Dec. 11-12 as countries",
           "score": 11,
           "matched": [
             "canada"
@@ -129,7 +128,7 @@
           "id": "ca-canadians-want-more-cpp-money-invested-at-home-poll-finds",
           "region": "ca",
           "slug": "canadians-want-more-cpp-money-invested-at-home-poll-finds",
-          "title": "Canadians want more CPP money invested at home, poll...",
+          "title": "Canadians want more CPP money invested at home, poll",
           "score": 19,
           "matched": [
             "canadian",
@@ -141,7 +140,7 @@
           "id": "ca-canadian-economy-adds-24000-jobs-in-november-after-three-months",
           "region": "ca",
           "slug": "canadian-economy-adds-24000-jobs-in-november-after-three-months",
-          "title": "Canadian economy adds 24,000 jobs in November after...",
+          "title": "Canadian economy adds 24,000 jobs in November after",
           "score": 19,
           "matched": [
             "canadian",
@@ -171,22 +170,10 @@
       ],
       "topMatches": [
         {
-          "id": "us-trump-pardons-jazz-singer-billie-holiday-dozens-of-others",
-          "region": "us",
-          "slug": "trump-pardons-jazz-singer-billie-holiday-dozens-of-others",
-          "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-          "score": 14,
-          "matched": [
-            "federal",
-            "policy",
-            "changes"
-          ]
-        },
-        {
           "id": "us-week-in-politics-jensen-huangs-senate-hearing-sticking-points-on",
           "region": "us",
           "slug": "week-in-politics-jensen-huangs-senate-hearing-sticking-points-on",
-          "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points...",
+          "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points",
           "score": 12,
           "matched": [
             "federal",
@@ -198,7 +185,19 @@
           "id": "us-historian-alexander-avia-examines-trump-administration-policies",
           "region": "us",
           "slug": "historian-alexander-avia-examines-trump-administration-policies",
-          "title": "Historian Alexander Aviña examines Trump administration...",
+          "title": "Historian Alexander Aviña examines Trump administration",
+          "score": 12,
+          "matched": [
+            "federal",
+            "policy",
+            "changes"
+          ]
+        },
+        {
+          "id": "us-democrats-learned-lessons-about-investigating-trump-can-they-app",
+          "region": "us",
+          "slug": "democrats-learned-lessons-about-investigating-trump-can-they-app",
+          "title": "Democrats learned lessons about investigating Trump. Can",
           "score": 12,
           "matched": [
             "federal",

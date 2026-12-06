@@ -267,7 +267,7 @@ function applySeoAutoOptimization(state: any, critique: any): string[] {
       }
     }
     if (item && typeof item.summary === "string") {
-      item.summary = cutAtWord(item.summary, 220);
+      item.summary = cutAtWord(item.summary, 100);
     }
   }
   let taggedCount = 0;
