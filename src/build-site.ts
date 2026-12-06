@@ -1,4 +1,14 @@
 
+function appendCivicTopBar(html: string): string {
+  if (!html || html.includes('href="/civic-briefs/"')) return html;
+  const bar = '<div id="civic-briefs-top-bar" style="max-width:1200px;margin:14px auto 0;padding:0 20px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;"><a href="/" style="padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;background:#111827;color:#ffffff;">1. Agenda Feed</a><a href="/civic-briefs/" style="padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;background:#0f766e;color:#ffffff;">2. Civic, Relief &amp; Field Briefs</a></div>';
+  if (/<body[^>]*>/i.test(html)) {
+    return html.replace(/(<body[^>]*>)/i, '$1\n' + bar);
+  }
+  return bar + html;
+}
+
+
 function injectCivicTabNav(html: string, activeTab: "agenda" | "civic"): string {
   const navHtml = `<nav class="site-tabs" style="display:flex;gap:10px;align-items:center;margin:12px 0 18px;flex-wrap:wrap"><a href="/" style="padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:600;${activeTab === "agenda" ? "background:#111827;color:#ffffff;" : "background:#f3f4f6;color:#111827;"}">1. Agenda Feed</a><a href="/civic-briefs/" style="padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:600;${activeTab === "civic" ? "background:#0f766e;color:#ffffff;" : "background:#f0fdfa;color:#0f766e;border:1px solid #99f6e4;"}">2. Civic, Relief &amp; Field Briefs</a></nav>`;
   if (/<body[^>]*>/i.test(html)) {
