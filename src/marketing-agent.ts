@@ -1,3 +1,15 @@
+
+function scoreHyperlocalSignal(item: any): { isHyperlocal: boolean; localScope: string; demandBoost: number } {
+  const title = String(item?.title || "").trim();
+  const text = (title + " " + String(item?.summary || "") + " " + String(item?.excerpt || "")).toLowerCase();
+  const hasHyperlocalCue = /\b(street|ave|avenue|road|blvd|campus|university|college|cafeteria|canteen|county|township|borough|ward|neighborhood|local|municipal|fire|cat|park|clinic|school|transit|precinct|wisconsin|ontario|quebec|bc|alberta)\b/i.test(text);
+  const hasSpecificPlace = /\b\d+(st|nd|rd|th)\s+(street|st|avenue|ave|road|rd|blvd)\b/i.test(text);
+  const isHyperlocal = Boolean(hasHyperlocalCue || hasSpecificPlace);
+  const localScope = hasSpecificPlace ? "street-level" : (hasHyperlocalCue ? "hyperlocal-community" : "broader-agenda");
+  const demandBoost = isHyperlocal ? (hasSpecificPlace ? 22 : 14) : 0;
+  return { isHyperlocal, localScope, demandBoost };
+}
+
 import fs from "fs";
 import path from "path";
 import { execSync } from "child_process";
