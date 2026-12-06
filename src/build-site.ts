@@ -249,7 +249,7 @@ function resolveTopicPrimaryImage(topic: any): string {
   const key = String(topic?.slug || topic?.id || topic?.title || "topic");
   const idx = fnv1aTopicHash(key) % UNIFIED_TOPIC_IMAGES.length;
   const raw = String(topic?.imageUrl || "").trim();
-  if (/^https?:///i.test(raw) && !raw.includes("data:image")) {
+  if (/^https?:\/\//i.test(raw) && !raw.includes("data:image")) {
     return raw;
   }
   return UNIFIED_TOPIC_IMAGES[idx];
