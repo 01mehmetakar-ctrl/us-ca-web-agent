@@ -628,7 +628,7 @@ function buildGroundedPerspectives(t: any, rawTitle: string): string[] {
   return [p1, p2];
 }
 
-async function await applySelfTreatment(state: AgentState, _critique: SelfCritiqueResult): Promise<number> {
+async function applySelfTreatment(state: AgentState, _critique: SelfCritiqueResult): Promise<number> {
   let healed = 0;
 
   for (const t of state.topics) {
