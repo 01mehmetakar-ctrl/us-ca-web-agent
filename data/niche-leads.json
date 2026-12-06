@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T12:26:46.057Z",
+  "updatedAt": "2026-12-06T12:29:56.274Z",
   "leads": [
     {
       "id": "niche-regional-sightings-archive",
@@ -16,6 +16,15 @@
       "topicSeed": "Local infrastructure, housing, and public debate cases across Canadian provinces",
       "historicalAngle": "Past provincial precedents, earlier policy outcomes, and documented data points",
       "returnLoop": "Share structured historical comparison back in relevant regional threads"
+    },
+    {
+      "id": "niche-us-unusual-regional-sightings-history",
+      "region": "US",
+      "channel": "reddit-regional-sightings",
+      "topicSeed": "Unusual regional sightings in US states & historical local accounts",
+      "historicalAngle": "Compares recent local sightings in a specific US region with earlier documented cases, past local reports, and alternative explanations",
+      "evidenceFocus": "Historical timeline, regional witness consistency, and documented records vs. skeptical interpretations",
+      "returnLoop": "Bring the historical context and case comparison back to the regional discussion thread as added value"
     }
   ]
 }

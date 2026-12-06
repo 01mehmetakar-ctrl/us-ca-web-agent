@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:26:46.059Z",
+  "generatedAt": "2026-12-06T12:29:56.276Z",
   "agent": "marketing-growth-agent",
   "costPolicy": "zero-spend-free-okx-only",
   "loopModel": "find-bring-enrich-send-watch-read",
@@ -12,7 +12,7 @@
     "rule": "Ramp gradually in small levels with natural dwell focus; avoid sudden bot click spikes that harm GA4 quality or ad network standing."
   },
   "trackedKeywords": 0,
-  "nicheLeadsCount": 2,
+  "nicheLeadsCount": 3,
   "campaigns": [
     {
       "rank": 1,
