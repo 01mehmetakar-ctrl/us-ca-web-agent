@@ -271,6 +271,61 @@ function renderTopicHeroMedia(topic: Topic): string {
   return `<div class="hero-media" style="max-width:100%;overflow:hidden;border-radius:14px;"><img src="${escapeHtml(primaryUrl)}" alt="${alt}" style="width:100%;max-height:360px;object-fit:cover;display:block;" onerror="this.onerror=null;this.src='${escapeHtml(fallbackUrl)}';" /></div>`;
 }
 
+function renderTopicSecondaryVisual(topic: Topic): string {
+  const title = sanitizePlainText(topic?.title || "");
+  const summary = sanitizePlainText(topic?.summary || "");
+  const text = (title + " " + summary).toLowerCase();
+  const key = String(topic?.slug || topic?.id || title || "secondary");
+  const primaryUrl = typeof resolveTopicPrimaryImage === "function" ? resolveTopicPrimaryImage(topic) : "";
+  const h = typeof fnv1aTopicHash === "function" ? fnv1aTopicHash(key + "::secondary") : 17;
+
+  let selected = {
+    url: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1200&q=80",
+    label: "Institutional & Policy Briefing",
+    caption: "Broader civic and institutional context surrounding the debate."
+  };
+
+  if (/(claim|law|legal|court|judge|prison|sentence|subpoena|pardon|police|investigation|fbi|justice|rights)/.test(text)) {
+    selected = {
+      url: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&q=80",
+      label: "Legal, Accountability & Institutional Review",
+      caption: "Legal frameworks, formal filings, and institutional accountability shape how this matter develops next."
+    };
+  } else if (/(university|college|campus|school|student|youth|hockey|sport|team|player|nhl|rugby|olympic)/.test(text)) {
+    selected = {
+      url: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80",
+      label: "Campus, Community & Organizational Stakes",
+      caption: "Institutional oversight, participant welfare, and community expectations sit at the center of local discussions."
+    };
+  } else if (/(economy|jobs|housing|cost|budget|tax|tariff|trade|oil|energy|grid|market|bank|cpp)/.test(text)) {
+    selected = {
+      url: "https://images.unsplash.com/photo-1526470608268-f674ce90ebd4?auto=format&fit=crop&w=1200&q=80",
+      label: "Economic & Policy Trade-Offs",
+      caption: "Household affordability, market signals, and public-sector priorities remain closely watched."
+    };
+  } else {
+    const pool = [
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=1200&q=80"
+    ];
+    selected.url = pool[h % pool.length];
+  }
+
+  if (selected.url === primaryUrl && Array.isArray(UNIFIED_TOPIC_IMAGES) && UNIFIED_TOPIC_IMAGES.length > 0) {
+    selected.url = UNIFIED_TOPIC_IMAGES[(h + 3) % UNIFIED_TOPIC_IMAGES.length];
+  }
+
+  return `<figure class="story-secondary-visual" style="margin:22px 0 8px;padding:12px;border-radius:14px;border:1px solid rgba(148,163,184,0.25);background:rgba(15,23,42,0.03);">
+    <img src="${escapeHtml(selected.url)}" alt="${escapeHtml(title + " — " + selected.label)}" loading="lazy" style="width:100%;max-height:260px;object-fit:cover;border-radius:10px;display:block;" />
+    <figcaption style="margin-top:8px;display:flex;flex-direction:column;gap:2px;">
+      <span style="font-size:11px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;color:#0f172a;opacity:0.75;">${escapeHtml(selected.label)}</span>
+      <span style="font-size:12.5px;line-height:1.5;opacity:0.88;">${escapeHtml(selected.caption)}</span>
+    </figcaption>
+  </figure>`;
+}
+
+
 
 
 
@@ -341,6 +396,32 @@ function buildMetaDescription(raw: string, fallback: string): string {
   const sliced = clean.slice(0, 157);
   const cut = sliced.lastIndexOf(" ");
   return (cut > 90 ? sliced.slice(0, cut) : sliced).trim() + "...";
+}
+
+
+function renderExtendedArticleBody(topic: Topic): string {
+  const title = escapeHtml(sanitizePlainText(topic?.title || "Agenda Brief"));
+  const summary = escapeHtml(sanitizePlainText(topic?.summary || ""));
+  const sourceName = escapeHtml(sanitizePlainText(topic?.sourceName || "Agenda Wire"));
+  const regionCode = escapeHtml(String(topic?.region || "US").toUpperCase());
+  const perspectives = Array.isArray((topic as any)?.perspectives)
+    ? (topic as any).perspectives.map((p: any) => escapeHtml(sanitizePlainText(typeof p === "string" ? p : (p?.text || p?.summary || "")))).filter(Boolean)
+    : [];
+
+  const perspectiveNote = perspectives.length > 0
+    ? `Across public commentary and reporting from ${sourceName}, observers highlight several core dimensions: ${perspectives.slice(0, 2).join(" ")}`
+    : `Coverage aggregated via ${sourceName} shows that discussions around this development span immediate practical impacts, institutional responsibilities, and longer-term policy questions.`;
+
+  return `
+  <section class="dossier-longform-body" style="margin-top:20px;display:flex;flex-direction:column;gap:14px;line-height:1.75;font-size:1rem;">
+    <h2 style="margin:6px 0 0;font-size:1.2rem;">Full Context &amp; Analysis</h2>
+    <p style="margin:0;">${summary || (title + " has emerged as a prominent point of discussion across public forums and institutional channels.")}</p>
+    <p style="margin:0;">${perspectiveNote}</p>
+    <p style="margin:0;">In ${regionCode} public discourse, developments like this rarely sit in isolation. Officials, legal or policy analysts, affected communities, and commentators often interpret the same set of facts through competing priorities—ranging from immediate safeguards and fairness to administrative feasibility, cost, and precedent.</p>
+    <h3 style="margin:8px 0 0;font-size:1.05rem;">Key Angles &amp; What to Watch Next</h3>
+    <p style="margin:0;">As additional details, official responses, and follow-up reporting emerge, readers are watching how formal procedures unfold, how stakeholders respond publicly, and whether the issue prompts broader policy or institutional adjustments.</p>
+    ${renderTopicSecondaryVisual(topic)}
+  </section>`;
 }
 
 function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[], state?: any): string {
