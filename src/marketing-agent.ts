@@ -1,4 +1,70 @@
 
+function buildCinematicInlineAsset(item: any, index = 0): {
+  id: string;
+  slug: string;
+  region: string;
+  mood: string;
+  fxEffect: string;
+  scenePrompt: string;
+  caption: string;
+  palette: { bgStart: string; bgEnd: string; glow: string; accent: string };
+} {
+  const title = String(item?.title || "News Dossier").trim();
+  const slug = String(item?.slug || item?.id || ("topic-" + index)).trim();
+  const region = String(item?.region || "us").toUpperCase();
+  const combined = (title + " " + String(item?.summary || "") + " " + String(item?.excerpt || "")).toLowerCase();
+
+  let mood = "Cinematic Editorial Atmosphere";
+  let fxEffect = "Soft Volumetric Light + Subtle Film Vignette";
+  let scenePrompt = `Cinematic wide editorial frame depicting ${title} in ${region}, subtle atmospheric lighting, depth of field, light bloom and filmic contrast, no text`;
+  let caption = "Sahne canlandırması: Olayın geçtiği ortam ve atmosfer sinematik ışık/derinlik efektiyle kurgulandı.";
+  let palette = { bgStart: "#0f172a", bgEnd: "#1e293b", glow: "rgba(56,189,248,0.28)", accent: "#38bdf8" };
+
+  if (/(fire|emergency|evacuation|cafeteria|canteen|blaze|smoke)/i.test(combined)) {
+    mood = "Urgent Dusk & Amber Glow";
+    fxEffect = "Warm Ember Glow + Atmospheric Haze + Vignette";
+    scenePrompt = `Cinematic low-key scene of a campus or building corridor at twilight with warm amber light beams, drifting light particles and soft haze, dramatic editorial mood, no text`;
+    caption = "Sahne canlandırması: Acil durum ve müdahale anındaki ışık/duman atmosferi sinematik alan derinliğiyle yansıtıldı.";
+    palette = { bgStart: "#1f120d", bgEnd: "#3b1d14", glow: "rgba(251,146,60,0.34)", accent: "#fb923c" };
+  } else if (/(street|ave|avenue|road|cat|park|neighborhood|local|campus|university)/i.test(combined)) {
+    mood = "Golden Hour Street & Canopy";
+    fxEffect = "Sunbeam Rays + Leaf Bokeh + Soft Contrast";
+    scenePrompt = `Cinematic street-level view along a tree-lined neighborhood street and campus path with dappled sunlight, soft bokeh and gentle mist, editorial film grain, no text`;
+    caption = "Sahne canlandırması: Mahalle veya kampüs dokusundaki gündelik ortam, gün ışığı huzmeleri ve yumuşak bokeh efektiyle canlandırıldı.";
+    palette = { bgStart: "#0f241c", bgEnd: "#18362b", glow: "rgba(52,211,153,0.28)", accent: "#34d399" };
+  } else if (/(grid|power|energy|data center|oil|pipeline|economy|jobs|trade|tariff)/i.test(combined)) {
+    mood = "Night Infrastructure & Rim Light";
+    fxEffect = "Neon Rim Highlight + Depth Mist + Motion Streak";
+    scenePrompt = `Cinematic night wide view of modern infrastructure and urban skyline with subtle light trails, atmospheric fog and crisp rim lighting, editorial style, no text`;
+    caption = "Sahne canlandırması: Altyapı, enerji veya ekonomik hareketliliğin gece/alacakaranlık silüeti ışık izleriyle görselleştirildi.";
+    palette = { bgStart: "#0b132b", bgEnd: "#1c2541", glow: "rgba(129,140,248,0.32)", accent: "#818cf8" };
+  }
+
+  return {
+    id: item?.id || slug,
+    slug,
+    region,
+    mood,
+    fxEffect,
+    scenePrompt,
+    caption,
+    palette
+  };
+}
+
+function syncCinematicInlineAssetsPool(items: any[]): void {
+  const list = Array.isArray(items) ? items : [];
+  const assets = list.map((item: any, idx: number) => buildCinematicInlineAsset(item, idx));
+  const dataDir = path.join(process.cwd(), "data");
+  if (!fs.existsSync(dataDir)) fs.mkdirSync(dataDir, { recursive: true });
+  fs.writeFileSync(
+    path.join(dataDir, "cinematic-inline-assets.json"),
+    JSON.stringify({ updatedAt: new Date().toISOString(), count: assets.length, items: assets }, null, 2),
+    "utf8"
+  );
+}
+
+
 function evaluateLocalImportance(item: any): {
   importanceScore: number;
   passedThreshold: boolean;

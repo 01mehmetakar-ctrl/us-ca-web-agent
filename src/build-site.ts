@@ -483,7 +483,7 @@ function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[], 
       });
     })();
   </script>
-${typeof topic !== "undefined" && typeof topics !== "undefined" ? renderInnerDossierRichBlock(topic, topics) + renderImportanceBadgeRow(topic) + renderHyperlocalLayerExpansion(topic) + renderRelatedDossiersBlock(topic, topics) : ""}
+${typeof topic !== "undefined" && typeof topics !== "undefined" ? renderInnerDossierRichBlock(topic, topics) + renderImportanceBadgeRow(topic) + renderCinematicInlineInterlude(topic, 0, false) + renderHyperlocalLayerExpansion(topic) + renderRelatedDossiersBlock(topic, topics) : ""}
 </body>
 </html>`;
 }
