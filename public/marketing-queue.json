@@ -1,312 +1,48 @@
 {
-  "generatedAt": "2026-12-06T13:44:04.608Z",
+  "generatedAt": "2026-12-06T14:39:51.669Z",
   "count": 12,
   "campaigns": [
     {
       "rank": 1,
-      "region": "US",
+      "region": "CA",
       "distScore": 122,
-      "angle": "policy",
-      "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
-      "slug": "senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
+      "angle": "regional",
+      "title": "Despite deadly route, Canary Islands overwhelmed by record migrant arrivals in November",
+      "slug": "despite-deadly-route-canary-islands-overwhelmed-by-record-migran",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/despite-deadly-route-canary-islands-overwhelmed-by-record-migran/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "us-civic-policy-forums",
+      "nicheSignalSource": "provincial-and-municipal-discussion-boards",
       "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across us-civic-policy-forums and x-and-policy-news-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+        "cycle1_initialBrief": "Initial brief & core context for \"Despite deadly route, Canary Islands overwhelmed by record migrant arrivals in November\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across provincial-and-municipal-discussion-boards and ca-policy-and-economy-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/despite-deadly-route-canary-islands-overwhelmed-by-record-migran/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
-        "shortSocialNote": "[US Policy] \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/"
+        "threadValueReply": "\"Despite deadly route, Canary Islands overwhelmed by record migrant arrivals in November\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/despite-deadly-route-canary-islands-overwhelmed-by-record-migran/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Despite deadly route, Canary Islands overwhelmed by record migrant arrivals in November\" (provincial-and-municipal-discussion-boards / ca-policy-and-economy-threads): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/despite-deadly-route-canary-islands-overwhelmed-by-record-migran/",
+        "shortSocialNote": "[CA Regional] \"Despite deadly route, Canary Islands overwhelmed by record migrant arrivals in November\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/despite-deadly-route-canary-islands-overwhelmed-by-record-migran/"
       },
       "gradualLevel": "level-1-gradual-core"
     },
     {
       "rank": 2,
-      "region": "CA",
+      "region": "US",
       "distScore": 120,
-      "angle": "health",
-      "title": "Could tear gas be harming women's reproductive health?",
-      "slug": "could-tear-gas-be-harming-womens-reproductive-health",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "provincial-policy-and-civic-threads",
-      "multiPlatformChannels": [
-        "canadian-health-and-public-interest-forums",
-        "provincial-policy-and-civic-threads",
-        "public-health-advisories-and-studies-index",
-        "ca-community-digests-and-social-streams"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Could tear gas be harming women's reproductive health?\" (CA, health).",
-        "cycle2_precedentAndEvidence": "Compares current health/exposure claims and provincial responses with earlier regional cases, clinical baselines, and documented caveats",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across provincial-policy-and-civic-threads and public-health-advisories-and-studies-index with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "For readers following \"Could tear gas be harming women's reproductive health?\", we grouped prior regional cases, documented evidence, and counter-caveats to make claims easier to weigh: https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Could tear gas be harming women's reproductive health?\" (provincial-policy-and-civic-threads / public-health-advisories-and-studies-index): key baselines and follow-up signals to watch next: https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/",
-        "shortSocialNote": "[CA Health] \"Could tear gas be harming women's reproductive health?\" — evidence & caveats: https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/"
-      },
-      "gradualLevel": "level-1-gradual-core"
-    },
-    {
-      "rank": 3,
-      "region": "US",
-      "distScore": 104,
       "angle": "policy",
-      "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points...",
-      "slug": "week-in-politics-jensen-huangs-senate-hearing-sticking-points-on",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "public-records-and-hearings-log",
-      "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Week in Politics: Jensen Huang's Senate hearing; sticking points...\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "On \"Week in Politics: Jensen Huang's Senate hearing; sticking points...\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Week in Politics: Jensen Huang's Senate hearing; sticking points...\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
-        "shortSocialNote": "[US Policy] \"Week in Politics: Jensen Huang's Senate hearing; sticking points...\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/"
-      },
-      "gradualLevel": "level-1-gradual-core"
-    },
-    {
-      "rank": 4,
-      "region": "CA",
-      "distScore": 101,
-      "angle": "health",
-      "title": "Cough, aches, runny nose: What's likely behind the 'mystery...",
-      "slug": "cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "ca-community-digests-and-social-streams",
-      "multiPlatformChannels": [
-        "canadian-health-and-public-interest-forums",
-        "provincial-policy-and-civic-threads",
-        "public-health-advisories-and-studies-index",
-        "ca-community-digests-and-social-streams"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Cough, aches, runny nose: What's likely behind the 'mystery...\" (CA, health).",
-        "cycle2_precedentAndEvidence": "Compares current health/exposure claims and provincial responses with earlier regional cases, clinical baselines, and documented caveats",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across ca-community-digests-and-social-streams and canadian-health-and-public-interest-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "For readers following \"Cough, aches, runny nose: What's likely behind the 'mystery...\", we grouped prior regional cases, documented evidence, and counter-caveats to make claims easier to weigh: https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Cough, aches, runny nose: What's likely behind the 'mystery...\" (ca-community-digests-and-social-streams / canadian-health-and-public-interest-forums): key baselines and follow-up signals to watch next: https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/",
-        "shortSocialNote": "[CA Health] \"Cough, aches, runny nose: What's likely behind the 'mystery...\" — evidence & caveats: https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/"
-      },
-      "gradualLevel": "level-1-gradual-core"
-    },
-    {
-      "rank": 5,
-      "region": "CA",
-      "distScore": 99,
-      "angle": "regional",
-      "title": "Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake",
-      "slug": "quebec-voters-head-to-the-polls-in-3-federal-byelections-monday",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "provincial-and-municipal-discussion-boards",
-      "multiPlatformChannels": [
-        "provincial-and-municipal-discussion-boards",
-        "ca-policy-and-economy-threads",
-        "historical-hansard-and-provincial-records",
-        "ca-social-and-digest-channels"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\" (CA, regional).",
-        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across provincial-and-municipal-discussion-boards and ca-policy-and-economy-threads."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "\"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\" (provincial-and-municipal-discussion-boards / ca-policy-and-economy-threads): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
-        "shortSocialNote": "[CA Regional] \"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 6,
-      "region": "CA",
-      "distScore": 98,
-      "angle": "regional",
-      "title": "Hack of Immigration Department's access card system...",
-      "slug": "hack-of-immigration-departments-access-card-system-compromises-d",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "ca-policy-and-economy-threads",
-      "multiPlatformChannels": [
-        "provincial-and-municipal-discussion-boards",
-        "ca-policy-and-economy-threads",
-        "historical-hansard-and-provincial-records",
-        "ca-social-and-digest-channels"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Hack of Immigration Department's access card system...\" (CA, regional).",
-        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across ca-policy-and-economy-threads and historical-hansard-and-provincial-records."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Hack of Immigration Department's access card system...\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Hack of Immigration Department's access card system...\" (ca-policy-and-economy-threads / historical-hansard-and-provincial-records): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
-        "shortSocialNote": "[CA Regional] \"Hack of Immigration Department's access card system...\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 7,
-      "region": "CA",
-      "distScore": 97,
-      "angle": "regional",
-      "title": "Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety,...",
-      "slug": "allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "historical-hansard-and-provincial-records",
-      "multiPlatformChannels": [
-        "provincial-and-municipal-discussion-boards",
-        "ca-policy-and-economy-threads",
-        "historical-hansard-and-provincial-records",
-        "ca-social-and-digest-channels"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety,...\" (CA, regional).",
-        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across historical-hansard-and-provincial-records and ca-social-and-digest-channels."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "\"Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety,...\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety,...\" (historical-hansard-and-provincial-records / ca-social-and-digest-channels): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o/",
-        "shortSocialNote": "[CA Regional] \"Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety,...\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 8,
-      "region": "CA",
-      "distScore": 96,
-      "angle": "regional",
-      "title": "Will AI mammogram technology replace doctors? These radiologists aren't worried",
-      "slug": "will-ai-mammogram-technology-replace-doctors-these-radiologists",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/will-ai-mammogram-technology-replace-doctors-these-radiologists/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "ca-social-and-digest-channels",
-      "multiPlatformChannels": [
-        "provincial-and-municipal-discussion-boards",
-        "ca-policy-and-economy-threads",
-        "historical-hansard-and-provincial-records",
-        "ca-social-and-digest-channels"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Will AI mammogram technology replace doctors? These radiologists aren't worried\" (CA, regional).",
-        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across ca-social-and-digest-channels and provincial-and-municipal-discussion-boards."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/will-ai-mammogram-technology-replace-doctors-these-radiologists/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Will AI mammogram technology replace doctors? These radiologists aren't worried\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/will-ai-mammogram-technology-replace-doctors-these-radiologists/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Will AI mammogram technology replace doctors? These radiologists aren't worried\" (ca-social-and-digest-channels / provincial-and-municipal-discussion-boards): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/will-ai-mammogram-technology-replace-doctors-these-radiologists/",
-        "shortSocialNote": "[CA Regional] \"Will AI mammogram technology replace doctors? These radiologists aren't worried\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/will-ai-mammogram-technology-replace-doctors-these-radiologists/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 9,
-      "region": "CA",
-      "distScore": 96,
-      "angle": "regional",
-      "title": "Liberal government will defend Bill C-39 in court, if...",
-      "slug": "liberal-government-will-defend-bill-c-39-in-court-if-necessary-s",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "provincial-and-municipal-discussion-boards",
-      "multiPlatformChannels": [
-        "provincial-and-municipal-discussion-boards",
-        "ca-policy-and-economy-threads",
-        "historical-hansard-and-provincial-records",
-        "ca-social-and-digest-channels"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Liberal government will defend Bill C-39 in court, if...\" (CA, regional).",
-        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across provincial-and-municipal-discussion-boards and ca-policy-and-economy-threads."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "\"Liberal government will defend Bill C-39 in court, if...\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Liberal government will defend Bill C-39 in court, if...\" (provincial-and-municipal-discussion-boards / ca-policy-and-economy-threads): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
-        "shortSocialNote": "[CA Regional] \"Liberal government will defend Bill C-39 in court, if...\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/"
-      },
-      "gradualLevel": "level-3-gradual-tail"
-    },
-    {
-      "rank": 10,
-      "region": "US",
-      "distScore": 95,
-      "angle": "policy",
-      "title": "What you need to know about new White House press secretary Mike Waltz",
-      "slug": "what-you-need-to-know-about-new-white-house-press-secretary-mike",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/what-you-need-to-know-about-new-white-house-press-secretary-mike/",
+      "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
+      "slug": "senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "x-and-policy-news-threads",
       "multiPlatformChannels": [
@@ -316,63 +52,63 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"What you need to know about new White House press secretary Mike Waltz\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across x-and-policy-news-threads and public-records-and-hearings-log."
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across x-and-policy-news-threads and public-records-and-hearings-log with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/what-you-need-to-know-about-new-white-house-press-secretary-mike/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "We compared \"What you need to know about new White House press secretary Mike Waltz\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/what-you-need-to-know-about-new-white-house-press-secretary-mike/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"What you need to know about new White House press secretary Mike Waltz\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/what-you-need-to-know-about-new-white-house-press-secretary-mike/",
-        "shortSocialNote": "[US Policy] \"What you need to know about new White House press secretary Mike Waltz\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/what-you-need-to-know-about-new-white-house-press-secretary-mike/"
+        "threadValueReply": "We compared \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
+        "shortSocialNote": "[US Policy] \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/"
       },
-      "gradualLevel": "level-3-gradual-tail"
+      "gradualLevel": "level-1-gradual-core"
     },
     {
-      "rank": 11,
-      "region": "US",
-      "distScore": 94,
-      "angle": "policy",
-      "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
-      "slug": "trump-renames-2-california-landmarks-in-honor-of-john-wayne-afte",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/trump-renames-2-california-landmarks-in-honor-of-john-wayne-afte/",
+      "rank": 3,
+      "region": "CA",
+      "distScore": 118,
+      "angle": "health",
+      "title": "Could tear gas be harming women's reproductive health?",
+      "slug": "could-tear-gas-be-harming-womens-reproductive-health",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "public-records-and-hearings-log",
+      "nicheSignalSource": "public-health-advisories-and-studies-index",
       "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
+        "canadian-health-and-public-interest-forums",
+        "provincial-policy-and-civic-threads",
+        "public-health-advisories-and-studies-index",
+        "ca-community-digests-and-social-streams"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Trump renames 2 California landmarks in honor of John Wayne after airport name change\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across public-records-and-hearings-log and community-policy-digests."
+        "cycle1_initialBrief": "Initial brief & core context for \"Could tear gas be harming women's reproductive health?\" (CA, health).",
+        "cycle2_precedentAndEvidence": "Compares current health/exposure claims and provincial responses with earlier regional cases, clinical baselines, and documented caveats",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-health-advisories-and-studies-index and ca-community-digests-and-social-streams with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/trump-renames-2-california-landmarks-in-honor-of-john-wayne-afte/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"Trump renames 2 California landmarks in honor of John Wayne after airport name change\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/trump-renames-2-california-landmarks-in-honor-of-john-wayne-afte/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Trump renames 2 California landmarks in honor of John Wayne after airport name change\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/trump-renames-2-california-landmarks-in-honor-of-john-wayne-afte/",
-        "shortSocialNote": "[US Policy] \"Trump renames 2 California landmarks in honor of John Wayne after airport name change\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/trump-renames-2-california-landmarks-in-honor-of-john-wayne-afte/"
+        "threadValueReply": "Looking past short alerts on \"Could tear gas be harming women's reproductive health?\", comparing earlier regional records with clinical findings and caveats clarifies what is documented vs. open: https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Could tear gas be harming women's reproductive health?\" (public-health-advisories-and-studies-index / ca-community-digests-and-social-streams): key baselines and follow-up signals to watch next: https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/",
+        "shortSocialNote": "[CA Health] \"Could tear gas be harming women's reproductive health?\" — evidence & caveats: https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/"
       },
-      "gradualLevel": "level-3-gradual-tail"
+      "gradualLevel": "level-1-gradual-core"
     },
     {
-      "rank": 12,
+      "rank": 4,
       "region": "US",
-      "distScore": 93,
+      "distScore": 102,
       "angle": "policy",
-      "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
-      "slug": "ex-isis-fighter-rebuilds-his-life-in-the-us-supporters-say-he-de",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/ex-isis-fighter-rebuilds-his-life-in-the-us-supporters-say-he-de/",
+      "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points...",
+      "slug": "week-in-politics-jensen-huangs-senate-hearing-sticking-points-on",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "community-policy-digests",
       "multiPlatformChannels": [
@@ -382,19 +118,283 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Week in Politics: Jensen Huang's Senate hearing; sticking points...\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "We compared \"Week in Politics: Jensen Huang's Senate hearing; sticking points...\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Week in Politics: Jensen Huang's Senate hearing; sticking points...\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
+        "shortSocialNote": "[US Policy] \"Week in Politics: Jensen Huang's Senate hearing; sticking points...\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/"
+      },
+      "gradualLevel": "level-1-gradual-core"
+    },
+    {
+      "rank": 5,
+      "region": "US",
+      "distScore": 99,
+      "angle": "policy",
+      "title": "Politics chat: Huang hearing, G20 summit, Schumer's last term",
+      "slug": "politics-chat-huang-hearing-g20-summit-schumers-last-term",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/politics-chat-huang-hearing-g20-summit-schumers-last-term/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "us-civic-policy-forums",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Politics chat: Huang hearing, G20 summit, Schumer's last term\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across us-civic-policy-forums and x-and-policy-news-threads."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/politics-chat-huang-hearing-g20-summit-schumers-last-term/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "On \"Politics chat: Huang hearing, G20 summit, Schumer's last term\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/politics-chat-huang-hearing-g20-summit-schumers-last-term/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Politics chat: Huang hearing, G20 summit, Schumer's last term\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/politics-chat-huang-hearing-g20-summit-schumers-last-term/",
+        "shortSocialNote": "[US Policy] \"Politics chat: Huang hearing, G20 summit, Schumer's last term\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/politics-chat-huang-hearing-g20-summit-schumers-last-term/"
+      },
+      "gradualLevel": "level-2-gradual-expanded"
+    },
+    {
+      "rank": 6,
+      "region": "CA",
+      "distScore": 99,
+      "angle": "health",
+      "title": "Cough, aches, runny nose: What's likely behind the 'mystery...",
+      "slug": "cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "provincial-policy-and-civic-threads",
+      "multiPlatformChannels": [
+        "canadian-health-and-public-interest-forums",
+        "provincial-policy-and-civic-threads",
+        "public-health-advisories-and-studies-index",
+        "ca-community-digests-and-social-streams"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Cough, aches, runny nose: What's likely behind the 'mystery...\" (CA, health).",
+        "cycle2_precedentAndEvidence": "Compares current health/exposure claims and provincial responses with earlier regional cases, clinical baselines, and documented caveats",
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across provincial-policy-and-civic-threads and public-health-advisories-and-studies-index."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "For readers following \"Cough, aches, runny nose: What's likely behind the 'mystery...\", we grouped prior regional cases, documented evidence, and counter-caveats to make claims easier to weigh: https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Cough, aches, runny nose: What's likely behind the 'mystery...\" (provincial-policy-and-civic-threads / public-health-advisories-and-studies-index): key baselines and follow-up signals to watch next: https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/",
+        "shortSocialNote": "[CA Health] \"Cough, aches, runny nose: What's likely behind the 'mystery...\" — evidence & caveats: https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/"
+      },
+      "gradualLevel": "level-2-gradual-expanded"
+    },
+    {
+      "rank": 7,
+      "region": "CA",
+      "distScore": 97,
+      "angle": "regional",
+      "title": "Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake",
+      "slug": "quebec-voters-head-to-the-polls-in-3-federal-byelections-monday",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "historical-hansard-and-provincial-records",
+      "multiPlatformChannels": [
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across historical-hansard-and-provincial-records and ca-social-and-digest-channels."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "\"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\" (historical-hansard-and-provincial-records / ca-social-and-digest-channels): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
+        "shortSocialNote": "[CA Regional] \"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/"
+      },
+      "gradualLevel": "level-2-gradual-expanded"
+    },
+    {
+      "rank": 8,
+      "region": "CA",
+      "distScore": 96,
+      "angle": "regional",
+      "title": "Hack of Immigration Department's access card system...",
+      "slug": "hack-of-immigration-departments-access-card-system-compromises-d",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "ca-social-and-digest-channels",
+      "multiPlatformChannels": [
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Hack of Immigration Department's access card system...\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across ca-social-and-digest-channels and provincial-and-municipal-discussion-boards."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Hack of Immigration Department's access card system...\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Hack of Immigration Department's access card system...\" (ca-social-and-digest-channels / provincial-and-municipal-discussion-boards): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
+        "shortSocialNote": "[CA Regional] \"Hack of Immigration Department's access card system...\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/"
+      },
+      "gradualLevel": "level-2-gradual-expanded"
+    },
+    {
+      "rank": 9,
+      "region": "CA",
+      "distScore": 95,
+      "angle": "regional",
+      "title": "Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety,...",
+      "slug": "allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "provincial-and-municipal-discussion-boards",
+      "multiPlatformChannels": [
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety,...\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across provincial-and-municipal-discussion-boards and ca-policy-and-economy-threads."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "\"Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety,...\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety,...\" (provincial-and-municipal-discussion-boards / ca-policy-and-economy-threads): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o/",
+        "shortSocialNote": "[CA Regional] \"Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety,...\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o/"
+      },
+      "gradualLevel": "level-3-gradual-tail"
+    },
+    {
+      "rank": 10,
+      "region": "CA",
+      "distScore": 94,
+      "angle": "regional",
+      "title": "Will AI mammogram technology replace doctors? These radiologists aren't worried",
+      "slug": "will-ai-mammogram-technology-replace-doctors-these-radiologists",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/will-ai-mammogram-technology-replace-doctors-these-radiologists/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "ca-policy-and-economy-threads",
+      "multiPlatformChannels": [
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Will AI mammogram technology replace doctors? These radiologists aren't worried\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across ca-policy-and-economy-threads and historical-hansard-and-provincial-records."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/will-ai-mammogram-technology-replace-doctors-these-radiologists/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Will AI mammogram technology replace doctors? These radiologists aren't worried\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/will-ai-mammogram-technology-replace-doctors-these-radiologists/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Will AI mammogram technology replace doctors? These radiologists aren't worried\" (ca-policy-and-economy-threads / historical-hansard-and-provincial-records): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/will-ai-mammogram-technology-replace-doctors-these-radiologists/",
+        "shortSocialNote": "[CA Regional] \"Will AI mammogram technology replace doctors? These radiologists aren't worried\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/will-ai-mammogram-technology-replace-doctors-these-radiologists/"
+      },
+      "gradualLevel": "level-3-gradual-tail"
+    },
+    {
+      "rank": 11,
+      "region": "CA",
+      "distScore": 94,
+      "angle": "regional",
+      "title": "Liberal government will defend Bill C-39 in court, if...",
+      "slug": "liberal-government-will-defend-bill-c-39-in-court-if-necessary-s",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "historical-hansard-and-provincial-records",
+      "multiPlatformChannels": [
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Liberal government will defend Bill C-39 in court, if...\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across historical-hansard-and-provincial-records and ca-social-and-digest-channels."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "\"Liberal government will defend Bill C-39 in court, if...\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Liberal government will defend Bill C-39 in court, if...\" (historical-hansard-and-provincial-records / ca-social-and-digest-channels): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
+        "shortSocialNote": "[CA Regional] \"Liberal government will defend Bill C-39 in court, if...\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/"
+      },
+      "gradualLevel": "level-3-gradual-tail"
+    },
+    {
+      "rank": 12,
+      "region": "US",
+      "distScore": 93,
+      "angle": "policy",
+      "title": "What you need to know about new White House press secretary Mike Waltz",
+      "slug": "what-you-need-to-know-about-new-white-house-press-secretary-mike",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/what-you-need-to-know-about-new-white-house-press-secretary-mike/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "community-policy-digests",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"What you need to know about new White House press secretary Mike Waltz\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across community-policy-digests and us-civic-policy-forums."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/ex-isis-fighter-rebuilds-his-life-in-the-us-supporters-say-he-de/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/what-you-need-to-know-about-new-white-house-press-secretary-mike/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "We compared \"Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/ex-isis-fighter-rebuilds-his-life-in-the-us-supporters-say-he-de/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/ex-isis-fighter-rebuilds-his-life-in-the-us-supporters-say-he-de/",
-        "shortSocialNote": "[US Policy] \"Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/ex-isis-fighter-rebuilds-his-life-in-the-us-supporters-say-he-de/"
+        "threadValueReply": "We compared \"What you need to know about new White House press secretary Mike Waltz\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/what-you-need-to-know-about-new-white-house-press-secretary-mike/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"What you need to know about new White House press secretary Mike Waltz\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/what-you-need-to-know-about-new-white-house-press-secretary-mike/",
+        "shortSocialNote": "[US Policy] \"What you need to know about new White House press secretary Mike Waltz\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/what-you-need-to-know-about-new-white-house-press-secretary-mike/"
       },
       "gradualLevel": "level-3-gradual-tail"
     }
