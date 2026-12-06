@@ -1,3 +1,176 @@
+
+async function fetchGa4Last24hSummary(): Promise<{
+  source: string;
+  views24h: number | null;
+  clicks24h: number | null;
+  sessions24h: number | null;
+  customEvents24h: Record<string, number>;
+  note?: string;
+}> {
+  const propertyId = String(process.env.GA4_PROPERTY_ID || "").trim();
+  let clientEmail = String(process.env.GA4_CLIENT_EMAIL || "").trim();
+  let privateKey = String(process.env.GA4_PRIVATE_KEY || "").replace(/\\n/g, "\n").trim();
+
+  if ((!clientEmail || !privateKey) && process.env.GA4_SERVICE_ACCOUNT_JSON) {
+    try {
+      const sa = JSON.parse(String(process.env.GA4_SERVICE_ACCOUNT_JSON));
+      clientEmail = String(sa.client_email || "").trim();
+      privateKey = String(sa.private_key || "").replace(/\\n/g, "\n").trim();
+    } catch {}
+  }
+
+  if (!propertyId || !clientEmail || !privateKey) {
+    return {
+      source: "ga4-unconfigured",
+      views24h: null,
+      clicks24h: null,
+      sessions24h: null,
+      customEvents24h: {},
+      note: "Set GA4_PROPERTY_ID + GA4_SERVICE_ACCOUNT_JSON (or GA4_CLIENT_EMAIL/GA4_PRIVATE_KEY) for live 24h GA4 metrics."
+    };
+  }
+
+  const nowSec = Math.floor(Date.now() / 1000);
+  const b64Url = (obj: any) =>
+    Buffer.from(JSON.stringify(obj))
+      .toString("base64")
+      .replace(/=/g, "")
+      .replace(/\+/g, "-")
+      .replace(/\//g, "_");
+
+  const header = b64Url({ alg: "RS256", typ: "JWT" });
+  const claim = b64Url({
+    iss: clientEmail,
+    scope: "https://www.googleapis.com/auth/analytics.readonly",
+    aud: "https://oauth2.googleapis.com/token",
+    iat: nowSec,
+    exp: nowSec + 3600
+  });
+  const signer = crypto.createSign("RSA-SHA256");
+  signer.update(`${header}.${claim}`);
+  signer.end();
+  const signature = signer
+    .sign(privateKey, "base64")
+    .replace(/=/g, "")
+    .replace(/\+/g, "-")
+    .replace(/\//g, "_");
+  const jwt = `${header}.${claim}.${signature}`;
+
+  const tokenRes = await fetch("https://oauth2.googleapis.com/token", {
+    method: "POST",
+    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams({
+      grant_type: "urn:ietf:params:oauth:grant-type:jwt-bearer",
+      assertion: jwt
+    })
+  });
+  if (!tokenRes.ok) {
+    return {
+      source: "ga4-auth-error",
+      views24h: null,
+      clicks24h: null,
+      sessions24h: null,
+      customEvents24h: {},
+      note: `OAuth token HTTP ${tokenRes.status}`
+    };
+  }
+  const tokenJson: any = await tokenRes.json();
+  const accessToken = String(tokenJson?.access_token || "");
+
+  const reportUrl = `https://analyticsdata.googleapis.com/v1beta/properties/${encodeURIComponent(propertyId)}:runReport`;
+
+  const mainRes = await fetch(reportUrl, {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${accessToken}`,
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({
+      dateRanges: [{ startDate: "1daysAgo", endDate: "today" }],
+      metrics: [{ name: "screenPageViews" }, { name: "sessions" }, { name: "engagedSessions" }]
+    })
+  });
+
+  if (!mainRes.ok) {
+    return {
+      source: "ga4-report-error",
+      views24h: null,
+      clicks24h: null,
+      sessions24h: null,
+      customEvents24h: {},
+      note: `GA4 runReport HTTP ${mainRes.status}`
+    };
+  }
+  const mainJson: any = await mainRes.json();
+  const rowVals = mainJson?.rows?.[0]?.metricValues || [];
+  const views24h = Number(rowVals[0]?.value ?? 0);
+  const sessions24h = Number(rowVals[1]?.value ?? 0);
+
+  const evRes = await fetch(reportUrl, {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${accessToken}`,
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({
+      dateRanges: [{ startDate: "1daysAgo", endDate: "today" }],
+      dimensions: [{ name: "eventName" }],
+      metrics: [{ name: "eventCount" }],
+      dimensionFilter: {
+        filter: {
+          fieldName: "eventName",
+          inListFilter: {
+            values: ["topic_card_click", "niche_layer_click", "engaged_dwell", "click"]
+          }
+        }
+      }
+    })
+  });
+
+  const customEvents24h: Record<string, number> = {};
+  let clicks24h = 0;
+  if (evRes.ok) {
+    const evJson: any = await evRes.json();
+    for (const r of (evJson?.rows || [])) {
+      const evName = String(r?.dimensionValues?.[0]?.value || "");
+      const evCount = Number(r?.metricValues?.[0]?.value ?? 0);
+      if (evName) customEvents24h[evName] = evCount;
+      if (evName === "topic_card_click" || evName === "niche_layer_click" || evName === "click") {
+        clicks24h += evCount;
+      }
+    }
+  }
+
+  return {
+    source: "ga4-data-api-24h",
+    views24h,
+    clicks24h,
+    sessions24h,
+    customEvents24h
+  };
+}
+
+function formatTelegram24hReport(ga4: Awaited<ReturnType<typeof fetchGa4Last24hSummary>>, extraLine = ""): string {
+  const windowLabel = "Last 24h (GA4)";
+  if (ga4.views24h === null) {
+    return [
+      `📊 US/CA Agenda — ${windowLabel}`,
+      `Status: Live 24h GA4 credentials not configured (${ga4.source})`,
+      ga4.note ? `Info: ${ga4.note}` : "",
+      extraLine
+    ].filter(Boolean).join("\n");
+  }
+  const evPairs = Object.entries(ga4.customEvents24h)
+    .map(([k, v]) => `${k}=${v}`)
+    .join(", ");
+  return [
+    `📊 US/CA Agenda — ${windowLabel}`,
+    `Views (24h): ${ga4.views24h} | Clicks/Signals (24h): ${ga4.clicks24h ?? 0} | Sessions: ${ga4.sessions24h ?? 0}`,
+    evPairs ? `Events: ${evPairs}` : "Events: none in 24h window",
+    extraLine
+  ].filter(Boolean).join("\n");
+}
+
 import fs from "node:fs";
 import path from "node:path";
 import { fetchLiveAgendaCandidates } from "./feeds.js";
