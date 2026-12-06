@@ -1,4 +1,14 @@
 
+const FIELD_SCOUT_FEEDS = [
+  { name: "FTC Consumer & Refund Alerts", url: "https://www.ftc.gov/feeds/press-release.xml", region: "US" },
+  { name: "CFPB Enforcement & Consumer Relief", url: "https://www.consumerfinance.gov/activity-log/feed/", region: "US" },
+  { name: "Health Canada Recalls & Advisories", url: "https://recalls-rappels.canada.ca/en/feed", region: "CA" },
+  { name: "US FDA News & Health Advisories", url: "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml", region: "US" },
+  { name: "CBC Business & Consumer Desk", url: "https://www.cbc.ca/webfeed/rss/rss-business", region: "CA" },
+  { name: "NPR Health & Policy Desk", url: "https://feeds.npr.org/1128/rss.xml", region: "US" }
+];
+
+
 async function fetchGa4Last24hSummary(): Promise<{
   source: string;
   views24h: number | null;
