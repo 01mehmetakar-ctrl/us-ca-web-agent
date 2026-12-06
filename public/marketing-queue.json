@@ -1,142 +1,148 @@
 {
-  "generatedAt": "2026-12-06T12:29:56.276Z",
+  "generatedAt": "2026-12-06T12:38:27.063Z",
   "count": 12,
   "campaigns": [
     {
       "rank": 1,
-      "region": "CA",
-      "distScore": 119,
-      "title": "Could tear gas be harming women's reproductive health?",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/",
+      "region": "US",
+      "distScore": 122,
+      "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "enrichment": {
-        "mode": "historical-precedents-and-evidence",
-        "instruction": "Link \"Could tear gas be harming women's reproductive health?\" to earlier regional cases, past articles, and documented evidence before sharing back."
+      "nicheSignalSource": "reddit-regional-sightings",
+      "historicalEvidenceAngle": {
+        "precedentFocus": "Cross-checks recent local reports against prior documented regional incidents, atmospheric/aviation/archival records, and long-standing local accounts",
+        "evidenceCheck": "Timeline alignment, witness overlap, and concrete alternative explanations vs. unexplained details"
       },
-      "okxAgentTask": {
+      "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "For anyone following \"Could tear gas be harming women's reproductive health?\", we added earlier regional cases, background articles, and documented context alongside current claims here: https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/",
-        "shortSocialNote": "[CA] Past regional context + current debate on \"Could tear gas be harming women's reproductive health?\" — full brief: https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/",
-        "communityDigestNote": "Added historical precedents and evidence points around \"Could tear gas be harming women's reproductive health?\" so readers can compare past patterns with today's discussion: https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/"
+        "threadValueReply": "Comparing \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" against earlier regional records and documented trade-offs changes what stands out—full historical & evidence breakdown here: https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
+        "shortSocialNote": "[US] Not just today's headline on \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\"—see past regional precedents & evidence here: https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
+        "communityDigestNote": "Mapped earlier regional cases, documented counterpoints, and current claims for \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" so you can judge what repeats vs. what is new: https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/"
       },
       "gradualLevel": "level-1-gradual-core"
     },
     {
       "rank": 2,
-      "region": "US",
-      "distScore": 103,
-      "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points...",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
+      "region": "CA",
+      "distScore": 120,
+      "title": "Could tear gas be harming women's reproductive health?",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "enrichment": {
-        "mode": "historical-precedents-and-evidence",
-        "instruction": "Link \"Week in Politics: Jensen Huang's Senate hearing; sticking points...\" to earlier regional cases, past articles, and documented evidence before sharing back."
+      "nicheSignalSource": "reddit-canada-provincial",
+      "historicalEvidenceAngle": {
+        "precedentFocus": "Compares current provincial proposals and public debates with earlier policy rollouts, wait-time/supply data, and unintended consequences",
+        "evidenceCheck": "Historical provincial baselines, implementation gaps, and documented outcomes"
       },
-      "okxAgentTask": {
+      "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "For anyone following \"Week in Politics: Jensen Huang's Senate hearing; sticking points...\", we added earlier regional cases, background articles, and documented context alongside current claims here: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
-        "shortSocialNote": "[US] Past regional context + current debate on \"Week in Politics: Jensen Huang's Senate hearing; sticking points...\" — full brief: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
-        "communityDigestNote": "Added historical precedents and evidence points around \"Week in Politics: Jensen Huang's Senate hearing; sticking points...\" so readers can compare past patterns with today's discussion: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/"
+        "threadValueReply": "Comparing \"Could tear gas be harming women's reproductive health?\" against earlier regional records and documented trade-offs changes what stands out—full historical & evidence breakdown here: https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/",
+        "shortSocialNote": "[CA] Not just today's headline on \"Could tear gas be harming women's reproductive health?\"—see past regional precedents & evidence here: https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/",
+        "communityDigestNote": "Mapped earlier regional cases, documented counterpoints, and current claims for \"Could tear gas be harming women's reproductive health?\" so you can judge what repeats vs. what is new: https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/"
       },
       "gradualLevel": "level-1-gradual-core"
     },
     {
       "rank": 3,
-      "region": "CA",
-      "distScore": 100,
-      "title": "Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
+      "region": "US",
+      "distScore": 104,
+      "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points...",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "enrichment": {
-        "mode": "historical-precedents-and-evidence",
-        "instruction": "Link \"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\" to earlier regional cases, past articles, and documented evidence before sharing back."
+      "nicheSignalSource": "reddit-regional-sightings",
+      "historicalEvidenceAngle": {
+        "precedentFocus": "Cross-checks recent local reports against prior documented regional incidents, atmospheric/aviation/archival records, and long-standing local accounts",
+        "evidenceCheck": "Timeline alignment, witness overlap, and concrete alternative explanations vs. unexplained details"
       },
-      "okxAgentTask": {
+      "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "For anyone following \"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\", we added earlier regional cases, background articles, and documented context alongside current claims here: https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
-        "shortSocialNote": "[CA] Past regional context + current debate on \"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\" — full brief: https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
-        "communityDigestNote": "Added historical precedents and evidence points around \"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\" so readers can compare past patterns with today's discussion: https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/"
+        "threadValueReply": "Comparing \"Week in Politics: Jensen Huang's Senate hearing; sticking points...\" against earlier regional records and documented trade-offs changes what stands out—full historical & evidence breakdown here: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
+        "shortSocialNote": "[US] Not just today's headline on \"Week in Politics: Jensen Huang's Senate hearing; sticking points...\"—see past regional precedents & evidence here: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
+        "communityDigestNote": "Mapped earlier regional cases, documented counterpoints, and current claims for \"Week in Politics: Jensen Huang's Senate hearing; sticking points...\" so you can judge what repeats vs. what is new: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/"
       },
       "gradualLevel": "level-1-gradual-core"
     },
     {
       "rank": 4,
       "region": "CA",
-      "distScore": 100,
+      "distScore": 101,
       "title": "Cough, aches, runny nose: What's likely behind the 'mystery...",
       "pageUrl": "https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "enrichment": {
-        "mode": "historical-precedents-and-evidence",
-        "instruction": "Link \"Cough, aches, runny nose: What's likely behind the 'mystery...\" to earlier regional cases, past articles, and documented evidence before sharing back."
+      "nicheSignalSource": "reddit-canada-provincial",
+      "historicalEvidenceAngle": {
+        "precedentFocus": "Compares current provincial proposals and public debates with earlier policy rollouts, wait-time/supply data, and unintended consequences",
+        "evidenceCheck": "Historical provincial baselines, implementation gaps, and documented outcomes"
       },
-      "okxAgentTask": {
+      "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
         "targetUrl": "https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "For anyone following \"Cough, aches, runny nose: What's likely behind the 'mystery...\", we added earlier regional cases, background articles, and documented context alongside current claims here: https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/",
-        "shortSocialNote": "[CA] Past regional context + current debate on \"Cough, aches, runny nose: What's likely behind the 'mystery...\" — full brief: https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/",
-        "communityDigestNote": "Added historical precedents and evidence points around \"Cough, aches, runny nose: What's likely behind the 'mystery...\" so readers can compare past patterns with today's discussion: https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/"
+        "threadValueReply": "Comparing \"Cough, aches, runny nose: What's likely behind the 'mystery...\" against earlier regional records and documented trade-offs changes what stands out—full historical & evidence breakdown here: https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/",
+        "shortSocialNote": "[CA] Not just today's headline on \"Cough, aches, runny nose: What's likely behind the 'mystery...\"—see past regional precedents & evidence here: https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/",
+        "communityDigestNote": "Mapped earlier regional cases, documented counterpoints, and current claims for \"Cough, aches, runny nose: What's likely behind the 'mystery...\" so you can judge what repeats vs. what is new: https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/"
       },
       "gradualLevel": "level-1-gradual-core"
     },
     {
       "rank": 5,
       "region": "CA",
-      "distScore": 98,
-      "title": "Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety,...",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o/",
+      "distScore": 99,
+      "title": "Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "enrichment": {
-        "mode": "historical-precedents-and-evidence",
-        "instruction": "Link \"Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety,...\" to earlier regional cases, past articles, and documented evidence before sharing back."
+      "nicheSignalSource": "reddit-canada-provincial",
+      "historicalEvidenceAngle": {
+        "precedentFocus": "Compares current provincial proposals and public debates with earlier policy rollouts, wait-time/supply data, and unintended consequences",
+        "evidenceCheck": "Historical provincial baselines, implementation gaps, and documented outcomes"
       },
-      "okxAgentTask": {
+      "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "For anyone following \"Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety,...\", we added earlier regional cases, background articles, and documented context alongside current claims here: https://us-ca-agenda.pages.dev/ca/allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o/",
-        "shortSocialNote": "[CA] Past regional context + current debate on \"Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety,...\" — full brief: https://us-ca-agenda.pages.dev/ca/allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o/",
-        "communityDigestNote": "Added historical precedents and evidence points around \"Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety,...\" so readers can compare past patterns with today's discussion: https://us-ca-agenda.pages.dev/ca/allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o/"
+        "threadValueReply": "Comparing \"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\" against earlier regional records and documented trade-offs changes what stands out—full historical & evidence breakdown here: https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
+        "shortSocialNote": "[CA] Not just today's headline on \"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\"—see past regional precedents & evidence here: https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
+        "communityDigestNote": "Mapped earlier regional cases, documented counterpoints, and current claims for \"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\" so you can judge what repeats vs. what is new: https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/"
       },
       "gradualLevel": "level-2-gradual-expanded"
     },
     {
       "rank": 6,
       "region": "CA",
-      "distScore": 97,
-      "title": "Will AI mammogram technology replace doctors? These radiologists aren't worried",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/will-ai-mammogram-technology-replace-doctors-these-radiologists/",
+      "distScore": 98,
+      "title": "Hack of Immigration Department's access card system...",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "enrichment": {
-        "mode": "historical-precedents-and-evidence",
-        "instruction": "Link \"Will AI mammogram technology replace doctors? These radiologists aren't worried\" to earlier regional cases, past articles, and documented evidence before sharing back."
+      "nicheSignalSource": "reddit-canada-provincial",
+      "historicalEvidenceAngle": {
+        "precedentFocus": "Compares current provincial proposals and public debates with earlier policy rollouts, wait-time/supply data, and unintended consequences",
+        "evidenceCheck": "Historical provincial baselines, implementation gaps, and documented outcomes"
       },
-      "okxAgentTask": {
+      "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/will-ai-mammogram-technology-replace-doctors-these-radiologists/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "For anyone following \"Will AI mammogram technology replace doctors? These radiologists aren't worried\", we added earlier regional cases, background articles, and documented context alongside current claims here: https://us-ca-agenda.pages.dev/ca/will-ai-mammogram-technology-replace-doctors-these-radiologists/",
-        "shortSocialNote": "[CA] Past regional context + current debate on \"Will AI mammogram technology replace doctors? These radiologists aren't worried\" — full brief: https://us-ca-agenda.pages.dev/ca/will-ai-mammogram-technology-replace-doctors-these-radiologists/",
-        "communityDigestNote": "Added historical precedents and evidence points around \"Will AI mammogram technology replace doctors? These radiologists aren't worried\" so readers can compare past patterns with today's discussion: https://us-ca-agenda.pages.dev/ca/will-ai-mammogram-technology-replace-doctors-these-radiologists/"
+        "threadValueReply": "Comparing \"Hack of Immigration Department's access card system...\" against earlier regional records and documented trade-offs changes what stands out—full historical & evidence breakdown here: https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
+        "shortSocialNote": "[CA] Not just today's headline on \"Hack of Immigration Department's access card system...\"—see past regional precedents & evidence here: https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
+        "communityDigestNote": "Mapped earlier regional cases, documented counterpoints, and current claims for \"Hack of Immigration Department's access card system...\" so you can judge what repeats vs. what is new: https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/"
       },
       "gradualLevel": "level-2-gradual-expanded"
     },
@@ -144,91 +150,95 @@
       "rank": 7,
       "region": "CA",
       "distScore": 97,
-      "title": "Hack of Immigration Department's access card system...",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
+      "title": "Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety,...",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "enrichment": {
-        "mode": "historical-precedents-and-evidence",
-        "instruction": "Link \"Hack of Immigration Department's access card system...\" to earlier regional cases, past articles, and documented evidence before sharing back."
+      "nicheSignalSource": "reddit-canada-provincial",
+      "historicalEvidenceAngle": {
+        "precedentFocus": "Compares current provincial proposals and public debates with earlier policy rollouts, wait-time/supply data, and unintended consequences",
+        "evidenceCheck": "Historical provincial baselines, implementation gaps, and documented outcomes"
       },
-      "okxAgentTask": {
+      "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "For anyone following \"Hack of Immigration Department's access card system...\", we added earlier regional cases, background articles, and documented context alongside current claims here: https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
-        "shortSocialNote": "[CA] Past regional context + current debate on \"Hack of Immigration Department's access card system...\" — full brief: https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
-        "communityDigestNote": "Added historical precedents and evidence points around \"Hack of Immigration Department's access card system...\" so readers can compare past patterns with today's discussion: https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/"
+        "threadValueReply": "Comparing \"Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety,...\" against earlier regional records and documented trade-offs changes what stands out—full historical & evidence breakdown here: https://us-ca-agenda.pages.dev/ca/allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o/",
+        "shortSocialNote": "[CA] Not just today's headline on \"Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety,...\"—see past regional precedents & evidence here: https://us-ca-agenda.pages.dev/ca/allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o/",
+        "communityDigestNote": "Mapped earlier regional cases, documented counterpoints, and current claims for \"Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety,...\" so you can judge what repeats vs. what is new: https://us-ca-agenda.pages.dev/ca/allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o/"
       },
       "gradualLevel": "level-2-gradual-expanded"
     },
     {
       "rank": 8,
-      "region": "US",
+      "region": "CA",
       "distScore": 96,
-      "title": "What you need to know about new White House press secretary Mike Waltz",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/what-you-need-to-know-about-new-white-house-press-secretary-mike/",
+      "title": "Will AI mammogram technology replace doctors? These radiologists aren't worried",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/will-ai-mammogram-technology-replace-doctors-these-radiologists/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "enrichment": {
-        "mode": "historical-precedents-and-evidence",
-        "instruction": "Link \"What you need to know about new White House press secretary Mike Waltz\" to earlier regional cases, past articles, and documented evidence before sharing back."
+      "nicheSignalSource": "reddit-canada-provincial",
+      "historicalEvidenceAngle": {
+        "precedentFocus": "Compares current provincial proposals and public debates with earlier policy rollouts, wait-time/supply data, and unintended consequences",
+        "evidenceCheck": "Historical provincial baselines, implementation gaps, and documented outcomes"
       },
-      "okxAgentTask": {
+      "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/what-you-need-to-know-about-new-white-house-press-secretary-mike/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/will-ai-mammogram-technology-replace-doctors-these-radiologists/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "For anyone following \"What you need to know about new White House press secretary Mike Waltz\", we added earlier regional cases, background articles, and documented context alongside current claims here: https://us-ca-agenda.pages.dev/us/what-you-need-to-know-about-new-white-house-press-secretary-mike/",
-        "shortSocialNote": "[US] Past regional context + current debate on \"What you need to know about new White House press secretary Mike Waltz\" — full brief: https://us-ca-agenda.pages.dev/us/what-you-need-to-know-about-new-white-house-press-secretary-mike/",
-        "communityDigestNote": "Added historical precedents and evidence points around \"What you need to know about new White House press secretary Mike Waltz\" so readers can compare past patterns with today's discussion: https://us-ca-agenda.pages.dev/us/what-you-need-to-know-about-new-white-house-press-secretary-mike/"
+        "threadValueReply": "Comparing \"Will AI mammogram technology replace doctors? These radiologists aren't worried\" against earlier regional records and documented trade-offs changes what stands out—full historical & evidence breakdown here: https://us-ca-agenda.pages.dev/ca/will-ai-mammogram-technology-replace-doctors-these-radiologists/",
+        "shortSocialNote": "[CA] Not just today's headline on \"Will AI mammogram technology replace doctors? These radiologists aren't worried\"—see past regional precedents & evidence here: https://us-ca-agenda.pages.dev/ca/will-ai-mammogram-technology-replace-doctors-these-radiologists/",
+        "communityDigestNote": "Mapped earlier regional cases, documented counterpoints, and current claims for \"Will AI mammogram technology replace doctors? These radiologists aren't worried\" so you can judge what repeats vs. what is new: https://us-ca-agenda.pages.dev/ca/will-ai-mammogram-technology-replace-doctors-these-radiologists/"
       },
       "gradualLevel": "level-2-gradual-expanded"
     },
     {
       "rank": 9,
-      "region": "US",
-      "distScore": 95,
-      "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/trump-renames-2-california-landmarks-in-honor-of-john-wayne-afte/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "enrichment": {
-        "mode": "historical-precedents-and-evidence",
-        "instruction": "Link \"Trump renames 2 California landmarks in honor of John Wayne after airport name change\" to earlier regional cases, past articles, and documented evidence before sharing back."
-      },
-      "okxAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/trump-renames-2-california-landmarks-in-honor-of-john-wayne-afte/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "For anyone following \"Trump renames 2 California landmarks in honor of John Wayne after airport name change\", we added earlier regional cases, background articles, and documented context alongside current claims here: https://us-ca-agenda.pages.dev/us/trump-renames-2-california-landmarks-in-honor-of-john-wayne-afte/",
-        "shortSocialNote": "[US] Past regional context + current debate on \"Trump renames 2 California landmarks in honor of John Wayne after airport name change\" — full brief: https://us-ca-agenda.pages.dev/us/trump-renames-2-california-landmarks-in-honor-of-john-wayne-afte/",
-        "communityDigestNote": "Added historical precedents and evidence points around \"Trump renames 2 California landmarks in honor of John Wayne after airport name change\" so readers can compare past patterns with today's discussion: https://us-ca-agenda.pages.dev/us/trump-renames-2-california-landmarks-in-honor-of-john-wayne-afte/"
-      },
-      "gradualLevel": "level-3-gradual-tail"
-    },
-    {
-      "rank": 10,
       "region": "CA",
-      "distScore": 95,
+      "distScore": 96,
       "title": "Liberal government will defend Bill C-39 in court, if...",
       "pageUrl": "https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "enrichment": {
-        "mode": "historical-precedents-and-evidence",
-        "instruction": "Link \"Liberal government will defend Bill C-39 in court, if...\" to earlier regional cases, past articles, and documented evidence before sharing back."
+      "nicheSignalSource": "reddit-canada-provincial",
+      "historicalEvidenceAngle": {
+        "precedentFocus": "Compares current provincial proposals and public debates with earlier policy rollouts, wait-time/supply data, and unintended consequences",
+        "evidenceCheck": "Historical provincial baselines, implementation gaps, and documented outcomes"
       },
-      "okxAgentTask": {
+      "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
         "targetUrl": "https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "For anyone following \"Liberal government will defend Bill C-39 in court, if...\", we added earlier regional cases, background articles, and documented context alongside current claims here: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
-        "shortSocialNote": "[CA] Past regional context + current debate on \"Liberal government will defend Bill C-39 in court, if...\" — full brief: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
-        "communityDigestNote": "Added historical precedents and evidence points around \"Liberal government will defend Bill C-39 in court, if...\" so readers can compare past patterns with today's discussion: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/"
+        "threadValueReply": "Comparing \"Liberal government will defend Bill C-39 in court, if...\" against earlier regional records and documented trade-offs changes what stands out—full historical & evidence breakdown here: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
+        "shortSocialNote": "[CA] Not just today's headline on \"Liberal government will defend Bill C-39 in court, if...\"—see past regional precedents & evidence here: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
+        "communityDigestNote": "Mapped earlier regional cases, documented counterpoints, and current claims for \"Liberal government will defend Bill C-39 in court, if...\" so you can judge what repeats vs. what is new: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/"
+      },
+      "gradualLevel": "level-3-gradual-tail"
+    },
+    {
+      "rank": 10,
+      "region": "US",
+      "distScore": 95,
+      "title": "What you need to know about new White House press secretary Mike Waltz",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/what-you-need-to-know-about-new-white-house-press-secretary-mike/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "reddit-regional-sightings",
+      "historicalEvidenceAngle": {
+        "precedentFocus": "Cross-checks recent local reports against prior documented regional incidents, atmospheric/aviation/archival records, and long-standing local accounts",
+        "evidenceCheck": "Timeline alignment, witness overlap, and concrete alternative explanations vs. unexplained details"
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/what-you-need-to-know-about-new-white-house-press-secretary-mike/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "Comparing \"What you need to know about new White House press secretary Mike Waltz\" against earlier regional records and documented trade-offs changes what stands out—full historical & evidence breakdown here: https://us-ca-agenda.pages.dev/us/what-you-need-to-know-about-new-white-house-press-secretary-mike/",
+        "shortSocialNote": "[US] Not just today's headline on \"What you need to know about new White House press secretary Mike Waltz\"—see past regional precedents & evidence here: https://us-ca-agenda.pages.dev/us/what-you-need-to-know-about-new-white-house-press-secretary-mike/",
+        "communityDigestNote": "Mapped earlier regional cases, documented counterpoints, and current claims for \"What you need to know about new White House press secretary Mike Waltz\" so you can judge what repeats vs. what is new: https://us-ca-agenda.pages.dev/us/what-you-need-to-know-about-new-white-house-press-secretary-mike/"
       },
       "gradualLevel": "level-3-gradual-tail"
     },
@@ -236,45 +246,47 @@
       "rank": 11,
       "region": "US",
       "distScore": 94,
-      "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/ex-isis-fighter-rebuilds-his-life-in-the-us-supporters-say-he-de/",
+      "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/trump-renames-2-california-landmarks-in-honor-of-john-wayne-afte/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "enrichment": {
-        "mode": "historical-precedents-and-evidence",
-        "instruction": "Link \"Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance\" to earlier regional cases, past articles, and documented evidence before sharing back."
+      "nicheSignalSource": "reddit-regional-sightings",
+      "historicalEvidenceAngle": {
+        "precedentFocus": "Cross-checks recent local reports against prior documented regional incidents, atmospheric/aviation/archival records, and long-standing local accounts",
+        "evidenceCheck": "Timeline alignment, witness overlap, and concrete alternative explanations vs. unexplained details"
       },
-      "okxAgentTask": {
+      "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/ex-isis-fighter-rebuilds-his-life-in-the-us-supporters-say-he-de/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/trump-renames-2-california-landmarks-in-honor-of-john-wayne-afte/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "For anyone following \"Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance\", we added earlier regional cases, background articles, and documented context alongside current claims here: https://us-ca-agenda.pages.dev/us/ex-isis-fighter-rebuilds-his-life-in-the-us-supporters-say-he-de/",
-        "shortSocialNote": "[US] Past regional context + current debate on \"Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance\" — full brief: https://us-ca-agenda.pages.dev/us/ex-isis-fighter-rebuilds-his-life-in-the-us-supporters-say-he-de/",
-        "communityDigestNote": "Added historical precedents and evidence points around \"Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance\" so readers can compare past patterns with today's discussion: https://us-ca-agenda.pages.dev/us/ex-isis-fighter-rebuilds-his-life-in-the-us-supporters-say-he-de/"
+        "threadValueReply": "Comparing \"Trump renames 2 California landmarks in honor of John Wayne after airport name change\" against earlier regional records and documented trade-offs changes what stands out—full historical & evidence breakdown here: https://us-ca-agenda.pages.dev/us/trump-renames-2-california-landmarks-in-honor-of-john-wayne-afte/",
+        "shortSocialNote": "[US] Not just today's headline on \"Trump renames 2 California landmarks in honor of John Wayne after airport name change\"—see past regional precedents & evidence here: https://us-ca-agenda.pages.dev/us/trump-renames-2-california-landmarks-in-honor-of-john-wayne-afte/",
+        "communityDigestNote": "Mapped earlier regional cases, documented counterpoints, and current claims for \"Trump renames 2 California landmarks in honor of John Wayne after airport name change\" so you can judge what repeats vs. what is new: https://us-ca-agenda.pages.dev/us/trump-renames-2-california-landmarks-in-honor-of-john-wayne-afte/"
       },
       "gradualLevel": "level-3-gradual-tail"
     },
     {
       "rank": 12,
-      "region": "CA",
+      "region": "US",
       "distScore": 93,
-      "title": "Tumbler Ridge shooter's ChatGPT logs to be made public...",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/tumbler-ridge-shooters-chatgpt-logs-to-be-made-public-with-limit/",
+      "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/ex-isis-fighter-rebuilds-his-life-in-the-us-supporters-say-he-de/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "enrichment": {
-        "mode": "historical-precedents-and-evidence",
-        "instruction": "Link \"Tumbler Ridge shooter's ChatGPT logs to be made public...\" to earlier regional cases, past articles, and documented evidence before sharing back."
+      "nicheSignalSource": "reddit-regional-sightings",
+      "historicalEvidenceAngle": {
+        "precedentFocus": "Cross-checks recent local reports against prior documented regional incidents, atmospheric/aviation/archival records, and long-standing local accounts",
+        "evidenceCheck": "Timeline alignment, witness overlap, and concrete alternative explanations vs. unexplained details"
       },
-      "okxAgentTask": {
+      "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/tumbler-ridge-shooters-chatgpt-logs-to-be-made-public-with-limit/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/ex-isis-fighter-rebuilds-his-life-in-the-us-supporters-say-he-de/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "For anyone following \"Tumbler Ridge shooter's ChatGPT logs to be made public...\", we added earlier regional cases, background articles, and documented context alongside current claims here: https://us-ca-agenda.pages.dev/ca/tumbler-ridge-shooters-chatgpt-logs-to-be-made-public-with-limit/",
-        "shortSocialNote": "[CA] Past regional context + current debate on \"Tumbler Ridge shooter's ChatGPT logs to be made public...\" — full brief: https://us-ca-agenda.pages.dev/ca/tumbler-ridge-shooters-chatgpt-logs-to-be-made-public-with-limit/",
-        "communityDigestNote": "Added historical precedents and evidence points around \"Tumbler Ridge shooter's ChatGPT logs to be made public...\" so readers can compare past patterns with today's discussion: https://us-ca-agenda.pages.dev/ca/tumbler-ridge-shooters-chatgpt-logs-to-be-made-public-with-limit/"
+        "threadValueReply": "Comparing \"Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance\" against earlier regional records and documented trade-offs changes what stands out—full historical & evidence breakdown here: https://us-ca-agenda.pages.dev/us/ex-isis-fighter-rebuilds-his-life-in-the-us-supporters-say-he-de/",
+        "shortSocialNote": "[US] Not just today's headline on \"Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance\"—see past regional precedents & evidence here: https://us-ca-agenda.pages.dev/us/ex-isis-fighter-rebuilds-his-life-in-the-us-supporters-say-he-de/",
+        "communityDigestNote": "Mapped earlier regional cases, documented counterpoints, and current claims for \"Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance\" so you can judge what repeats vs. what is new: https://us-ca-agenda.pages.dev/us/ex-isis-fighter-rebuilds-his-life-in-the-us-supporters-say-he-de/"
       },
       "gradualLevel": "level-3-gradual-tail"
     }
