@@ -33,38 +33,44 @@ function scoreTopic(t: any, idx: number): number {
 
 function classifyAngle(title: string, region: string): "health" | "policy" | "regional" {
   const low = title.toLowerCase();
-  if (/\b(health|reproductive|tear gas|mystery illness|cough|aches|hospital|medical)\b/.test(low)) return "health";
-  if (/\b(sighting|unusual|regional|local|provincial|housing|grid|energy)\b/.test(low)) return "regional";
+  if (/\b(health|reproductive|tear gas|mystery illness|cough|aches|hospital|medical|clinical)\b/.test(low)) return "health";
+  if (/\b(sighting|unusual|regional|local|provincial|housing|grid|energy|municipal)\b/.test(low)) return "regional";
   return region === "CA" ? "regional" : "policy";
 }
 
-function pickSourceChannel(angle: string, region: string, leads: any[]): string {
-  if (angle === "health") return region === "CA" ? "reddit-canada-health-and-provincial" : "reddit-us-health-policy";
-  if (angle === "regional") return region === "CA" ? "reddit-canada-provincial" : "reddit-regional-sightings";
-  const found = leads.find((l: any) => String(l?.region || "US").toUpperCase() === region && String(l?.channel || "").includes("policy"));
-  return found?.channel || (region === "CA" ? "reddit-canada-provincial" : "reddit-us-local-policy");
+function pickChannelSet(angle: "health" | "policy" | "regional", region: string, leads: any[], idx: number) {
+  const exact = leads.find((l: any) => String(l?.region || "US").toUpperCase() === region && String(l?.angle || "") === angle);
+  const fallback = leads.find((l: any) => String(l?.region || "US").toUpperCase() === region) || leads[0] || {};
+  const pool = Array.isArray(exact?.channels) && exact.channels.length > 0
+    ? exact.channels
+    : Array.isArray(fallback?.channels) && fallback.channels.length > 0
+      ? fallback.channels
+      : ["regional-forums", "social-and-digest-threads", "public-records-log", "topic-communities"];
+  const primary = pool[idx % pool.length];
+  const secondary = pool[(idx + 1) % pool.length];
+  return { primary, secondary, pool, lead: exact || fallback };
 }
 
-function buildDrafts(title: string, region: string, pageUrl: string, angle: "health" | "policy" | "regional", idx: number) {
+function buildDrafts(title: string, region: string, pageUrl: string, angle: "health" | "policy" | "regional", idx: number, primaryChannel: string, secondaryChannel: string) {
   if (angle === "health") {
     const d1 = idx % 2 === 0
-      ? `Looking past short alerts on "${title}", comparing past exposure records with clinical and counter-evidence clarifies what is documented vs. unsettled: ${pageUrl}`
-      : `For anyone tracking "${title}", we lined up earlier regional cases, documented findings, and skeptical caveats so claims are easier to weigh: ${pageUrl}`;
-    const d2 = `Second-pass check on "${title}": how earlier regional baselines and follow-up indicators frame the open questions right now: ${pageUrl}`;
-    return { threadValueReply: d1, cycle2FollowUpReply: d2, shortSocialNote: `[${region} Health & Evidence] "${title}" — precedents & caveats: ${pageUrl}` };
+      ? `Looking past short alerts on "${title}", comparing earlier regional records with clinical findings and caveats clarifies what is documented vs. open: ${pageUrl}`
+      : `For readers following "${title}", we grouped prior regional cases, documented evidence, and counter-caveats to make claims easier to weigh: ${pageUrl}`;
+    const d2 = `Cycle 2 follow-up on "${title}" (${primaryChannel} / ${secondaryChannel}): key baselines and follow-up signals to watch next: ${pageUrl}`;
+    return { threadValueReply: d1, cycle2FollowUpReply: d2, shortSocialNote: `[${region} Health] "${title}" — evidence & caveats: ${pageUrl}` };
   }
   if (angle === "regional") {
     const d1 = idx % 2 === 0
-      ? `"${title}" reads differently when placed beside earlier ${region} records and prior local cycles—full comparison & evidence notes here: ${pageUrl}`
-      : `Added past ${region} precedents, documented records, and counter-explanations around "${title}" to test where today's claims repeat old patterns: ${pageUrl}`;
-    const d2 = `Follow-up angle on "${title}": what prior regional cases and next-step indicators suggest to watch next: ${pageUrl}`;
-    return { threadValueReply: d1, cycle2FollowUpReply: d2, shortSocialNote: `[${region} Precedent] "${title}" — past cases & evidence: ${pageUrl}` };
+      ? `"${title}" reads differently beside earlier ${region} records and prior local cycles—comparison & evidence notes here: ${pageUrl}`
+      : `Placed past ${region} precedents, documented records, and alternative explanations alongside "${title}" to test recurring patterns: ${pageUrl}`;
+    const d2 = `Cycle 2 follow-up on "${title}" (${primaryChannel} / ${secondaryChannel}): what earlier ${region} cases and upcoming indicators suggest: ${pageUrl}`;
+    return { threadValueReply: d1, cycle2FollowUpReply: d2, shortSocialNote: `[${region} Regional] "${title}" — precedents & evidence: ${pageUrl}` };
   }
   const d1 = idx % 2 === 0
-    ? `On "${title}", earlier institutional precedents and competing arguments show what is genuinely new versus routine posturing: ${pageUrl}`
-    : `We put "${title}" alongside historical benchmarks and documented counterpoints so readers can separate incentives from hard facts: ${pageUrl}`;
-  const d2 = `Second-cycle check on "${title}": key follow-up markers and historical parallels worth tracking as debates evolve: ${pageUrl}`;
-  return { threadValueReply: d1, cycle2FollowUpReply: d2, shortSocialNote: `[${region} Brief] "${title}" — historical context & counterpoints: ${pageUrl}` };
+    ? `On "${title}", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: ${pageUrl}`
+    : `We compared "${title}" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: ${pageUrl}`;
+  const d2 = `Cycle 2 follow-up on "${title}" (${primaryChannel} / ${secondaryChannel}): follow-up markers and historical parallels worth tracking next: ${pageUrl}`;
+  return { threadValueReply: d1, cycle2FollowUpReply: d2, shortSocialNote: `[${region} Policy] "${title}" — precedents & counterpoints: ${pageUrl}` };
 }
 
 const ranked = topics
@@ -80,10 +86,9 @@ const campaigns = ranked.map(({ t, distScore }: any, i: number) => {
   const pageUrl = slug ? `${baseUrl}/${region.toLowerCase()}/${slug}/` : `${baseUrl}/${region.toLowerCase()}/`;
   const title = String(t?.title || "").trim();
   const angle = classifyAngle(title, region);
-  const sourceChannel = pickSourceChannel(angle, region, leads);
-  const matchedLead = leads.find((l: any) => String(l?.region || "US").toUpperCase() === region) || leads[0] || {};
+  const ch = pickChannelSet(angle, region, leads, i);
   const isMineCandidate = i < 4 || distScore >= 100;
-  const drafts = buildDrafts(title, region, pageUrl, angle, i);
+  const drafts = buildDrafts(title, region, pageUrl, angle, i, ch.primary, ch.secondary);
 
   return {
     rank: i + 1,
@@ -91,15 +96,17 @@ const campaigns = ranked.map(({ t, distScore }: any, i: number) => {
     distScore,
     angle,
     title,
+    slug,
     pageUrl,
     loopStage: "find-bring-enrich-send-watch-read",
-    nicheSignalSource: sourceChannel,
+    nicheSignalSource: ch.primary,
+    multiPlatformChannels: ch.pool,
     depthLoops: {
       cycle1_initialBrief: `Initial brief & core context for "${title}" (${region}, ${angle}).`,
-      cycle2_precedentAndEvidence: matchedLead.historicalAngle || `Cross-check "${title}" against earlier regional records, prior cycles, and documented counter-evidence.`,
+      cycle2_precedentAndEvidence: ch.lead?.historicalAngle || `Cross-check "${title}" against earlier regional records, prior cycles, and documented counter-evidence.`,
       cycle3_mineDoubleDown: isMineCandidate
-        ? `High-traction candidate: escalate with 2nd/3rd-cycle sub-angles, follow-up indicators, and targeted return notes on ${sourceChannel}.`
-        : `Monitor initial dwell & click signal before escalating to a 3rd-wave expansion.`
+        ? `High-traction candidate: escalate across ${ch.primary} and ${ch.secondary} with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons.`
+        : `Monitor initial dwell & click signal before escalating across ${ch.primary} and ${ch.secondary}.`
     },
     okxFreeAgentTask: {
       budgetMode: "free-only-zero-spend",
@@ -117,6 +124,7 @@ const plan = {
   costPolicy: "zero-spend-free-okx-only",
   loopModel: "find-bring-enrich-send-watch-read",
   escalationPolicy: "double-down-on-high-traction-topics-via-2nd-and-3rd-cycles",
+  channelStrategy: "multi-platform-forums-communities-social-digests-and-records",
   antiClicheMode: "topic-varied-evidence-and-precedent-first",
   geoTargets: ["US", "CA"],
   pacingPolicy: {
@@ -130,7 +138,7 @@ const plan = {
 
 fs.writeFileSync(planOutPath, JSON.stringify(plan, null, 2), "utf8");
 fs.writeFileSync(pubOutPath, JSON.stringify({ generatedAt: plan.generatedAt, count: campaigns.length, campaigns }, null, 2), "utf8");
-console.log(`Generated ${campaigns.length} topic-varied campaigns -> data/marketing-plan.json`);
+console.log(`Generated ${campaigns.length} multi-platform campaigns -> data/marketing-plan.json`);
 
 if (process.env.RUN_BUILD_AFTER_MARKETING === "1") {
   execSync("npx tsx src/build-site.ts", { stdio: "inherit" });

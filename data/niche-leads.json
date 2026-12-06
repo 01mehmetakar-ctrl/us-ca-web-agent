@@ -1,32 +1,71 @@
 {
-  "updatedAt": "2026-12-06T12:37:00.009Z",
+  "updatedAt": "2026-12-06T12:56:50.877Z",
+  "platformCategories": [
+    "regional-forums-and-local-boards",
+    "topic-communities-and-policy-health-threads",
+    "social-feeds-and-community-digests",
+    "public-records-and-historical-archives"
+  ],
   "leads": [
     {
-      "id": "us-pacific-northwest-sightings-archive",
+      "id": "us-policy-institutions-and-public-debate",
       "region": "US",
-      "channel": "reddit-regional-sightings",
-      "topicSeed": "Pacific Northwest & US state unusual sightings compared with earlier regional logs",
-      "historicalAngle": "Cross-checks recent local reports against prior documented regional incidents, atmospheric/aviation/archival records, and long-standing local accounts",
-      "evidenceFocus": "Timeline alignment, witness overlap, and concrete alternative explanations vs. unexplained details",
-      "returnLoop": "Bring the historical comparison and documented counter-explanations back to the regional thread so users can test claims against past cases"
+      "angle": "policy",
+      "channels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "topicSeed": "US federal/state governance, institutional precedents & legislative trade-offs",
+      "historicalAngle": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+      "evidenceFocus": "Official records, timelines, and competing policy analyses vs. short-term political framing",
+      "returnLoop": "Bring precedent comparisons, counterarguments, and follow-up markers back to active policy threads and social/digest channels"
     },
     {
-      "id": "us-midwest-industrial-grid-housing-precedents",
+      "id": "us-regional-infrastructure-and-community-signals",
       "region": "US",
-      "channel": "reddit-us-local-policy",
-      "topicSeed": "US state grid, industrial expansion & housing affordability vs. past regional cycles",
-      "historicalAngle": "Contrasts current state/municipal promises and utility/housing pressures with earlier industrial/infrastructure cycles and what actually materialized",
-      "evidenceFocus": "Prior regional cost projections vs. realized figures, permitting bottlenecks, and local economic impact",
-      "returnLoop": "Share concrete past-vs-present regional benchmarks in active local threads"
+      "angle": "regional",
+      "channels": [
+        "us-state-and-metro-boards",
+        "local-environmental-and-grid-forums",
+        "regional-archive-and-sighting-logs",
+        "community-newsletter-and-social-notes"
+      ],
+      "topicSeed": "US state/regional grid, housing, local incidents & unusual reports vs. past cycles",
+      "historicalAngle": "Cross-checks current local developments against earlier regional records, historical baselines, and prior project/incident cycles",
+      "evidenceFocus": "Documented local records, timelines, and alternative explanations vs. unverified claims",
+      "returnLoop": "Share structured regional benchmarks and open questions across local forums, social threads, and community digests"
     },
     {
-      "id": "ca-provincial-housing-healthcare-precedents",
+      "id": "ca-health-and-provincial-evidence-threads",
       "region": "CA",
-      "channel": "reddit-canada-provincial",
-      "topicSeed": "Canadian provincial housing, healthcare & public-service shifts vs. earlier reforms",
-      "historicalAngle": "Compares current provincial proposals and public debates with earlier policy rollouts, wait-time/supply data, and unintended consequences",
-      "evidenceFocus": "Historical provincial baselines, implementation gaps, and documented outcomes",
-      "returnLoop": "Return to provincial discussion threads with clear historical comparisons and open questions"
+      "angle": "health",
+      "channels": [
+        "canadian-health-and-public-interest-forums",
+        "provincial-policy-and-civic-threads",
+        "public-health-advisories-and-studies-index",
+        "ca-community-digests-and-social-streams"
+      ],
+      "topicSeed": "Canadian health, exposure/clinical debates & provincial policy vs. prior baselines",
+      "historicalAngle": "Compares current health/exposure claims and provincial responses with earlier regional cases, clinical baselines, and documented caveats",
+      "evidenceFocus": "Documented evidence and methodological limits vs. alarmist or premature conclusions",
+      "returnLoop": "Return clear evidence vs. caveat summaries to health/provincial discussion spaces and community digests"
+    },
+    {
+      "id": "ca-provincial-governance-and-regional-cycles",
+      "region": "CA",
+      "angle": "regional",
+      "channels": [
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
+      ],
+      "topicSeed": "Canadian provincial reforms, cost/service shifts & regional precedents",
+      "historicalAngle": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+      "evidenceFocus": "Historical provincial data and implementation trade-offs vs. headline promises",
+      "returnLoop": "Feed concise historical comparisons and follow-up watchpoints into active provincial/regional threads"
     }
   ]
 }
