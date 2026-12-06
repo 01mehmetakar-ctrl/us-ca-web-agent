@@ -1,46 +1,46 @@
 US & CA AGENDA — FREE DISTRIBUTION & SHOWCASE PACK
-Generated: 2026-12-06T19:30:00.596Z
+Generated: 2026-12-06T19:30:38.040Z
 Hub URL: https://us-ca-agenda.pages.dev
 Usage: Copy/adapt concise briefs below for relevant communities, newsletters, forums, and directories.
 
-1. [CA] Is C-39 a test of the trust Canadians have placed in Mark Carney?
-   Brief: A prime minister in Mark Carney's position has a great amount of leeway to act. The angst that...
-   Tags: Canada public debate, policy & agenda analysis, test, trust
-   Hook: Key question (CA): Is C-39 a test of the trust Canadians have placed in Mark Carney? — what are the practical trade-offs?
-   Share: [CA] Is C-39 a test of the trust Canadians have placed in Mark Carney? | A prime minister in Mark Carney's position has a great amount of leeway to act. The angst that... -> https://us-ca-agenda.pages.dev/topics/is-c-39-a-test-of-the-trust-canadians-have-placed-in-mark-carney.html
-   Link: https://us-ca-agenda.pages.dev/topics/is-c-39-a-test-of-the-trust-canadians-have-placed-in-mark-carney.html
+1. [US] Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the
+   Brief: Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip...
+   Tags: US policy, policy brief
+   Hook: Key question (US): Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the — what are the practical trade-offs?
+   Share: [US] Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the | Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip... -> https://us-ca-agenda.pages.dev/topics/sen-van-hollen-on-nvidia-scandal-howard-lutnick-is-right-at-the.html
+   Link: https://us-ca-agenda.pages.dev/topics/sen-van-hollen-on-nvidia-scandal-howard-lutnick-is-right-at-the.html
 
-2. [CA] Prosecutors urge jail time for ex-Porter flight
-   Brief: A former Porter Airlines flight attendant should be jailed after posing as a pilot to claim...
-   Tags: Canada public debate, policy & agenda analysis, prosecutors, urge
-   Hook: Key question (CA): Prosecutors urge jail time for ex-Porter flight — what are the practical trade-offs?
-   Share: [CA] Prosecutors urge jail time for ex-Porter flight | A former Porter Airlines flight attendant should be jailed after posing as a pilot to claim... -> https://us-ca-agenda.pages.dev/topics/prosecutors-urge-jail-time-for-ex-porter-flight-attendant-who-po.html
-   Link: https://us-ca-agenda.pages.dev/topics/prosecutors-urge-jail-time-for-ex-porter-flight-attendant-who-po.html
+2. [US] Data Center Power Demand vs. Local Utility Costs in the U.S.
+   Brief: Debate over high-load AI/cloud data centers, transmission upgrades, and residential electricity...
+   Tags: US policy, policy brief
+   Hook: Key question (US): Data Center Power Demand vs. Local Utility Costs in the U.S. — what are the practical trade-offs?
+   Share: [US] Data Center Power Demand vs. Local Utility Costs in the U.S. | Debate over high-load AI/cloud data centers, transmission upgrades, and residential electricity... -> https://us-ca-agenda.pages.dev/topics/data-center-power-grid-debate.html
+   Link: https://us-ca-agenda.pages.dev/topics/data-center-power-grid-debate.html
 
-3. [US] The U.S. said it deported a Nicaraguan to Mexico. He
-   Brief: Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump...
-   Tags: US public debate, policy & agenda analysis, said, deported
-   Hook: Key question (US): The U.S. said it deported a Nicaraguan to Mexico. He — what are the practical trade-offs?
-   Share: [US] The U.S. said it deported a Nicaraguan to Mexico. He | Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump... -> https://us-ca-agenda.pages.dev/topics/the-us-said-it-deported-a-nicaraguan-to-mexico-he-actually-ended.html
-   Link: https://us-ca-agenda.pages.dev/topics/the-us-said-it-deported-a-nicaraguan-to-mexico-he-actually-ended.html
+3. [CA] Canadians win 1st-ever world title in women's
+   Brief: Canada captured gold at the inaugural women’s wheelchair rugby world championships on Saturday...
+   Tags: Canada public debate, policy & agenda analysis, canadians, ever
+   Hook: Key question (CA): Canadians win 1st-ever world title in women's — what are the practical trade-offs?
+   Share: [CA] Canadians win 1st-ever world title in women's | Canada captured gold at the inaugural women’s wheelchair rugby world championships on Saturday... -> https://us-ca-agenda.pages.dev/topics/canadians-win-1st-ever-world-title-in-womens-wheelchair-rugby.html
+   Link: https://us-ca-agenda.pages.dev/topics/canadians-win-1st-ever-world-title-in-womens-wheelchair-rugby.html
 
-4. [US] Week in Politics: Jensen Huang's Senate hearing; sticking points
-   Brief: We look at Nvidia Jensen Huang's remarkable hearing before the Senate Banking Committee as well...
-   Tags: US public debate, policy & agenda analysis, week, politics
-   Hook: Key question (US): Week in Politics: Jensen Huang's Senate hearing; sticking points — what are the practical trade-offs?
-   Share: [US] Week in Politics: Jensen Huang's Senate hearing; sticking points | We look at Nvidia Jensen Huang's remarkable hearing before the Senate Banking Committee as well... -> https://us-ca-agenda.pages.dev/topics/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on.html
-   Link: https://us-ca-agenda.pages.dev/topics/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on.html
+4. [US] Trump pardons jazz singer Billie Holiday, dozens of others
+   Brief: The influential singer was sentenced in 1947 to a year and a day in prison...
+   Tags: US public debate, policy & agenda analysis, trump, pardons
+   Hook: Key question (US): Trump pardons jazz singer Billie Holiday, dozens of others — what are the practical trade-offs?
+   Share: [US] Trump pardons jazz singer Billie Holiday, dozens of others | The influential singer was sentenced in 1947 to a year and a day in prison... -> https://us-ca-agenda.pages.dev/topics/trump-pardons-jazz-singer-billie-holiday-dozens-of-others.html
+   Link: https://us-ca-agenda.pages.dev/topics/trump-pardons-jazz-singer-billie-holiday-dozens-of-others.html
 
-5. [US] Historian Alexander Aviña examines Trump administration
-   Brief: NPR's Eyder Peralta talks to Alexander Aviña, associate professor of Latin American history...
-   Tags: US public debate, policy & agenda analysis, historian, alexander
-   Hook: Key question (US): Historian Alexander Aviña examines Trump administration — what are the practical trade-offs?
-   Share: [US] Historian Alexander Aviña examines Trump administration | NPR's Eyder Peralta talks to Alexander Aviña, associate professor of Latin American history... -> https://us-ca-agenda.pages.dev/topics/historian-alexander-avia-examines-trump-administration-policies.html
-   Link: https://us-ca-agenda.pages.dev/topics/historian-alexander-avia-examines-trump-administration-policies.html
+5. [US] East Potomac's future is unclear. Golfers keep showing
+   Brief: East Potomac Park in D.C. is open under a judge's order, but without a golf course operator....
+   Tags: US policy, policy brief
+   Hook: Key question (US): East Potomac's future is unclear. Golfers keep showing — what are the practical trade-offs?
+   Share: [US] East Potomac's future is unclear. Golfers keep showing | East Potomac Park in D.C. is open under a judge's order, but without a golf course operator.... -> https://us-ca-agenda.pages.dev/topics/east-potomacs-future-is-unclear-golfers-keep-showing-up-with-tee.html
+   Link: https://us-ca-agenda.pages.dev/topics/east-potomacs-future-is-unclear-golfers-keep-showing-up-with-tee.html
 
-6. [CA] Vancouver Island man who killed cyclist
-   Brief: A man from Cumberland, B.C., has been sentenced to life in prison with no chance of parole...
-   Tags: Canada public debate, policy & agenda analysis, vancouver, island
-   Hook: Key question (CA): Vancouver Island man who killed cyclist — what are the practical trade-offs?
-   Share: [CA] Vancouver Island man who killed cyclist | A man from Cumberland, B.C., has been sentenced to life in prison with no chance of parole... -> https://us-ca-agenda.pages.dev/topics/vancouver-island-man-who-killed-cyclist-in-hit-and-run-gets-life.html
-   Link: https://us-ca-agenda.pages.dev/topics/vancouver-island-man-who-killed-cyclist-in-hit-and-run-gets-life.html
+6. [US] US sets rules for ultraprocessed food after months of debate
+   Brief: US sets rules for ultraprocessed food after months of debate continues to draw scrutiny across...
+   Tags: US public debate, X/Twitter discussion trends, sets, rules
+   Hook: Key question (US): US sets rules for ultraprocessed food after months of debate — what are the practical trade-offs?
+   Share: [US] US sets rules for ultraprocessed food after months of debate | US sets rules for ultraprocessed food after months of debate continues to draw scrutiny across... -> https://us-ca-agenda.pages.dev/topics/us-sets-rules-for-ultraprocessed-food-after-months-of-debate.html
+   Link: https://us-ca-agenda.pages.dev/topics/us-sets-rules-for-ultraprocessed-food-after-months-of-debate.html
