@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T19:06:29.681Z",
+  "generatedAt": "2026-12-06T19:07:09.976Z",
   "count": 12,
   "campaigns": [
     {
       "rank": 1,
       "region": "CA",
-      "distScore": 119,
+      "distScore": 118,
       "angle": "regional",
       "title": "Despite deadly route, Canary Islands overwhelmed by record migrant arrivals in November",
       "slug": "despite-deadly-route-canary-islands-overwhelmed-by-record-migran",
@@ -38,7 +38,7 @@
     {
       "rank": 2,
       "region": "US",
-      "distScore": 117,
+      "distScore": 116,
       "angle": "policy",
       "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
       "slug": "senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree",
@@ -71,7 +71,7 @@
     {
       "rank": 3,
       "region": "CA",
-      "distScore": 115,
+      "distScore": 114,
       "angle": "health",
       "title": "Could tear gas be harming women's reproductive health?",
       "slug": "could-tear-gas-be-harming-womens-reproductive-health",
@@ -104,7 +104,7 @@
     {
       "rank": 4,
       "region": "US",
-      "distScore": 102,
+      "distScore": 101,
       "angle": "policy",
       "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points",
       "slug": "week-in-politics-jensen-huangs-senate-hearing-sticking-points-on",
@@ -139,9 +139,9 @@
       "region": "CA",
       "distScore": 100,
       "angle": "regional",
-      "title": "Canadian Armed Forces heading to Rankin Inlet",
-      "slug": "canadian-armed-forces-heading-to-rankin-inlet",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/canadian-armed-forces-heading-to-rankin-inlet/",
+      "title": "She was in the building during the Polytechnique massacre. Now her daughter is a student there",
+      "slug": "she-was-in-the-building-during-the-polytechnique-massacre-now-he",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/she-was-in-the-building-during-the-polytechnique-massacre-now-he/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "provincial-and-municipal-discussion-boards",
       "multiPlatformChannels": [
@@ -151,19 +151,19 @@
         "ca-social-and-digest-channels"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Canadian Armed Forces heading to Rankin Inlet\" (CA, regional).",
+        "cycle1_initialBrief": "Initial brief & core context for \"She was in the building during the Polytechnique massacre. Now her daughter is a student there\" (CA, regional).",
         "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across provincial-and-municipal-discussion-boards and ca-policy-and-economy-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/canadian-armed-forces-heading-to-rankin-inlet/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/she-was-in-the-building-during-the-polytechnique-massacre-now-he/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "\"Canadian Armed Forces heading to Rankin Inlet\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/canadian-armed-forces-heading-to-rankin-inlet/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Canadian Armed Forces heading to Rankin Inlet\" (provincial-and-municipal-discussion-boards / ca-policy-and-economy-threads): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/canadian-armed-forces-heading-to-rankin-inlet/",
-        "shortSocialNote": "[CA Regional] \"Canadian Armed Forces heading to Rankin Inlet\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/canadian-armed-forces-heading-to-rankin-inlet/"
+        "threadValueReply": "\"She was in the building during the Polytechnique massacre. Now her daughter is a student there\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/she-was-in-the-building-during-the-polytechnique-massacre-now-he/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"She was in the building during the Polytechnique massacre. Now her daughter is a student there\" (provincial-and-municipal-discussion-boards / ca-policy-and-economy-threads): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/she-was-in-the-building-during-the-polytechnique-massacre-now-he/",
+        "shortSocialNote": "[CA Regional] \"She was in the building during the Polytechnique massacre. Now her daughter is a student there\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/she-was-in-the-building-during-the-polytechnique-massacre-now-he/"
       },
       "gradualLevel": "level-2-gradual-expanded"
     },
@@ -172,9 +172,9 @@
       "region": "CA",
       "distScore": 99,
       "angle": "regional",
-      "title": "Canadian mining company Barrick suspends operations at Pakistan project after deadly attack",
-      "slug": "canadian-mining-company-barrick-suspends-operations-at-pakistan",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/canadian-mining-company-barrick-suspends-operations-at-pakistan/",
+      "title": "Canadian Armed Forces heading to Rankin Inlet",
+      "slug": "canadian-armed-forces-heading-to-rankin-inlet",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/canadian-armed-forces-heading-to-rankin-inlet/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "ca-policy-and-economy-threads",
       "multiPlatformChannels": [
@@ -184,162 +184,30 @@
         "ca-social-and-digest-channels"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Canadian mining company Barrick suspends operations at Pakistan project after deadly attack\" (CA, regional).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Canadian Armed Forces heading to Rankin Inlet\" (CA, regional).",
         "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
         "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across ca-policy-and-economy-threads and historical-hansard-and-provincial-records."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/canadian-mining-company-barrick-suspends-operations-at-pakistan/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/canadian-armed-forces-heading-to-rankin-inlet/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Canadian mining company Barrick suspends operations at Pakistan project after deadly attack\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/canadian-mining-company-barrick-suspends-operations-at-pakistan/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Canadian mining company Barrick suspends operations at Pakistan project after deadly attack\" (ca-policy-and-economy-threads / historical-hansard-and-provincial-records): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/canadian-mining-company-barrick-suspends-operations-at-pakistan/",
-        "shortSocialNote": "[CA Regional] \"Canadian mining company Barrick suspends operations at Pakistan project after deadly attack\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/canadian-mining-company-barrick-suspends-operations-at-pakistan/"
+        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Canadian Armed Forces heading to Rankin Inlet\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/canadian-armed-forces-heading-to-rankin-inlet/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Canadian Armed Forces heading to Rankin Inlet\" (ca-policy-and-economy-threads / historical-hansard-and-provincial-records): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/canadian-armed-forces-heading-to-rankin-inlet/",
+        "shortSocialNote": "[CA Regional] \"Canadian Armed Forces heading to Rankin Inlet\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/canadian-armed-forces-heading-to-rankin-inlet/"
       },
       "gradualLevel": "level-2-gradual-expanded"
     },
     {
       "rank": 7,
       "region": "CA",
-      "distScore": 99,
-      "angle": "health",
-      "title": "Cough, aches, runny nose: What's likely behind the 'mystery",
-      "slug": "cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "public-health-advisories-and-studies-index",
-      "multiPlatformChannels": [
-        "canadian-health-and-public-interest-forums",
-        "provincial-policy-and-civic-threads",
-        "public-health-advisories-and-studies-index",
-        "ca-community-digests-and-social-streams"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Cough, aches, runny nose: What's likely behind the 'mystery\" (CA, health).",
-        "cycle2_precedentAndEvidence": "Compares current health/exposure claims and provincial responses with earlier regional cases, clinical baselines, and documented caveats",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across public-health-advisories-and-studies-index and ca-community-digests-and-social-streams."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "Looking past short alerts on \"Cough, aches, runny nose: What's likely behind the 'mystery\", comparing earlier regional records with clinical findings and caveats clarifies what is documented vs. open: https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Cough, aches, runny nose: What's likely behind the 'mystery\" (public-health-advisories-and-studies-index / ca-community-digests-and-social-streams): key baselines and follow-up signals to watch next: https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/",
-        "shortSocialNote": "[CA Health] \"Cough, aches, runny nose: What's likely behind the 'mystery\" — evidence & caveats: https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 8,
-      "region": "US",
       "distScore": 98,
-      "angle": "policy",
-      "title": "US defense chief urges Congress to pass defense budget amid Iran war criticism, Israel",
-      "slug": "us-defense-chief-urges-congress-to-pass-defense-budget-amid-iran",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/us-defense-chief-urges-congress-to-pass-defense-budget-amid-iran/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "community-policy-digests",
-      "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"US defense chief urges Congress to pass defense budget amid Iran war criticism, Israel\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across community-policy-digests and us-civic-policy-forums."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/us-defense-chief-urges-congress-to-pass-defense-budget-amid-iran/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "We compared \"US defense chief urges Congress to pass defense budget amid Iran war criticism, Israel\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/us-defense-chief-urges-congress-to-pass-defense-budget-amid-iran/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"US defense chief urges Congress to pass defense budget amid Iran war criticism, Israel\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/us-defense-chief-urges-congress-to-pass-defense-budget-amid-iran/",
-        "shortSocialNote": "[US Policy] \"US defense chief urges Congress to pass defense budget amid Iran war criticism, Israel\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/us-defense-chief-urges-congress-to-pass-defense-budget-amid-iran/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 9,
-      "region": "US",
-      "distScore": 96,
-      "angle": "policy",
-      "title": "Politics chat: Huang hearing, G20 summit, Schumer's last term",
-      "slug": "politics-chat-huang-hearing-g20-summit-schumers-last-term",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/politics-chat-huang-hearing-g20-summit-schumers-last-term/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "us-civic-policy-forums",
-      "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Politics chat: Huang hearing, G20 summit, Schumer's last term\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across us-civic-policy-forums and x-and-policy-news-threads."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/politics-chat-huang-hearing-g20-summit-schumers-last-term/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "On \"Politics chat: Huang hearing, G20 summit, Schumer's last term\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/politics-chat-huang-hearing-g20-summit-schumers-last-term/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Politics chat: Huang hearing, G20 summit, Schumer's last term\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/politics-chat-huang-hearing-g20-summit-schumers-last-term/",
-        "shortSocialNote": "[US Policy] \"Politics chat: Huang hearing, G20 summit, Schumer's last term\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/politics-chat-huang-hearing-g20-summit-schumers-last-term/"
-      },
-      "gradualLevel": "level-3-gradual-tail"
-    },
-    {
-      "rank": 10,
-      "region": "CA",
-      "distScore": 96,
       "angle": "regional",
-      "title": "Hack of Immigration Department's access card system",
-      "slug": "hack-of-immigration-departments-access-card-system-compromises-d",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "ca-policy-and-economy-threads",
-      "multiPlatformChannels": [
-        "provincial-and-municipal-discussion-boards",
-        "ca-policy-and-economy-threads",
-        "historical-hansard-and-provincial-records",
-        "ca-social-and-digest-channels"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Hack of Immigration Department's access card system\" (CA, regional).",
-        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across ca-policy-and-economy-threads and historical-hansard-and-provincial-records."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Hack of Immigration Department's access card system\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Hack of Immigration Department's access card system\" (ca-policy-and-economy-threads / historical-hansard-and-provincial-records): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
-        "shortSocialNote": "[CA Regional] \"Hack of Immigration Department's access card system\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/"
-      },
-      "gradualLevel": "level-3-gradual-tail"
-    },
-    {
-      "rank": 11,
-      "region": "CA",
-      "distScore": 94,
-      "angle": "regional",
-      "title": "Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake",
-      "slug": "quebec-voters-head-to-the-polls-in-3-federal-byelections-monday",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
+      "title": "Canadian mining company Barrick suspends operations at Pakistan project after deadly attack",
+      "slug": "canadian-mining-company-barrick-suspends-operations-at-pakistan",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/canadian-mining-company-barrick-suspends-operations-at-pakistan/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "historical-hansard-and-provincial-records",
       "multiPlatformChannels": [
@@ -349,30 +217,162 @@
         "ca-social-and-digest-channels"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\" (CA, regional).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Canadian mining company Barrick suspends operations at Pakistan project after deadly attack\" (CA, regional).",
         "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
         "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across historical-hansard-and-provincial-records and ca-social-and-digest-channels."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/canadian-mining-company-barrick-suspends-operations-at-pakistan/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "\"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\" (historical-hansard-and-provincial-records / ca-social-and-digest-channels): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
-        "shortSocialNote": "[CA Regional] \"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/"
+        "threadValueReply": "\"Canadian mining company Barrick suspends operations at Pakistan project after deadly attack\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/canadian-mining-company-barrick-suspends-operations-at-pakistan/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Canadian mining company Barrick suspends operations at Pakistan project after deadly attack\" (historical-hansard-and-provincial-records / ca-social-and-digest-channels): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/canadian-mining-company-barrick-suspends-operations-at-pakistan/",
+        "shortSocialNote": "[CA Regional] \"Canadian mining company Barrick suspends operations at Pakistan project after deadly attack\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/canadian-mining-company-barrick-suspends-operations-at-pakistan/"
+      },
+      "gradualLevel": "level-2-gradual-expanded"
+    },
+    {
+      "rank": 8,
+      "region": "CA",
+      "distScore": 98,
+      "angle": "health",
+      "title": "Cough, aches, runny nose: What's likely behind the 'mystery",
+      "slug": "cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "ca-community-digests-and-social-streams",
+      "multiPlatformChannels": [
+        "canadian-health-and-public-interest-forums",
+        "provincial-policy-and-civic-threads",
+        "public-health-advisories-and-studies-index",
+        "ca-community-digests-and-social-streams"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Cough, aches, runny nose: What's likely behind the 'mystery\" (CA, health).",
+        "cycle2_precedentAndEvidence": "Compares current health/exposure claims and provincial responses with earlier regional cases, clinical baselines, and documented caveats",
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across ca-community-digests-and-social-streams and canadian-health-and-public-interest-forums."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "For readers following \"Cough, aches, runny nose: What's likely behind the 'mystery\", we grouped prior regional cases, documented evidence, and counter-caveats to make claims easier to weigh: https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Cough, aches, runny nose: What's likely behind the 'mystery\" (ca-community-digests-and-social-streams / canadian-health-and-public-interest-forums): key baselines and follow-up signals to watch next: https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/",
+        "shortSocialNote": "[CA Health] \"Cough, aches, runny nose: What's likely behind the 'mystery\" — evidence & caveats: https://us-ca-agenda.pages.dev/ca/cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o/"
+      },
+      "gradualLevel": "level-2-gradual-expanded"
+    },
+    {
+      "rank": 9,
+      "region": "US",
+      "distScore": 97,
+      "angle": "policy",
+      "title": "US defense chief urges Congress to pass defense budget amid Iran war criticism, Israel",
+      "slug": "us-defense-chief-urges-congress-to-pass-defense-budget-amid-iran",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/us-defense-chief-urges-congress-to-pass-defense-budget-amid-iran/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "us-civic-policy-forums",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"US defense chief urges Congress to pass defense budget amid Iran war criticism, Israel\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across us-civic-policy-forums and x-and-policy-news-threads."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/us-defense-chief-urges-congress-to-pass-defense-budget-amid-iran/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "On \"US defense chief urges Congress to pass defense budget amid Iran war criticism, Israel\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/us-defense-chief-urges-congress-to-pass-defense-budget-amid-iran/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"US defense chief urges Congress to pass defense budget amid Iran war criticism, Israel\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/us-defense-chief-urges-congress-to-pass-defense-budget-amid-iran/",
+        "shortSocialNote": "[US Policy] \"US defense chief urges Congress to pass defense budget amid Iran war criticism, Israel\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/us-defense-chief-urges-congress-to-pass-defense-budget-amid-iran/"
+      },
+      "gradualLevel": "level-3-gradual-tail"
+    },
+    {
+      "rank": 10,
+      "region": "US",
+      "distScore": 95,
+      "angle": "policy",
+      "title": "Politics chat: Huang hearing, G20 summit, Schumer's last term",
+      "slug": "politics-chat-huang-hearing-g20-summit-schumers-last-term",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/politics-chat-huang-hearing-g20-summit-schumers-last-term/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "x-and-policy-news-threads",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Politics chat: Huang hearing, G20 summit, Schumer's last term\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across x-and-policy-news-threads and public-records-and-hearings-log."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/politics-chat-huang-hearing-g20-summit-schumers-last-term/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "We compared \"Politics chat: Huang hearing, G20 summit, Schumer's last term\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/politics-chat-huang-hearing-g20-summit-schumers-last-term/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Politics chat: Huang hearing, G20 summit, Schumer's last term\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/politics-chat-huang-hearing-g20-summit-schumers-last-term/",
+        "shortSocialNote": "[US Policy] \"Politics chat: Huang hearing, G20 summit, Schumer's last term\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/politics-chat-huang-hearing-g20-summit-schumers-last-term/"
+      },
+      "gradualLevel": "level-3-gradual-tail"
+    },
+    {
+      "rank": 11,
+      "region": "CA",
+      "distScore": 95,
+      "angle": "regional",
+      "title": "Hack of Immigration Department's access card system",
+      "slug": "hack-of-immigration-departments-access-card-system-compromises-d",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "historical-hansard-and-provincial-records",
+      "multiPlatformChannels": [
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Hack of Immigration Department's access card system\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across historical-hansard-and-provincial-records and ca-social-and-digest-channels."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "\"Hack of Immigration Department's access card system\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Hack of Immigration Department's access card system\" (historical-hansard-and-provincial-records / ca-social-and-digest-channels): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/",
+        "shortSocialNote": "[CA Regional] \"Hack of Immigration Department's access card system\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/hack-of-immigration-departments-access-card-system-compromises-d/"
       },
       "gradualLevel": "level-3-gradual-tail"
     },
     {
       "rank": 12,
       "region": "CA",
-      "distScore": 94,
+      "distScore": 93,
       "angle": "regional",
-      "title": "Liberal government will defend Bill C-39 in court, if",
-      "slug": "liberal-government-will-defend-bill-c-39-in-court-if-necessary-s",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
+      "title": "Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake",
+      "slug": "quebec-voters-head-to-the-polls-in-3-federal-byelections-monday",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "ca-social-and-digest-channels",
       "multiPlatformChannels": [
@@ -382,19 +382,19 @@
         "ca-social-and-digest-channels"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Liberal government will defend Bill C-39 in court, if\" (CA, regional).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\" (CA, regional).",
         "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
         "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across ca-social-and-digest-channels and provincial-and-municipal-discussion-boards."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Liberal government will defend Bill C-39 in court, if\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Liberal government will defend Bill C-39 in court, if\" (ca-social-and-digest-channels / provincial-and-municipal-discussion-boards): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
-        "shortSocialNote": "[CA Regional] \"Liberal government will defend Bill C-39 in court, if\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/"
+        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\" (ca-social-and-digest-channels / provincial-and-municipal-discussion-boards): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/",
+        "shortSocialNote": "[CA Regional] \"Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/quebec-voters-head-to-the-polls-in-3-federal-byelections-monday/"
       },
       "gradualLevel": "level-3-gradual-tail"
     }
