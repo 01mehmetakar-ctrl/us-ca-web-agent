@@ -574,7 +574,7 @@ function renderExtendedArticleBody(topic: Topic): string {
   </section>`;
 }
 
-function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[], state?: any): string {
+function renderTopicPage(topic: Topic, baseUrl: string, relatedTopics: Topic[], state?: any): string {
   const regionLabel = topic.region === "us" ? "United States" : "Canada";
   const canonicalUrl = `${baseUrl}/${topic.region}/${topic.slug}/`;
   const topicTitleFull = `${topic.title} | ${regionLabel} Debate Brief`;
