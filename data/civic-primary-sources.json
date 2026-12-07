@@ -1,0 +1,34 @@
+{
+  "updatedAt": "2026-12-07T08:54:20.553Z",
+  "description": "Regional municipal, public, semi-public, and private institutional notice/bulletin endpoints read and converted into original civic news cards.",
+  "sources": [
+    {
+      "id": "ca-toronto-council-notices",
+      "orgType": "municipal-public",
+      "region": "ca",
+      "name": "City of Toronto Public Notices",
+      "url": "https://www.toronto.ca/city-government/public-notices/"
+    },
+    {
+      "id": "ca-ontario-newsroom",
+      "orgType": "public-institution",
+      "region": "ca",
+      "name": "Ontario Public Notices & Releases",
+      "url": "https://news.ontario.ca/en"
+    },
+    {
+      "id": "us-consumer-finance-notices",
+      "orgType": "semi-public-consumer",
+      "region": "us",
+      "name": "Consumer Protection & Financial Notices",
+      "url": "https://www.consumerfinance.gov/about-us/newsroom/"
+    },
+    {
+      "id": "us-local-health-relief",
+      "orgType": "public-health-institution",
+      "region": "us",
+      "name": "Public Health & Care Access Bulletins",
+      "url": "https://www.hhs.gov/about/news/index.html"
+    }
+  ]
+}

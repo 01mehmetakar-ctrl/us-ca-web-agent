@@ -817,6 +817,107 @@ function prioritizeUniqueLocalFirstOnCivicHtml(html: string): string {
   return replaced;
 }
 
+interface PrimaryInstitutionalNotice {
+  id: string;
+  orgType: string;
+  region: "us" | "ca";
+  sourceName: string;
+  sourceUrl: string;
+  rawTitle: string;
+  rawExcerpt: string;
+}
+
+function stripHtmlToText(raw: string): string {
+  return String(raw || "")
+    .replace(/<script[\s\S]*?<\/script>/gi, " ")
+    .replace(/<style[\s\S]*?<\/style>/gi, " ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function extractNoticesFromHtmlOrFeed(url: string, meta: { id: string; orgType: string; region: "us" | "ca"; name: string }, body: string): PrimaryInstitutionalNotice[] {
+  const out: PrimaryInstitutionalNotice[] = [];
+  const itemMatches = [...body.matchAll(/<item\b[\s\S]*?<\/item>|<entry\b[\s\S]*?<\/entry>|<li\b[\s\S]*?<\/li>|<article\b[\s\S]*?<\/article>/gi)];
+  for (const m of itemMatches) {
+    const chunk = m[0];
+    const tMatch = chunk.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || chunk.match(/<h[1-4][^>]*>([\s\S]*?)<\/h[1-4]>/i) || chunk.match(/<a\b[^>]*>([\s\S]*?)<\/a>/i);
+    const linkMatch = chunk.match(/<link[^>]*>([^<]+)<\/link>/i) || chunk.match(/href=["']([^"']+)["']/i);
+    const title = stripHtmlToText(tMatch ? tMatch[1] : "");
+    if (!title || title.length < 18 || title.length > 220) continue;
+    const excerpt = stripHtmlToText(chunk).replace(title, "").trim().slice(0, 320);
+    const combined = `${title} ${excerpt}`;
+    if (NOISE_LOW_RE.test(combined)) continue;
+    if (!CIVIC_RE.test(combined)) continue;
+    let resolvedUrl = url;
+    if (linkMatch && linkMatch[1]) {
+      const rawHref = stripHtmlToText(linkMatch[1]);
+      try { resolvedUrl = new URL(rawHref, url).toString(); } catch (_) {}
+    }
+    out.push({
+      id: meta.id,
+      orgType: meta.orgType,
+      region: meta.region,
+      sourceName: meta.name,
+      sourceUrl: resolvedUrl,
+      rawTitle: title,
+      rawExcerpt: excerpt || title
+    });
+    if (out.length >= 4) break;
+  }
+  return out;
+}
+
+async function fetchPrimaryInstitutionalNotices(): Promise<PrimaryInstitutionalNotice[]> {
+  const cfgPath = path.join(process.cwd(), "data", "civic-primary-sources.json");
+  if (!fs.existsSync(cfgPath)) return [];
+  let sources: any[] = [];
+  try { const parsed = JSON.parse(fs.readFileSync(cfgPath, "utf8")); if (Array.isArray(parsed?.sources)) sources = parsed.sources; } catch (_) {}
+  const collected: PrimaryInstitutionalNotice[] = [];
+  for (const src of sources) {
+    if (!src?.url) continue;
+    try {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 5000);
+      const res = await fetch(String(src.url), { signal: ctrl.signal, headers: { "user-agent": "Mozilla/5.0 CivicBriefReader/1.0" } });
+      clearTimeout(timer);
+      if (!res.ok) continue;
+      const txt = await res.text();
+      const region: "us" | "ca" = String(src.region || "us").toLowerCase() === "ca" ? "ca" : "us";
+      const parsedItems = extractNoticesFromHtmlOrFeed(String(src.url), { id: String(src.id || src.name), orgType: String(src.orgType || "institutional-notice"), region, name: String(src.name || "Institutional Notice") }, txt);
+      collected.push(...parsedItems);
+    } catch (_) {}
+  }
+  return collected;
+}
+
+function synthesizeCivicNewsFromNotice(notice: PrimaryInstitutionalNotice) {
+  const cleanRawTitle = stripHtmlToText(notice.rawTitle);
+  const cleanExcerpt = stripHtmlToText(notice.rawExcerpt);
+  const headlineBase = /notice|bulletin|release|program|service|fee|tax|rebate|clinic|court|tenant|utility|transit/i.test(cleanRawTitle)
+    ? cleanRawTitle
+    : `${notice.sourceName}: ${cleanRawTitle}`;
+  const title = headlineBase.length > 100 ? headlineBase.slice(0, 97).replace(/\s+\S*$/, "").trim() + "..." : headlineBase;
+  const budgetImpact = /tax|refund|rebate|fee|utility|hydro|rent|eviction|clinic|hospital|benefit|discount|affordability/i.test(`${cleanRawTitle} ${cleanExcerpt}`)
+    ? "Direct household budget, fee, or public service access implications for local residents."
+    : "Institutional and local regulatory update affecting regional service delivery.";
+  const summary = `${cleanExcerpt.slice(0, 140)} ${budgetImpact}`.trim();
+  return {
+    title,
+    summary,
+    region: notice.region,
+    sourceName: `${notice.sourceName} (${notice.orgType})`,
+    url: notice.sourceUrl,
+    tags: ["civic brief", notice.orgType, notice.region.toUpperCase()],
+    isSynthesizedFromNotice: true
+  };
+}
+
 function scoreTopicNiche(item: any): number {
   const txt = typeof item === "string"
     ? item
