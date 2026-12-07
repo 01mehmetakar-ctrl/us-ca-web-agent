@@ -19,8 +19,8 @@ function finalizeSiteTabsAndBriefs(): void {
   for (const t of targets) {
     if (!fs.existsSync(t.file)) continue;
     let html = fs.readFileSync(t.file, "utf8");
-    html = html.replace(/<div id="(?:civic-tabs-bar|civic-top-tabs|global-civic-tabs)"[sS]*?</div>s*/gi, "");
-    html = html.replace(/<nav[^>]*>[sS]*?2.s*Civic,s*Reliefs*&amp;s*Fields*Briefs[sS]*?</nav>s*/gi, "");
+    html = html.replace(/<div id="(?:civic-tabs-bar|civic-top-tabs|global-civic-tabs)"[\s\S]*?<\/div>\s*/gi, "");
+    html = html.replace(/<nav[^>]*>[\s\S]*?2\.\s*Civic,\s*Relief\s*&amp;\s*Field\s*Briefs[\s\S]*?<\/nav>\s*/gi, "");
     const bar = makeBar(t.active);
     if (/<body[^>]*>/i.test(html)) {
       html = html.replace(/(<body[^>]*>)/i, `$1\n${bar}`);
