@@ -499,7 +499,7 @@ function applyHighTrafficLayoutProfile(state: any, critique: any): string {
   return profile;
 }
 
-async function syncLocalCitizenBriefs().then(() => main());{
+async function main() {
   const now = new Date().toISOString();
   const state: AgentState = JSON.parse(fs.readFileSync(DATA_PATH, "utf8"));
   const metrics = readMetrics();
@@ -1016,7 +1016,7 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
   );
 }
 
-main();
+void main();
 
   try {
     const { execSync } = require("child_process");
