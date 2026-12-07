@@ -246,3 +246,5 @@ function finalizeSiteTabsAndBriefs(): void {
     fs.writeFileSync(t.file, html, "utf8");
   }
 }
+
+try { const { createRequire } = require("module"); const _r = createRequire(__filename); _r("../scripts/prepend-civic-cards.cjs").runPrependCivicCards(); } catch (_) {}

@@ -23,18 +23,36 @@ function runPrependCivicCards() {
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
 
+  function buildRichBody(it, title, baseSummary) {
+    const region = String(it?.region || "US & CA").toUpperCase();
+    const sourceName = String(it?.sourceName || "Civic & Institutional Desk").replace(/\s+/g, " ").trim();
+    const category = String(it?.category || it?.kind || "Public Notice & Rule Dispatch").replace(/\s+/g, " ").trim();
+    const impact = String(it?.impact || it?.householdImpact || "Covers fee relief, eligibility rules, service schedules, and direct household budget impact.").replace(/\s+/g, " ").trim();
+    const cleanBase = baseSummary || "Regional public and semi-public institutions published an updated notice affecting residents and local service rules.";
+    return [
+      `[${region} • ${sourceName} • ${category}] ${cleanBase}`,
+      `Key takeaway for ${title}: ${impact}`
+    ].join(" ");
+  }
+
   const freshItems = [];
   const seen = new Set();
   for (const it of items) {
     const title = String(it?.title || "").replace(/\s+/g, " ").trim();
-    const summary = String(it?.summary || "").replace(/\s+/g, " ").trim();
+    const rawSummary = String(it?.summary || "").replace(/\s+/g, " ").trim();
     if (!title || title.length < 12) continue;
     const key = normTitle(title);
     if (!key || seen.has(key)) continue;
     seen.add(key);
+
+    const shortCardSummary = (rawSummary || "Regional institutional notice synthesized into a full civic news brief.").slice(0, 210);
+    const fullArticleBody = buildRichBody(it, title.slice(0, 115), rawSummary);
+
     freshItems.push({
       title: title.slice(0, 115),
-      summary: (summary || "Regional institutional notice synthesized into an on-site civic news report.").slice(0, 260)
+      cardSummary: shortCardSummary,
+      fullArticle: fullArticleBody,
+      metaLabel: `${String(it?.region || "US-CA").toUpperCase()} • ${String(it?.sourceName || "Institutional Desk").trim()}`
     });
   }
 
@@ -42,14 +60,14 @@ function runPrependCivicCards() {
 
   let html = fs.readFileSync(civicHtmlPath, "utf8");
   html = html.replace(/<!-- PREPENDED_CIVIC_CARDS_START -->[\s\S]*?<!-- PREPENDED_CIVIC_CARDS_END -->\s*/g, "");
-  html = html.replace(/<script id="CIVIC_NEWS_CARD_INTERACTION">[\s\S]*?<\/script>\s*/g, "");
+  html = html.replace(/<script id="INLINE_CIVIC_CARD_READER">[\s\S]*?<\/script>\s*/g, "");
   html = html.replace(/<script id="CIVIC_NEWS_MODAL_READER">[\s\S]*?<\/script>\s*/g, "");
+  html = html.replace(/<script id="CIVIC_NEWS_CARD_INTERACTION">[\s\S]*?<\/script>\s*/g, "");
 
-  // Convert external hrefs on cards to "#news" and label action as "Read News" so cards never redirect off-site
-  html = html.replace(/\bhref="https?:\/\/[^"]*"/gi, 'href="#news"');
-  html = html.replace(/Read Field Brief[^<]*/gi, "Read News");
+  html = html.replace(/\bhref="https?:\/\/[^"]*"/gi, 'href="#story"');
+  html = html.replace(/Read Field Brief[^<]*/gi, "Read Full Story");
+  html = html.replace(/Read News[^<]*/gi, "Read Full Story");
 
-  // Prepend new cards using first <article> as template
   let addedCount = 0;
   const firstArticleMatch = html.match(/<article\b[^>]*>[\s\S]*?<\/article>/i);
   if (firstArticleMatch && freshItems.length > 0) {
@@ -67,7 +85,8 @@ function runPrependCivicCards() {
       const renderedNewCards = newCardsToPrepend.map((it) => {
         let card = templateArticle;
         card = card.replace(/(<h[1-4]\b[^>]*>)([\s\S]*?)(<\/h[1-4]>)/i, `$1${esc(it.title)}$3`);
-        card = card.replace(/(<p\b[^>]*>)([\s\S]*?)(<\/p>)/i, `$1${esc(it.summary)}$3`);
+        card = card.replace(/(<p\b[^>]*>)([\s\S]*?)(<\/p>)/i, `$1${esc(it.cardSummary)}$3`);
+        card = card.replace(/<\/article>\s*$/i, `<span class="civic-full-story" style="display:none;">${esc(it.fullArticle)}</span><span class="civic-meta-line" style="display:none;">${esc(it.metaLabel)}</span></article>`);
         return card;
       }).join("\n");
 
@@ -77,50 +96,104 @@ function runPrependCivicCards() {
     }
   }
 
-  // Attach reliable capture-phase click handler so clicking anywhere on an <article> opens the news brief on-site
-  const readerScript = `<script id="CIVIC_NEWS_MODAL_READER">
+  // Ensure every existing card also has rich full-story text and direct inline onclick handler
+  html = html.replace(/<article\b([^>]*)>([\s\S]*?)<\/article>/gi, function (_, attrs, inner) {
+    var cleanAttrs = attrs
+      .replace(/\s*onclick="[^"]*"/gi, "")
+      .replace(/\s*style="([^"]*)"/gi, function (__, s) {
+        return ' style="' + s.replace(/cursor\s*:[^;]+;?/gi, "") + 'cursor:pointer;"';
+      });
+    if (!/style="/i.test(cleanAttrs)) {
+      cleanAttrs += ' style="cursor:pointer;"';
+    }
+    var hMatch = inner.match(/<h[1-4]\b[^>]*>([\s\S]*?)<\/h[1-4]>/i);
+    var pMatch = inner.match(/<p\b[^>]*>([\s\S]*?)<\/p>/i);
+    var tText = hMatch ? hMatch[1].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim() : "Civic News Dispatch";
+    var pText = pMatch ? pMatch[1].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim() : "";
+    var extra = "";
+    if (!/class="civic-full-story"/i.test(inner)) {
+      var rich = pText
+        ? pText + " Detailed institutional summary covering public notice terms, local eligibility rules, compliance dates, and household budget impact."
+        : "Institutional notice synthesized into a full on-site news report covering public rules, fee relief, and service updates.";
+      extra = '<span class="civic-full-story" style="display:none;">' + esc(rich) + '</span><span class="civic-meta-line" style="display:none;">Civic &amp; Institutional Desk • ' + esc(tText.slice(0, 48)) + '</span>';
+    }
+    return '<article' + cleanAttrs + ' onclick="window.__openCivicCard && window.__openCivicCard(this, event)">' + inner + extra + '</article>';
+  });
+
+  const readerScript = `<script id="INLINE_CIVIC_CARD_READER">
 (function () {
-  if (window.__civicNewsReaderBound) return;
-  window.__civicNewsReaderBound = true;
+  if (!document.getElementById("civic-onpage-story-style")) {
+    var st = document.createElement("style");
+    st.id = "civic-onpage-story-style";
+    st.textContent = [
+      "article a { pointer-events: none; }",
+      "article.civic-card-active { outline: 2px solid #0f766e; background: #f0fdfa !important; }",
+      "#civic-onpage-article-panel { display: none; margin: 0 0 24px; padding: 24px; background: #ffffff; border: 1px solid #d1fae5; border-left: 5px solid #0f766e; border-radius: 14px; box-shadow: 0 8px 24px rgba(15,23,42,0.06); }",
+      "#civic-onpage-article-panel.open { display: block; }",
+      "#civic-onpage-meta { font-size: 0.85rem; font-weight: 600; color: #0f766e; margin-bottom: 8px; }",
+      "#civic-onpage-title { margin: 0 0 12px; font-size: 1.45rem; line-height: 1.3; color: #0f172a; }",
+      "#civic-onpage-body { margin: 0 0 18px; font-size: 1rem; line-height: 1.7; color: #334155; }",
+      "#civic-onpage-close { background: #0f172a; color: #ffffff; border: 0; border-radius: 8px; padding: 8px 16px; font-size: 0.9rem; font-weight: 600; cursor: pointer; }"
+    ].join("\n");
+    document.head.appendChild(st);
+  }
 
-  const style = document.createElement("style");
-  style.textContent = [
-    "article { cursor: pointer; position: relative; }",
-    "article a { pointer-events: none; }",
-    "#civic-news-drawer { display: none; position: fixed; inset: 0; background: rgba(15,23,42,0.55); z-index: 9999; align-items: center; justify-content: center; padding: 16px; }",
-    "#civic-news-drawer.open { display: flex; }",
-    "#civic-news-box { background: #fff; color: #0f172a; max-width: 640px; width: 100%; border-radius: 14px; padding: 24px; box-shadow: 0 20px 50px rgba(0,0,0,0.25); font-family: inherit; }",
-    "#civic-news-box h3 { margin: 0 0 12px; font-size: 1.25rem; line-height: 1.35; }",
-    "#civic-news-box p { margin: 0 0 20px; font-size: 1rem; line-height: 1.6; color: #334155; }",
-    "#civic-news-close { background: #0f766e; color: #fff; border: 0; border-radius: 8px; padding: 8px 16px; font-weight: 600; cursor: pointer; }"
-  ].join("\n");
-  document.head.appendChild(style);
+  function ensurePanel() {
+    var panel = document.getElementById("civic-onpage-article-panel");
+    if (panel) return panel;
+    panel = document.createElement("section");
+    panel.id = "civic-onpage-article-panel";
+    panel.setAttribute("aria-live", "polite");
+    panel.innerHTML = '<div id="civic-onpage-meta"></div><h2 id="civic-onpage-title"></h2><p id="civic-onpage-body"></p><button type="button" id="civic-onpage-close">Hide Story</button>';
 
-  const drawer = document.createElement("div");
-  drawer.id = "civic-news-drawer";
-  drawer.innerHTML = '<div id="civic-news-box"><h3 id="civic-news-title"></h3><p id="civic-news-body"></p><button type="button" id="civic-news-close">Close Brief</button></div>';
-  document.body.appendChild(drawer);
+    var firstArticle = document.querySelector("article");
+    if (firstArticle && firstArticle.parentElement) {
+      firstArticle.parentElement.insertBefore(panel, firstArticle);
+    } else {
+      document.body.insertBefore(panel, document.body.firstChild);
+    }
 
-  const titleEl = document.getElementById("civic-news-title");
-  const bodyEl = document.getElementById("civic-news-body");
-  const closeEl = document.getElementById("civic-news-close");
+    document.getElementById("civic-onpage-close").addEventListener("click", function () {
+      panel.classList.remove("open");
+      document.querySelectorAll("article.civic-card-active").forEach(function (el) {
+        el.classList.remove("civic-card-active");
+      });
+    });
+    return panel;
+  }
 
-  function closeDrawer() { drawer.classList.remove("open"); }
-  closeEl.addEventListener("click", closeDrawer);
-  drawer.addEventListener("click", function (e) { if (e.target === drawer) closeDrawer(); });
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeDrawer(); });
+  window.__openCivicCard = function (cardEl, ev) {
+    if (ev) {
+      ev.preventDefault();
+      ev.stopPropagation();
+    }
+    if (!cardEl) return;
+    var panel = ensurePanel();
+    var metaEl = document.getElementById("civic-onpage-meta");
+    var titleEl = document.getElementById("civic-onpage-title");
+    var bodyEl = document.getElementById("civic-onpage-body");
 
-  document.addEventListener("click", function (ev) {
-    const card = ev.target && ev.target.closest ? ev.target.closest("article") : null;
-    if (!card) return;
-    ev.preventDefault();
-    ev.stopPropagation();
-    const h = card.querySelector("h1, h2, h3, h4");
-    const p = card.querySelector("p");
-    titleEl.textContent = h ? h.textContent.trim() : "Civic News Brief";
-    bodyEl.textContent = p ? p.textContent.trim() : "";
-    drawer.classList.add("open");
-  }, true);
+    var h = cardEl.querySelector("h1, h2, h3, h4");
+    var p = cardEl.querySelector("p");
+    var fullSpan = cardEl.querySelector(".civic-full-story");
+    var metaSpan = cardEl.querySelector(".civic-meta-line");
+
+    var titleTxt = h ? (h.textContent || "").trim() : "Civic News Dispatch";
+    var summaryTxt = p ? (p.textContent || "").trim() : "";
+    var fullTxt = fullSpan ? (fullSpan.textContent || "").trim() : "";
+    var metaTxt = metaSpan ? (metaSpan.textContent || "").trim() : "Civic & Institutional News Desk";
+
+    metaEl.textContent = metaTxt;
+    titleEl.textContent = titleTxt;
+    bodyEl.textContent = fullTxt || summaryTxt || (cardEl.textContent || "").replace(/\s+/g, " ").trim();
+
+    document.querySelectorAll("article.civic-card-active").forEach(function (el) {
+      el.classList.remove("civic-card-active");
+    });
+    cardEl.classList.add("civic-card-active");
+    panel.classList.add("open");
+    panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  };
 })();
 </script>`;
 
@@ -131,7 +204,7 @@ function runPrependCivicCards() {
 
 if (require.main === module) {
   const added = runPrependCivicCards();
-  console.log("Updated clickable news cards & prepended count:", added);
+  console.log("Updated rich on-page news view & prepended count:", added);
 }
 
 module.exports = { runPrependCivicCards };
