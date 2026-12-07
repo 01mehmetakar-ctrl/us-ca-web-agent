@@ -1,6 +1,53 @@
 {
-  "lastRun": "2026-12-07T08:56:39.751Z",
+  "lastRun": "2026-12-07T09:10:04.453Z",
   "topics": [
+    {
+      "id": "us-energy-grid-ai-2026-12-04",
+      "region": "us",
+      "slug": "data-center-power-grid-debate",
+      "title": "Data Center Power Demand vs. Local Utility Costs in the U.S.",
+      "summary": "Debate over high-load AI/cloud data centers, transmission upgrades, and residential electricity...",
+      "perspectives": [
+        "Grid & ratepayer protection: Requiring dedicated generation or separate tariffs so local households do not subsidize peak loads.",
+        "Economic & grid modernization: Using large steady loads to anchor new transmission and clean baseload investments."
+      ],
+      "views": 0,
+      "clicks": 0,
+      "adRevenueUsd": 0,
+      "updatedAt": "2026-12-07T09:10:15.454Z",
+      "ctr": 0,
+      "rpmUsd": 0,
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EData%20Center%20Power%20Demand%20vs.%20Local%20Utility%20C%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "hasFallbackImage": true,
+      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EData%20Center%20Power%20Demand%20vs.%20Local%20Utility%20C%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "tags": [
+        "US policy",
+        "policy brief"
+      ]
+    },
+    {
+      "id": "us-housing-affordability",
+      "region": "us",
+      "slug": "housing-affordability-debate",
+      "title": "Is U.S. Housing Affordability a Supply or Rate Problem?",
+      "summary": "Key arguments on zoning reform, mortgage rates, institutional buyers, and local wage growth...",
+      "perspectives": [
+        "Supply side: Restrictive local zoning and permitting delays keep new inventory below household formation.",
+        "Financing & demand side: Elevated borrowing costs and investor competition lock out first-time buyers."
+      ],
+      "views": 142,
+      "clicks": 19,
+      "adRevenueUsd": 0,
+      "updatedAt": "2026-12-05T20:29:59.321Z",
+      "ctr": 13.38,
+      "rpmUsd": 0,
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EIs%20U.S.%20Housing%20Affordability%20a%20Supply%20or%20Ra%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "hasFallbackImage": true,
+      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EIs%20U.S.%20Housing%20Affordability%20a%20Supply%20or%20Ra%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "tags": [
+        "US housing affordability"
+      ]
+    },
     {
       "id": "ca-what-equity-looks-like-toronto-program-teaches-icu-staff-to-care",
       "region": "ca",
@@ -28,94 +75,9 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.827Z",
+      "updatedAt": "2026-12-07T09:10:15.454Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3E%E2%80%98What%20equity%20looks%20like%E2%80%99%3A%20Toronto%20program%20te%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
-    },
-    {
-      "id": "us-energy-grid-ai-2026-12-04",
-      "region": "us",
-      "slug": "data-center-power-grid-debate",
-      "title": "Data Center Power Demand vs. Local Utility Costs in the U.S.",
-      "summary": "Debate over high-load AI/cloud data centers, transmission upgrades, and residential electricity...",
-      "perspectives": [
-        "Grid & ratepayer protection: Requiring dedicated generation or separate tariffs so local households do not subsidize peak loads.",
-        "Economic & grid modernization: Using large steady loads to anchor new transmission and clean baseload investments."
-      ],
-      "views": 0,
-      "clicks": 0,
-      "adRevenueUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.827Z",
-      "ctr": 0,
-      "rpmUsd": 0,
-      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EData%20Center%20Power%20Demand%20vs.%20Local%20Utility%20C%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "hasFallbackImage": true,
-      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EData%20Center%20Power%20Demand%20vs.%20Local%20Utility%20C%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "tags": [
-        "US policy",
-        "policy brief"
-      ]
-    },
-    {
-      "id": "us-us-chips-bill-draws-backlash",
-      "region": "us",
-      "slug": "us-chips-bill-draws-backlash",
-      "title": "US chips bill draws backlash",
-      "summary": "US chips bill draws backlash. Reporting from US X/Twitter Debate Wire examines concrete...",
-      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EUS%20chips%20bill%20draws%20backlash%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "perspectives": [
-        "Core brief: <a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EQ2RGdDZoMDdoellKNUloa1JSWGVSVk83R1JKdVFDc0ZtSmtia0VMSVZyNFlXSW9vQ1FUck9UMURYVXhZVHFLMk93OVVFVFkyNzA4d1J4dHQ?oc=5\" target=\"_blank\">US chips bill draws backlash</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ch",
-        "Public discussion around \"US chips bill draws backlash\" focuses on how U.S. federal, state, and local actors frame the issue and what immediate effects are being debated.",
-        "Follow-up focus for \"US chips bill draws backlash\": official announcements, implementation details, and direct impacts on affected U.S. residents and sectors."
-      ],
-      "tags": [
-        "US public debate",
-        "X/Twitter discussion trends",
-        "chips",
-        "bill",
-        "draws",
-        "backlash"
-      ],
-      "sourceName": "US X/Twitter Debate Wire",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EQ2RGdDZoMDdoellKNUloa1JSWGVSVk83R1JKdVFDc0ZtSmtia0VMSVZyNFlXSW9vQ1FUck9UMURYVXhZVHFLMk93OVVFVFkyNzA4d1J4dHQ?oc=5",
-      "views": 0,
-      "clicks": 0,
-      "adRevenueUsd": 0,
-      "ctr": 0,
-      "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.827Z",
-      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EUS%20chips%20bill%20draws%20backlash%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "hasFallbackImage": true
-    },
-    {
-      "id": "us-i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe",
-      "region": "us",
-      "slug": "i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe",
-      "title": "'I am certainly not a hero.' Luigi Mangione pens apology",
-      "summary": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted...",
-      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1501x1000+0+0/resize/1501x1000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff6%2F26%2F2c3ec260469890d54df65771e9d1%2Fap25342542479378.jpg",
-      "perspectives": [
-        "Core brief: In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
-        "Reporting on \"'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing\" examines concrete developments, institutional decisions, and practical consequences across U.S. federal, state, and local jurisdictions.",
-        "Follow-up focus for \"'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing\": official announcements, implementation details, and direct impacts on affected U.S. residents and sectors."
-      ],
-      "tags": [
-        "US public debate",
-        "policy & agenda analysis",
-        "certainly",
-        "hero",
-        "luigi",
-        "mangione"
-      ],
-      "sourceName": "NPR Politics",
-      "sourceUrl": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
-      "views": 0,
-      "clicks": 0,
-      "adRevenueUsd": 0,
-      "ctr": 0,
-      "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.827Z",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1501x1000+0+0/resize/1501x1000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff6%2F26%2F2c3ec260469890d54df65771e9d1%2Fap25342542479378.jpg"
     },
     {
       "id": "ca-liberal-government-will-defend-bill-c-39-in-court-if-necessary-s",
@@ -145,9 +107,101 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.827Z",
+      "updatedAt": "2026-12-07T09:10:15.454Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ELiberal%20government%20will%20defend%20Bill%20C-39%20in%20%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
+    },
+    {
+      "id": "us-us-chips-bill-draws-backlash",
+      "region": "us",
+      "slug": "us-chips-bill-draws-backlash",
+      "title": "US chips bill draws backlash",
+      "summary": "US chips bill draws backlash. Reporting from US X/Twitter Debate Wire examines concrete...",
+      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EUS%20chips%20bill%20draws%20backlash%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "perspectives": [
+        "Core brief: <a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EQ2RGdDZoMDdoellKNUloa1JSWGVSVk83R1JKdVFDc0ZtSmtia0VMSVZyNFlXSW9vQ1FUck9UMURYVXhZVHFLMk93OVVFVFkyNzA4d1J4dHQ?oc=5\" target=\"_blank\">US chips bill draws backlash</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ch",
+        "Public discussion around \"US chips bill draws backlash\" focuses on how U.S. federal, state, and local actors frame the issue and what immediate effects are being debated.",
+        "Follow-up focus for \"US chips bill draws backlash\": official announcements, implementation details, and direct impacts on affected U.S. residents and sectors."
+      ],
+      "tags": [
+        "US public debate",
+        "X/Twitter discussion trends",
+        "chips",
+        "bill",
+        "draws",
+        "backlash"
+      ],
+      "sourceName": "US X/Twitter Debate Wire",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EQ2RGdDZoMDdoellKNUloa1JSWGVSVk83R1JKdVFDc0ZtSmtia0VMSVZyNFlXSW9vQ1FUck9UMURYVXhZVHFLMk93OVVFVFkyNzA4d1J4dHQ?oc=5",
+      "views": 0,
+      "clicks": 0,
+      "adRevenueUsd": 0,
+      "ctr": 0,
+      "rpmUsd": 0,
+      "updatedAt": "2026-12-07T09:10:15.454Z",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EUS%20chips%20bill%20draws%20backlash%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "hasFallbackImage": true
+    },
+    {
+      "id": "ca-student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic",
+      "region": "ca",
+      "slug": "student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic",
+      "title": "Student on the hook for $10K after challenging bad grade on ethics exam in court",
+      "summary": "A law certificate student's quest to turn a failing grade into a top mark took her all the way...",
+      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EStudent%20on%20the%20hook%20for%20%2410K%20after%20challengi%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "perspectives": [
+        "Core brief: A law certificate student's quest to turn a failing grade into a top mark took her all the way to court, where a three-judge panel dismissed her appeal and ordered her to cover $10,000 of the university's legal fees.",
+        "Reporting on \"Student on the hook for $10K after challenging bad grade on ethics exam in court\" examines concrete developments, institutional decisions, and practical consequences across Canadian federal, provincial, and municipal jurisdictions.",
+        "Reported specifics: Key figures/dates mentioned: $10K, $10,000."
+      ],
+      "tags": [
+        "Canada public debate",
+        "policy & agenda analysis",
+        "student",
+        "hook",
+        "challenging",
+        "grade"
+      ],
+      "sourceName": "CBC Top Stories",
+      "sourceUrl": "https://www.cbc.ca/news/canada/ottawa/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethics-exam-in-court-9.7447188?cmp=rss",
+      "views": 0,
+      "clicks": 0,
+      "adRevenueUsd": 0,
+      "ctr": 0,
+      "rpmUsd": 0,
+      "updatedAt": "2026-12-07T09:10:15.454Z",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EStudent%20on%20the%20hook%20for%20%2410K%20after%20challengi%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "hasFallbackImage": true
+    },
+    {
+      "id": "us-i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe",
+      "region": "us",
+      "slug": "i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe",
+      "title": "'I am certainly not a hero.' Luigi Mangione pens apology",
+      "summary": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted...",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1501x1000+0+0/resize/1501x1000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff6%2F26%2F2c3ec260469890d54df65771e9d1%2Fap25342542479378.jpg",
+      "perspectives": [
+        "Core brief: In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
+        "Reporting on \"'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing\" examines concrete developments, institutional decisions, and practical consequences across U.S. federal, state, and local jurisdictions.",
+        "Follow-up focus for \"'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing\": official announcements, implementation details, and direct impacts on affected U.S. residents and sectors."
+      ],
+      "tags": [
+        "US public debate",
+        "policy & agenda analysis",
+        "certainly",
+        "hero",
+        "luigi",
+        "mangione"
+      ],
+      "sourceName": "NPR Politics",
+      "sourceUrl": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+      "views": 0,
+      "clicks": 0,
+      "adRevenueUsd": 0,
+      "ctr": 0,
+      "rpmUsd": 0,
+      "updatedAt": "2026-12-07T09:10:15.454Z",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1501x1000+0+0/resize/1501x1000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff6%2F26%2F2c3ec260469890d54df65771e9d1%2Fap25342542479378.jpg"
     },
     {
       "id": "us-supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter",
@@ -177,31 +231,161 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.827Z",
+      "updatedAt": "2026-12-07T09:10:15.454Z",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4200x2472+0+0/resize/4200x2472!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F28%2F1f6a8b4644538917845b9c4a475b%2Fgettyimages-2298257785.jpg"
     },
     {
-      "id": "us-housing-affordability",
-      "region": "us",
-      "slug": "housing-affordability-debate",
-      "title": "Is U.S. Housing Affordability a Supply or Rate Problem?",
-      "summary": "Key arguments on zoning reform, mortgage rates, institutional buyers, and local wage growth...",
+      "id": "ca-voters-head-to-polls-monday-for-federal-byelections-in-ontario-q",
+      "region": "ca",
+      "slug": "voters-head-to-polls-monday-for-federal-byelections-in-ontario-q",
+      "title": "Voters head to polls Monday for federal byelections in Ontario, Quebec, Saskatchewan",
+      "summary": "Voters in six ridings in Ontario, Quebec and Saskatchewan are heading to the polls to choose new...",
+      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EVoters%20head%20to%20polls%20Monday%20for%20federal%20byel%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "perspectives": [
-        "Supply side: Restrictive local zoning and permitting delays keep new inventory below household formation.",
-        "Financing & demand side: Elevated borrowing costs and investor competition lock out first-time buyers."
+        "Core brief: Voters in six ridings in Ontario, Quebec and Saskatchewan are heading to the polls to choose new MPs — byelections that could show how broad Prime Minister Mark Carney's electoral appeal is and test Conservative Leader Pierre Poilievre's political future.",
+        "Reporting on \"Voters head to polls Monday for federal byelections in Ontario, Quebec, Saskatchewan\" examines concrete developments, institutional decisions, and practical consequences across Canadian federal, provincial, and municipal jurisdictions.",
+        "Reported specifics: Named actors/jurisdictions: Ontario, Quebec."
       ],
-      "views": 142,
-      "clicks": 19,
-      "adRevenueUsd": 0,
-      "updatedAt": "2026-12-05T20:29:59.321Z",
-      "ctr": 13.38,
-      "rpmUsd": 0,
-      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EIs%20U.S.%20Housing%20Affordability%20a%20Supply%20or%20Ra%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "hasFallbackImage": true,
-      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EIs%20U.S.%20Housing%20Affordability%20a%20Supply%20or%20Ra%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "tags": [
-        "US housing affordability"
-      ]
+        "Canada public debate",
+        "policy & agenda analysis",
+        "voters",
+        "head",
+        "polls",
+        "monday"
+      ],
+      "sourceName": "CBC Politics",
+      "sourceUrl": "https://www.cbc.ca/news/politics/byelections-quebec-saskatchewan-ontario-9.7450269?cmp=rss",
+      "views": 0,
+      "clicks": 0,
+      "adRevenueUsd": 0,
+      "ctr": 0,
+      "rpmUsd": 0,
+      "updatedAt": "2026-12-07T09:10:15.454Z",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EVoters%20head%20to%20polls%20Monday%20for%20federal%20byel%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "hasFallbackImage": true
+    },
+    {
+      "id": "us-senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree",
+      "region": "us",
+      "slug": "senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree",
+      "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
+      "summary": "Schumer told The New York Times it was \"time to pass the torch\" to the next generation.",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6888x4592+0+0/resize/6888x4592!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2Ff7%2F23e6f1494600b62e8bd886b9684a%2Fap26335610087982.jpg",
+      "perspectives": [
+        "Core brief: Schumer told The New York Times it was \"time to pass the torch\" to the next generation.",
+        "Reporting on \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" examines concrete developments, institutional decisions, and practical consequences across U.S. federal, state, and local jurisdictions.",
+        "Reported specifics: Key figures/dates mentioned: 2028. Named actors/jurisdictions: Senate, New York."
+      ],
+      "tags": [
+        "US public debate",
+        "policy & agenda analysis",
+        "senate",
+        "democratic",
+        "leader",
+        "chuck"
+      ],
+      "sourceName": "NPR Politics",
+      "sourceUrl": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+      "views": 0,
+      "clicks": 0,
+      "adRevenueUsd": 0,
+      "ctr": 0,
+      "rpmUsd": 0,
+      "updatedAt": "2026-12-07T09:10:15.454Z",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6888x4592+0+0/resize/6888x4592!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2Ff7%2F23e6f1494600b62e8bd886b9684a%2Fap26335610087982.jpg"
+    },
+    {
+      "id": "us-politics-chat-huang-hearing-g20-summit-schumers-last-term",
+      "region": "us",
+      "slug": "politics-chat-huang-hearing-g20-summit-schumers-last-term",
+      "title": "Politics chat: Huang hearing, G20 summit, Schumer's last term",
+      "summary": "It's looking to be a busy final few weeks of the 119th Congress, and the next two years will be...",
+      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6065234",
+      "perspectives": [
+        "Core brief: It's looking to be a busy final few weeks of the 119th Congress, and the next two years will be the last for Sen. Chuck Schumer, D-N.Y.",
+        "Reporting on \"Politics chat: Huang hearing, G20 summit, Schumer's last term\" examines concrete developments, institutional decisions, and practical consequences across U.S. federal, state, and local jurisdictions.",
+        "Reported specifics: Named actors/jurisdictions: Congress."
+      ],
+      "tags": [
+        "US public debate",
+        "policy & agenda analysis",
+        "politics",
+        "chat",
+        "huang",
+        "hearing"
+      ],
+      "sourceName": "NPR Politics",
+      "sourceUrl": "https://www.npr.org/2026/12/06/nx-s1-6065234/politics-chat-huang-hearing-g20-summit-schumers-last-term",
+      "views": 0,
+      "clicks": 0,
+      "adRevenueUsd": 0,
+      "ctr": 0,
+      "rpmUsd": 0,
+      "updatedAt": "2026-12-07T09:10:15.454Z",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6065234"
+    },
+    {
+      "id": "us-week-in-politics-jensen-huangs-senate-hearing-sticking-points-on",
+      "region": "us",
+      "slug": "week-in-politics-jensen-huangs-senate-hearing-sticking-points-on",
+      "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points",
+      "summary": "We look at Nvidia Jensen Huang's remarkable hearing before the Senate Banking Committee as well...",
+      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6060150",
+      "perspectives": [
+        "Core brief: We look at Nvidia Jensen Huang's remarkable hearing before the Senate Banking Committee as well as the sticking points in Congress on passing an urgently needed government funding bill.",
+        "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.",
+        "Stakeholder tension across U.S. federal, state, and local contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses."
+      ],
+      "tags": [
+        "US public debate",
+        "policy & agenda analysis",
+        "week",
+        "politics",
+        "jensen",
+        "huang",
+        "US federal policy changes"
+      ],
+      "sourceName": "NPR Politics",
+      "sourceUrl": "https://www.npr.org/2026/12/05/nx-s1-6060150/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on-funding-bill",
+      "views": 0,
+      "clicks": 0,
+      "adRevenueUsd": 0,
+      "ctr": 0,
+      "rpmUsd": 0,
+      "updatedAt": "2026-12-07T09:10:15.455Z",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6060150"
+    },
+    {
+      "id": "ca-us-high-school-student-took-credit-online-for-coercing-canadian",
+      "region": "ca",
+      "slug": "us-high-school-student-took-credit-online-for-coercing-canadian",
+      "title": "U.S. high school student took credit online",
+      "summary": "A high school student charged with exploitation in the United States took credit online for...",
+      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EU.S.%20high%20school%20student%20took%20credit%20online.%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "perspectives": [
+        "Core brief: A high school student charged with exploitation in the United States took credit online for the coerced suicide of a Canadian teenager, authorities say, allegedly considering the girl's death to be his \"greatest achievement.\"",
+        "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.",
+        "Stakeholder tension across Canadian federal, provincial, and municipal contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses."
+      ],
+      "tags": [
+        "Canada public debate",
+        "policy & agenda analysis",
+        "high",
+        "school",
+        "student",
+        "took"
+      ],
+      "sourceName": "CBC Top Stories",
+      "sourceUrl": "https://www.cbc.ca/news/canada/british-columbia/the-culprit-exploitation-charges-washington-state-penelope-sokolowski-vancouver-9.7448930?cmp=rss",
+      "views": 0,
+      "clicks": 0,
+      "adRevenueUsd": 0,
+      "ctr": 0,
+      "rpmUsd": 0,
+      "updatedAt": "2026-12-07T09:10:15.455Z",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EU.S.%20high%20school%20student%20took%20credit%20online.%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "hasFallbackImage": true
     },
     {
       "id": "ca-father-of-vancouver-teen-who-died-by-suicide-speaks-out-followin",
@@ -230,8 +414,311 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.827Z",
+      "updatedAt": "2026-12-07T09:10:15.454Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EFather%20of%20Vancouver%20teen%20who%20died%20by%20suicide%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "hasFallbackImage": true
+    },
+    {
+      "id": "us-what-you-need-to-know-about-new-white-house-press-secretary-mike",
+      "region": "us",
+      "slug": "what-you-need-to-know-about-new-white-house-press-secretary-mike",
+      "title": "What you need to know about new White House press secretary Mike Waltz",
+      "summary": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since...",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7279x4853+0+0/resize/7279x4853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe1%2F3f%2Ff20130ce4744bafe07642e4ef8ac%2Fap26339322517276.jpg",
+      "perspectives": [
+        "Core brief: President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal.",
+        "Reporting on \"What you need to know about new White House press secretary Mike Waltz\" examines concrete developments, institutional decisions, and practical consequences across U.S. federal, state, and local jurisdictions.",
+        "Reported specifics: Named actors/jurisdictions: House."
+      ],
+      "tags": [
+        "US public debate",
+        "policy & agenda analysis",
+        "need",
+        "know",
+        "about",
+        "white"
+      ],
+      "sourceName": "NPR Politics",
+      "sourceUrl": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+      "views": 0,
+      "clicks": 0,
+      "adRevenueUsd": 0,
+      "ctr": 0,
+      "rpmUsd": 0,
+      "updatedAt": "2026-12-07T09:10:15.454Z",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7279x4853+0+0/resize/7279x4853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe1%2F3f%2Ff20130ce4744bafe07642e4ef8ac%2Fap26339322517276.jpg"
+    },
+    {
+      "id": "us-trump-renames-2-california-landmarks-in-honor-of-john-wayne-afte",
+      "region": "us",
+      "slug": "trump-renames-2-california-landmarks-in-honor-of-john-wayne-afte",
+      "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+      "summary": "President Trump called the decision to remove the movie's star name from the Orange County...",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3400x1727+0+0/resize/3400x1727!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F60%2F9d%2F36c9e8db44af8ae4dc9e9f61841a%2Fgettyimages-1033401748.jpg",
+      "perspectives": [
+        "Core brief: President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\"",
+        "Reporting on \"Trump renames 2 California landmarks in honor of John Wayne after airport name change\" examines concrete developments, institutional decisions, and practical consequences across U.S. federal, state, and local jurisdictions.",
+        "Reported specifics: Named actors/jurisdictions: California."
+      ],
+      "tags": [
+        "US public debate",
+        "policy & agenda analysis",
+        "trump",
+        "renames",
+        "california",
+        "landmarks"
+      ],
+      "sourceName": "NPR Politics",
+      "sourceUrl": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+      "views": 0,
+      "clicks": 0,
+      "adRevenueUsd": 0,
+      "ctr": 0,
+      "rpmUsd": 0,
+      "updatedAt": "2026-12-07T09:10:15.454Z",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3400x1727+0+0/resize/3400x1727!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F60%2F9d%2F36c9e8db44af8ae4dc9e9f61841a%2Fgettyimages-1033401748.jpg"
+    },
+    {
+      "id": "ca-vancouver-island-man-who-killed-cyclist-in-hit-and-run-gets-life",
+      "region": "ca",
+      "slug": "vancouver-island-man-who-killed-cyclist-in-hit-and-run-gets-life",
+      "title": "Vancouver Island man who killed cyclist",
+      "summary": "A man from Cumberland, B.C., has been sentenced to life in prison with no chance of parole...",
+      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EVancouver%20Island%20man%20who%20killed%20cyclist...%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "perspectives": [
+        "Core brief: A man from Cumberland, B.C., has been sentenced to life in prison with no chance of parole for 13 years for his role in the hit-and-run death of a cyclist on the side of a highway near the Vancouver Island village in February 2024.",
+        "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.",
+        "Stakeholder tension across Canadian federal, provincial, and municipal contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses."
+      ],
+      "tags": [
+        "Canada public debate",
+        "policy & agenda analysis",
+        "vancouver",
+        "island",
+        "killed",
+        "cyclist"
+      ],
+      "sourceName": "CBC Top Stories",
+      "sourceUrl": "https://www.cbc.ca/news/canada/british-columbia/steven-squires-sentencing-rod-kelly-9.7448673?cmp=rss",
+      "views": 0,
+      "clicks": 0,
+      "adRevenueUsd": 0,
+      "ctr": 0,
+      "rpmUsd": 0,
+      "updatedAt": "2026-12-07T09:10:15.455Z",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EVancouver%20Island%20man%20who%20killed%20cyclist...%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "hasFallbackImage": true
+    },
+    {
+      "id": "us-video-mna-holds-english-debate-on-2026-us-midterm-elections",
+      "region": "us",
+      "slug": "video-mna-holds-english-debate-on-2026-us-midterm-elections",
+      "title": "VIDEO: MNA holds English debate on 2026 US Midterm Elections",
+      "summary": "VIDEO: MNA holds English debate on 2026 US Midterm Elections continues to draw scrutiny across...",
+      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EVIDEO%3A%20MNA%20holds%20English%20debate%20on%202026%20US%20M%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "perspectives": [
+        "Core brief: <a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNMWYwNk9wQXZ6Nk1iWlRNVG53RUdaVDYtNTNpR1JnODM1QnRYdDVHWm1ELVQ0c1VLbTdBdk1weFYxMURubWdzWkJ4aWN0MkZmQndiTWNMQmU0emFRNHlsM1ZLNWtVdkxrS1lUekVtMUdpMzQ5TkNFUjNvVlZ4NnVHRkdjZlo5Z3pLZFZpSjItNEFiZDQ3TUZmNlZxZw",
+        "Social & X/Twitter discourse angle: Online commentators and policy voices are actively contesting framing, accountability, and real-world impact.",
+        "Stakeholder tension across U.S. federal, state, and local contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses."
+      ],
+      "tags": [
+        "US public debate",
+        "X/Twitter discussion trends",
+        "video",
+        "holds",
+        "english",
+        "2026"
+      ],
+      "sourceName": "US X/Twitter Debate Wire",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMWYwNk9wQXZ6Nk1iWlRNVG53RUdaVDYtNTNpR1JnODM1QnRYdDVHWm1ELVQ0c1VLbTdBdk1weFYxMURubWdzWkJ4aWN0MkZmQndiTWNMQmU0emFRNHlsM1ZLNWtVdkxrS1lUekVtMUdpMzQ5TkNFUjNvVlZ4NnVHRkdjZlo5Z3pLZFZpSjItNEFiZDQ3TUZmNlZxZw?oc=5",
+      "views": 0,
+      "clicks": 0,
+      "adRevenueUsd": 0,
+      "ctr": 0,
+      "rpmUsd": 0,
+      "updatedAt": "2026-12-07T09:10:15.455Z",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EVIDEO%3A%20MNA%20holds%20English%20debate%20on%202026%20US%20M%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "hasFallbackImage": true
+    },
+    {
+      "id": "ca-allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o",
+      "region": "ca",
+      "slug": "allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o",
+      "title": "Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety,",
+      "summary": "The U.S. Federal Communications Commission recently cleared the path for SpaceX to put up one...",
+      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EAllowing%20SpaceX%20to%20put%201%20million%20satellites%20%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "perspectives": [
+        "Core brief: The U.S. Federal Communications Commission recently cleared the path for SpaceX to put up one million satellite data centres in orbit, in addition to its roughly 10,000 already around Earth. Many experts say this isn't feasible. Not only will it threaten profe",
+        "Reporting on \"Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety, experts say\" examines concrete developments, institutional decisions, and practical consequences across Canadian federal, provincial, and municipal jurisdictions.",
+        "Follow-up focus for \"Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety, experts say\": official announcements, implementation details, and direct impacts on affected Canadian residents and sectors."
+      ],
+      "tags": [
+        "Canada public debate",
+        "policy & agenda analysis",
+        "allowing",
+        "spacex",
+        "million",
+        "satellites"
+      ],
+      "sourceName": "CBC Top Stories",
+      "sourceUrl": "https://www.cbc.ca/news/science/spacex-million-satellites-data-centres-9.7446629?cmp=rss",
+      "views": 0,
+      "clicks": 0,
+      "adRevenueUsd": 0,
+      "ctr": 0,
+      "rpmUsd": 0,
+      "updatedAt": "2026-12-07T09:10:15.454Z",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EAllowing%20SpaceX%20to%20put%201%20million%20satellites%20%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "hasFallbackImage": true
+    },
+    {
+      "id": "us-fbi-interviews-former-usaid-officials-about-documents-newly-post",
+      "region": "us",
+      "slug": "fbi-interviews-former-usaid-officials-about-documents-newly-post",
+      "title": "FBI interviews former USAID officials about documents",
+      "summary": "The United States Agency for International Development website had been frozen since Trump...",
+      "perspectives": [
+        "Core brief: The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited.",
+        "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.",
+        "Stakeholder tension across U.S. federal, state, and local contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses."
+      ],
+      "tags": [
+        "US public debate",
+        "policy & agenda analysis",
+        "interviews",
+        "former",
+        "usaid",
+        "officials"
+      ],
+      "sourceName": "NPR Politics",
+      "sourceUrl": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+      "views": 0,
+      "clicks": 0,
+      "adRevenueUsd": 0,
+      "ctr": 0,
+      "rpmUsd": 0,
+      "updatedAt": "2026-12-07T09:10:15.455Z",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+200/resize/3000x1688!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F95%2Fce%2Fec0dee0b4354ac832502bb0fb1f0%2Fgettyimages-1359725650.jpg",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+200/resize/3000x1688!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F95%2Fce%2Fec0dee0b4354ac832502bb0fb1f0%2Fgettyimages-1359725650.jpg"
+    },
+    {
+      "id": "us-senators-subpoena-nvidias-board-and-the-gulf-war-could-expand-af",
+      "region": "us",
+      "slug": "senators-subpoena-nvidias-board-and-the-gulf-war-could-expand-af",
+      "title": "Senators subpoena Nvidia's board. And, the Gulf war could",
+      "summary": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up...",
+      "perspectives": [
+        "Core context: Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
+        "Policy & economic lens: Stakeholders are weighing fiscal trade-offs, regulatory scope, and household cost impacts across U.S. federal and state jurisdictions.",
+        "Public debate angle: Supporters emphasize timely intervention and institutional accountability, while critics question implementation costs and unintended market effects."
+      ],
+      "sourceName": "NPR Politics",
+      "sourceUrl": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+      "views": 0,
+      "clicks": 0,
+      "adRevenueUsd": 0,
+      "updatedAt": "2026-12-07T09:10:15.455Z",
+      "ctr": 0,
+      "rpmUsd": 0,
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ESenators%20subpoena%20Nvidias%20board.%20And%2C%20the%20Gu%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "hasFallbackImage": true,
+      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ESenators%20subpoena%20Nvidias%20board.%20And%2C%20the%20Gu%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "tags": [
+        "US policy",
+        "policy brief"
+      ]
+    },
+    {
+      "id": "ca-all-signs-point-to-bank-of-canada-raising-interest-rates-this-we",
+      "region": "ca",
+      "slug": "all-signs-point-to-bank-of-canada-raising-interest-rates-this-we",
+      "title": "All signs point to Bank of Canada raising interest rates this week",
+      "summary": "All signs point to Bank of Canada raising interest rates this week — CBC Top Stories (Canada).",
+      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EAll%20signs%20point%20to%20Bank%20of%20Canada%20raising%20in%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "perspectives": [
+        "Core brief: All signs point to Bank of Canada raising interest rates this week — CBC Top Stories (Canada).",
+        "Reporting on \"All signs point to Bank of Canada raising interest rates this week\" examines concrete developments, institutional decisions, and practical consequences across Canadian federal, provincial, and municipal jurisdictions.",
+        "Reported specifics: Named actors/jurisdictions: Bank of Canada."
+      ],
+      "tags": [
+        "Canada public debate",
+        "policy & agenda analysis",
+        "signs",
+        "point",
+        "bank",
+        "raising"
+      ],
+      "sourceName": "CBC Top Stories",
+      "sourceUrl": "https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058?cmp=rss",
+      "views": 0,
+      "clicks": 0,
+      "adRevenueUsd": 0,
+      "ctr": 0,
+      "rpmUsd": 0,
+      "updatedAt": "2026-12-07T09:10:15.454Z",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EAll%20signs%20point%20to%20Bank%20of%20Canada%20raising%20in%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "hasFallbackImage": true
+    },
+    {
+      "id": "ca-cellphone-retailers-fail-university-researchers-secret-shopper-t",
+      "region": "ca",
+      "slug": "cellphone-retailers-fail-university-researchers-secret-shopper-t",
+      "title": "Cellphone retailers fail university researchers' secret shopper test — again",
+      "summary": "Cellphone retailers fail university researchers' secret shopper test — again — CBC Top Stories...",
+      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECellphone%20retailers%20fail%20university%20research%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "perspectives": [
+        "Core brief: Cellphone retailers fail university researchers' secret shopper test — again — CBC Top Stories (Canada).",
+        "Reporting on \"Cellphone retailers fail university researchers' secret shopper test — again\" examines concrete developments, institutional decisions, and practical consequences across Canadian federal, provincial, and municipal jurisdictions.",
+        "Follow-up focus for \"Cellphone retailers fail university researchers' secret shopper test — again\": official announcements, implementation details, and direct impacts on affected Canadian residents and sectors."
+      ],
+      "tags": [
+        "Canada public debate",
+        "policy & agenda analysis",
+        "cellphone",
+        "retailers",
+        "fail",
+        "university"
+      ],
+      "sourceName": "CBC Top Stories",
+      "sourceUrl": "https://www.cbc.ca/news/gopublic/cellphone-contract-details-fees-9.7447190?cmp=rss",
+      "views": 0,
+      "clicks": 0,
+      "adRevenueUsd": 0,
+      "ctr": 0,
+      "rpmUsd": 0,
+      "updatedAt": "2026-12-07T09:10:15.454Z",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECellphone%20retailers%20fail%20university%20research%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "hasFallbackImage": true
+    },
+    {
+      "id": "us-centcom-disabled-a-commercial-tanker-in-the-gulf-of-oman-dec-6-a",
+      "region": "us",
+      "slug": "centcom-disabled-a-commercial-tanker-in-the-gulf-of-oman-dec-6-a",
+      "title": "CENTCOM disabled a commercial tanker in the Gulf of Oman, Dec. 6, after the ship’s crew...",
+      "summary": "CENTCOM disabled a commercial tanker in the Gulf of Oman, Dec. 6, after the ship’s crew... Reporting from US Viral & X Policy Threads examines concrete developments and regulatory impacts tied to US public debate and X/Twitter discussion trends.",
+      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECENTCOM%20disabled%20a%20commercial%20tanker%20in%20the%20%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "perspectives": [
+        "Core brief: <a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDdVJjSXBwUzl2OWhmN19xMUhPRTNnd0R2NDhwWEphdDhqNU9WMFo5WE9GMml3Z2NubjJxazRzb3VLLUtpQTAwRUJycU13aVhqVEpuQzdYemhiVzkw?oc=5\" target=\"_blank\">CENTCOM disabled a commercial tanker in the Gulf of Oman, Dec.",
+        "Public discussion around \"CENTCOM disabled a commercial tanker in the Gulf of Oman, Dec. 6, after the ship’s crew repeatedly disregarded directions from U.S. forces while trying to violate the naval blockade against Iran. A U.S. military aircraft disabled Angola-flagged M/T Fogas with\" focuses on how U.S. federal, state, and local actors frame the issue and what immediate effects are being debated.",
+        "Follow-up focus for \"CENTCOM disabled a commercial tanker in the Gulf of Oman, Dec. 6, after the ship’s crew repeatedly disregarded directions from U.S. forces while trying to violate the naval blockade against Iran. A U.S. military aircraft disabled Angola-flagged M/T Fogas with\": official announcements, implementation details, and direct impacts on affected U.S. residents and sectors."
+      ],
+      "tags": [
+        "US public debate",
+        "X/Twitter discussion trends",
+        "centcom",
+        "disabled",
+        "commercial",
+        "tanker"
+      ],
+      "sourceName": "US Viral & X Policy Threads",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDdVJjSXBwUzl2OWhmN19xMUhPRTNnd0R2NDhwWEphdDhqNU9WMFo5WE9GMml3Z2NubjJxazRzb3VLLUtpQTAwRUJycU13aVhqVEpuQzdYemhiVzkw?oc=5",
+      "views": 0,
+      "clicks": 0,
+      "adRevenueUsd": 0,
+      "ctr": 0,
+      "rpmUsd": 0,
+      "updatedAt": "2026-12-07T09:10:15.454Z",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECENTCOM%20disabled%20a%20commercial%20tanker%20in%20the%20%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
     {
@@ -261,7 +748,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.454Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EPM%20Carney%20will%20not%20attend%20Montreal%20ceremony%20%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
@@ -292,7 +779,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.454Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EChild%20dies%20after%20being%20shot%20by%20another%20child%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
@@ -323,7 +810,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.454Z",
       "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6067262"
     },
     {
@@ -353,7 +840,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.454Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EInterac%20says%20AI-assisted%20data%20security%20incid%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
@@ -384,7 +871,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.454Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EDozens%20gather%20in%20Montreal%20to%20commemorate%2037t%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
@@ -415,7 +902,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.454Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EShe%20was%20in%20the%20building%20during%20the%20Polytechn%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
@@ -446,69 +933,9 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.454Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanadian%20Armed%20Forces%20heading%20to%20Rankin%20Inle%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
-    },
-    {
-      "id": "us-politics-chat-huang-hearing-g20-summit-schumers-last-term",
-      "region": "us",
-      "slug": "politics-chat-huang-hearing-g20-summit-schumers-last-term",
-      "title": "Politics chat: Huang hearing, G20 summit, Schumer's last term",
-      "summary": "It's looking to be a busy final few weeks of the 119th Congress, and the next two years will be...",
-      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6065234",
-      "perspectives": [
-        "Core brief: It's looking to be a busy final few weeks of the 119th Congress, and the next two years will be the last for Sen. Chuck Schumer, D-N.Y.",
-        "Reporting on \"Politics chat: Huang hearing, G20 summit, Schumer's last term\" examines concrete developments, institutional decisions, and practical consequences across U.S. federal, state, and local jurisdictions.",
-        "Reported specifics: Named actors/jurisdictions: Congress."
-      ],
-      "tags": [
-        "US public debate",
-        "policy & agenda analysis",
-        "politics",
-        "chat",
-        "huang",
-        "hearing"
-      ],
-      "sourceName": "NPR Politics",
-      "sourceUrl": "https://www.npr.org/2026/12/06/nx-s1-6065234/politics-chat-huang-hearing-g20-summit-schumers-last-term",
-      "views": 0,
-      "clicks": 0,
-      "adRevenueUsd": 0,
-      "ctr": 0,
-      "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6065234"
-    },
-    {
-      "id": "us-senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree",
-      "region": "us",
-      "slug": "senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree",
-      "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
-      "summary": "Schumer told The New York Times it was \"time to pass the torch\" to the next generation.",
-      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6888x4592+0+0/resize/6888x4592!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2Ff7%2F23e6f1494600b62e8bd886b9684a%2Fap26335610087982.jpg",
-      "perspectives": [
-        "Core brief: Schumer told The New York Times it was \"time to pass the torch\" to the next generation.",
-        "Reporting on \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" examines concrete developments, institutional decisions, and practical consequences across U.S. federal, state, and local jurisdictions.",
-        "Reported specifics: Key figures/dates mentioned: 2028. Named actors/jurisdictions: Senate, New York."
-      ],
-      "tags": [
-        "US public debate",
-        "policy & agenda analysis",
-        "senate",
-        "democratic",
-        "leader",
-        "chuck"
-      ],
-      "sourceName": "NPR Politics",
-      "sourceUrl": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
-      "views": 0,
-      "clicks": 0,
-      "adRevenueUsd": 0,
-      "ctr": 0,
-      "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6888x4592+0+0/resize/6888x4592!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2Ff7%2F23e6f1494600b62e8bd886b9684a%2Fap26335610087982.jpg"
     },
     {
       "id": "ca-quebec-voters-head-to-the-polls-in-3-federal-byelections-monday",
@@ -537,7 +964,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.454Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EQuebec%20voters%20head%20to%20the%20polls%20in%203%20federal%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
@@ -568,100 +995,9 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.454Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECould%20tear%20gas%20be%20harming%20womens%20reproductiv%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
-    },
-    {
-      "id": "ca-allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o",
-      "region": "ca",
-      "slug": "allowing-spacex-to-put-1-million-satellites-in-orbit-threatens-o",
-      "title": "Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety,",
-      "summary": "The U.S. Federal Communications Commission recently cleared the path for SpaceX to put up one...",
-      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EAllowing%20SpaceX%20to%20put%201%20million%20satellites%20%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "perspectives": [
-        "Core brief: The U.S. Federal Communications Commission recently cleared the path for SpaceX to put up one million satellite data centres in orbit, in addition to its roughly 10,000 already around Earth. Many experts say this isn't feasible. Not only will it threaten profe",
-        "Reporting on \"Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety, experts say\" examines concrete developments, institutional decisions, and practical consequences across Canadian federal, provincial, and municipal jurisdictions.",
-        "Follow-up focus for \"Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety, experts say\": official announcements, implementation details, and direct impacts on affected Canadian residents and sectors."
-      ],
-      "tags": [
-        "Canada public debate",
-        "policy & agenda analysis",
-        "allowing",
-        "spacex",
-        "million",
-        "satellites"
-      ],
-      "sourceName": "CBC Top Stories",
-      "sourceUrl": "https://www.cbc.ca/news/science/spacex-million-satellites-data-centres-9.7446629?cmp=rss",
-      "views": 0,
-      "clicks": 0,
-      "adRevenueUsd": 0,
-      "ctr": 0,
-      "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
-      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EAllowing%20SpaceX%20to%20put%201%20million%20satellites%20%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "hasFallbackImage": true
-    },
-    {
-      "id": "us-what-you-need-to-know-about-new-white-house-press-secretary-mike",
-      "region": "us",
-      "slug": "what-you-need-to-know-about-new-white-house-press-secretary-mike",
-      "title": "What you need to know about new White House press secretary Mike Waltz",
-      "summary": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since...",
-      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7279x4853+0+0/resize/7279x4853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe1%2F3f%2Ff20130ce4744bafe07642e4ef8ac%2Fap26339322517276.jpg",
-      "perspectives": [
-        "Core brief: President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal.",
-        "Reporting on \"What you need to know about new White House press secretary Mike Waltz\" examines concrete developments, institutional decisions, and practical consequences across U.S. federal, state, and local jurisdictions.",
-        "Reported specifics: Named actors/jurisdictions: House."
-      ],
-      "tags": [
-        "US public debate",
-        "policy & agenda analysis",
-        "need",
-        "know",
-        "about",
-        "white"
-      ],
-      "sourceName": "NPR Politics",
-      "sourceUrl": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
-      "views": 0,
-      "clicks": 0,
-      "adRevenueUsd": 0,
-      "ctr": 0,
-      "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7279x4853+0+0/resize/7279x4853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe1%2F3f%2Ff20130ce4744bafe07642e4ef8ac%2Fap26339322517276.jpg"
-    },
-    {
-      "id": "us-trump-renames-2-california-landmarks-in-honor-of-john-wayne-afte",
-      "region": "us",
-      "slug": "trump-renames-2-california-landmarks-in-honor-of-john-wayne-afte",
-      "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
-      "summary": "President Trump called the decision to remove the movie's star name from the Orange County...",
-      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3400x1727+0+0/resize/3400x1727!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F60%2F9d%2F36c9e8db44af8ae4dc9e9f61841a%2Fgettyimages-1033401748.jpg",
-      "perspectives": [
-        "Core brief: President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\"",
-        "Reporting on \"Trump renames 2 California landmarks in honor of John Wayne after airport name change\" examines concrete developments, institutional decisions, and practical consequences across U.S. federal, state, and local jurisdictions.",
-        "Reported specifics: Named actors/jurisdictions: California."
-      ],
-      "tags": [
-        "US public debate",
-        "policy & agenda analysis",
-        "trump",
-        "renames",
-        "california",
-        "landmarks"
-      ],
-      "sourceName": "NPR Politics",
-      "sourceUrl": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
-      "views": 0,
-      "clicks": 0,
-      "adRevenueUsd": 0,
-      "ctr": 0,
-      "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3400x1727+0+0/resize/3400x1727!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F60%2F9d%2F36c9e8db44af8ae4dc9e9f61841a%2Fgettyimages-1033401748.jpg"
     },
     {
       "id": "us-ex-isis-fighter-rebuilds-his-life-in-the-us-supporters-say-he-de",
@@ -690,7 +1026,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.454Z",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4800x2700+0+0/resize/4800x2700!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F58%2F74%2F385be902476b8930ae80eccbb4f2%2Fhbarczyk-npr-exisis-final.jpg"
     },
     {
@@ -720,7 +1056,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ETumbler%20Ridge%20shooters%20ChatGPT%20logs%20to%20be%20ma%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
@@ -751,7 +1087,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EU.S.%20army%20executes%20Fort%20Hood%20shooter%20by%20firi%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
@@ -782,7 +1118,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EManitoba%20premier%20polls%20as%20most%20popular%20in%20Ca%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
@@ -813,7 +1149,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EIs%20C-39%20a%20test%20of%20the%20trust%20Canadians%20have%20p%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
@@ -844,7 +1180,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EProsecutors%20urge%20jail%20time%20for%20ex-Porter%20fli%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
@@ -875,39 +1211,8 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/4500x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb3%2Ffb%2Fa417cafc4df09c52863cd847638b%2Fap26241829259454.jpg"
-    },
-    {
-      "id": "us-week-in-politics-jensen-huangs-senate-hearing-sticking-points-on",
-      "region": "us",
-      "slug": "week-in-politics-jensen-huangs-senate-hearing-sticking-points-on",
-      "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points",
-      "summary": "We look at Nvidia Jensen Huang's remarkable hearing before the Senate Banking Committee as well...",
-      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6060150",
-      "perspectives": [
-        "Core brief: We look at Nvidia Jensen Huang's remarkable hearing before the Senate Banking Committee as well as the sticking points in Congress on passing an urgently needed government funding bill.",
-        "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.",
-        "Stakeholder tension across U.S. federal, state, and local contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses."
-      ],
-      "tags": [
-        "US public debate",
-        "policy & agenda analysis",
-        "week",
-        "politics",
-        "jensen",
-        "huang",
-        "US federal policy changes"
-      ],
-      "sourceName": "NPR Politics",
-      "sourceUrl": "https://www.npr.org/2026/12/05/nx-s1-6060150/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on-funding-bill",
-      "views": 0,
-      "clicks": 0,
-      "adRevenueUsd": 0,
-      "ctr": 0,
-      "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6060150"
     },
     {
       "id": "us-historian-alexander-avia-examines-trump-administration-policies",
@@ -937,39 +1242,8 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6062156"
-    },
-    {
-      "id": "ca-vancouver-island-man-who-killed-cyclist-in-hit-and-run-gets-life",
-      "region": "ca",
-      "slug": "vancouver-island-man-who-killed-cyclist-in-hit-and-run-gets-life",
-      "title": "Vancouver Island man who killed cyclist",
-      "summary": "A man from Cumberland, B.C., has been sentenced to life in prison with no chance of parole...",
-      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EVancouver%20Island%20man%20who%20killed%20cyclist...%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "perspectives": [
-        "Core brief: A man from Cumberland, B.C., has been sentenced to life in prison with no chance of parole for 13 years for his role in the hit-and-run death of a cyclist on the side of a highway near the Vancouver Island village in February 2024.",
-        "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.",
-        "Stakeholder tension across Canadian federal, provincial, and municipal contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses."
-      ],
-      "tags": [
-        "Canada public debate",
-        "policy & agenda analysis",
-        "vancouver",
-        "island",
-        "killed",
-        "cyclist"
-      ],
-      "sourceName": "CBC Top Stories",
-      "sourceUrl": "https://www.cbc.ca/news/canada/british-columbia/steven-squires-sentencing-rod-kelly-9.7448673?cmp=rss",
-      "views": 0,
-      "clicks": 0,
-      "adRevenueUsd": 0,
-      "ctr": 0,
-      "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
-      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EVancouver%20Island%20man%20who%20killed%20cyclist...%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "hasFallbackImage": true
     },
     {
       "id": "ca-cough-aches-runny-nose-whats-likely-behind-the-mystery-illness-o",
@@ -997,7 +1271,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECough%2C%20aches%2C%20runny%20nose%3A%20Whats%20likely%20behin%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
@@ -1028,7 +1302,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EThe%20Observers%20-%20Backlash%20grows%20in%20the%20US%20ove%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
@@ -1059,7 +1333,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5255x3503+0+0/resize/5255x3503!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F65%2Ffa%2F7a482e8043ea980a011d86fd483c%2Fgettyimages-2307762003.jpg"
     },
     {
@@ -1090,39 +1364,8 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EHack%20of%20Immigration%20Departments%20access%20card%20%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "hasFallbackImage": true
-    },
-    {
-      "id": "ca-us-high-school-student-took-credit-online-for-coercing-canadian",
-      "region": "ca",
-      "slug": "us-high-school-student-took-credit-online-for-coercing-canadian",
-      "title": "U.S. high school student took credit online",
-      "summary": "A high school student charged with exploitation in the United States took credit online for...",
-      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EU.S.%20high%20school%20student%20took%20credit%20online.%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "perspectives": [
-        "Core brief: A high school student charged with exploitation in the United States took credit online for the coerced suicide of a Canadian teenager, authorities say, allegedly considering the girl's death to be his \"greatest achievement.\"",
-        "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.",
-        "Stakeholder tension across Canadian federal, provincial, and municipal contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses."
-      ],
-      "tags": [
-        "Canada public debate",
-        "policy & agenda analysis",
-        "high",
-        "school",
-        "student",
-        "took"
-      ],
-      "sourceName": "CBC Top Stories",
-      "sourceUrl": "https://www.cbc.ca/news/canada/british-columbia/the-culprit-exploitation-charges-washington-state-penelope-sokolowski-vancouver-9.7448930?cmp=rss",
-      "views": 0,
-      "clicks": 0,
-      "adRevenueUsd": 0,
-      "ctr": 0,
-      "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
-      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EU.S.%20high%20school%20student%20took%20credit%20online.%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
     {
@@ -1153,7 +1396,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6043191"
     },
     {
@@ -1182,7 +1425,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECENTCOM%20forces%20struck%20another%20Iranian%20sea%20dr%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true,
       "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECENTCOM%20forces%20struck%20another%20Iranian%20sea%20dr%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
@@ -1214,7 +1457,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2F18%2Fca75d01f4dbd92a24b149197226a%2Fgettyimages-2308240548.jpg"
     },
     {
@@ -1243,7 +1486,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EWhy%20Russia%20is%20treating%20a%20crude%2C%20fake%20Burnham%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true,
       "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EWhy%20Russia%20is%20treating%20a%20crude%2C%20fake%20Burnham%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
@@ -1274,7 +1517,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EPorter%20pilots%20vote%20in%20favour%20of%20striking%20if%20%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true,
       "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EPorter%20pilots%20vote%20in%20favour%20of%20striking%20if%20%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
@@ -1306,40 +1549,10 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ETrump%20adviser-turned-critic%20John%20Bolton%20gets%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true,
       "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ETrump%20adviser-turned-critic%20John%20Bolton%20gets%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
-    },
-    {
-      "id": "us-fbi-interviews-former-usaid-officials-about-documents-newly-post",
-      "region": "us",
-      "slug": "fbi-interviews-former-usaid-officials-about-documents-newly-post",
-      "title": "FBI interviews former USAID officials about documents",
-      "summary": "The United States Agency for International Development website had been frozen since Trump...",
-      "perspectives": [
-        "Core brief: The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited.",
-        "Public policy angle: Analysts and lawmakers are weighing near-term relief against long-term structural trade-offs.",
-        "Stakeholder tension across U.S. federal, state, and local contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses."
-      ],
-      "tags": [
-        "US public debate",
-        "policy & agenda analysis",
-        "interviews",
-        "former",
-        "usaid",
-        "officials"
-      ],
-      "sourceName": "NPR Politics",
-      "sourceUrl": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
-      "views": 0,
-      "clicks": 0,
-      "adRevenueUsd": 0,
-      "ctr": 0,
-      "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.828Z",
-      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+200/resize/3000x1688!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F95%2Fce%2Fec0dee0b4354ac832502bb0fb1f0%2Fgettyimages-1359725650.jpg",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+200/resize/3000x1688!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F95%2Fce%2Fec0dee0b4354ac832502bb0fb1f0%2Fgettyimages-1359725650.jpg"
     },
     {
       "id": "ca-indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f",
@@ -1368,7 +1581,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EIndias%20Modi%20to%20visit%20Canada%20Dec.%2011-12%20as%20co%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true,
       "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EIndias%20Modi%20to%20visit%20Canada%20Dec.%2011-12%20as%20co%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
@@ -1399,7 +1612,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EFamily%20of%20NHL%20prospect%20Matthew%20Mayich%20files%20%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true,
       "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EFamily%20of%20NHL%20prospect%20Matthew%20Mayich%20files%20%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
@@ -1429,7 +1642,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EInnu%20child%20services%20report%20makes%2056%20recommen%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true,
       "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EInnu%20child%20services%20report%20makes%2056%20recommen%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
@@ -1461,7 +1674,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ETrump%E2%80%99s%20%E2%80%98biggest%20oil%20deal%E2%80%99%20ever%20with%20Venezue%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true,
       "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ETrump%E2%80%99s%20%E2%80%98biggest%20oil%20deal%E2%80%99%20ever%20with%20Venezue%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
@@ -1493,7 +1706,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ENvidia%20controversy%20complicates%20US-China%20rela%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true,
       "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ENvidia%20controversy%20complicates%20US-China%20rela%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E"
@@ -1514,7 +1727,7 @@
       "views": 0,
       "clicks": 0,
       "adRevenueUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "ctr": 0,
       "rpmUsd": 0,
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanadians%20want%20more%20CPP%20money%20invested%20at%20ho%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
@@ -1540,7 +1753,7 @@
       "views": 0,
       "clicks": 0,
       "adRevenueUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "ctr": 0,
       "rpmUsd": 0,
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanadian%20economy%20adds%2024%2C000%20jobs%20in%20Novembe%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
@@ -1566,7 +1779,7 @@
       "views": 0,
       "clicks": 0,
       "adRevenueUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "ctr": 0,
       "rpmUsd": 0,
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EPrime%20Minister%20Carney%20launches%20Net-Zero%20Acti%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
@@ -1574,33 +1787,6 @@
       "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EPrime%20Minister%20Carney%20launches%20Net-Zero%20Acti%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "tags": [
         "Canada policy",
-        "policy brief"
-      ]
-    },
-    {
-      "id": "us-senators-subpoena-nvidias-board-and-the-gulf-war-could-expand-af",
-      "region": "us",
-      "slug": "senators-subpoena-nvidias-board-and-the-gulf-war-could-expand-af",
-      "title": "Senators subpoena Nvidia's board. And, the Gulf war could",
-      "summary": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up...",
-      "perspectives": [
-        "Core context: Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
-        "Policy & economic lens: Stakeholders are weighing fiscal trade-offs, regulatory scope, and household cost impacts across U.S. federal and state jurisdictions.",
-        "Public debate angle: Supporters emphasize timely intervention and institutional accountability, while critics question implementation costs and unintended market effects."
-      ],
-      "sourceName": "NPR Politics",
-      "sourceUrl": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
-      "views": 0,
-      "clicks": 0,
-      "adRevenueUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
-      "ctr": 0,
-      "rpmUsd": 0,
-      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ESenators%20subpoena%20Nvidias%20board.%20And%2C%20the%20Gu%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "hasFallbackImage": true,
-      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ESenators%20subpoena%20Nvidias%20board.%20And%2C%20the%20Gu%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "tags": [
-        "US policy",
         "policy brief"
       ]
     },
@@ -1620,7 +1806,7 @@
       "views": 0,
       "clicks": 0,
       "adRevenueUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "ctr": 0,
       "rpmUsd": 0,
       "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5112x3408+0+0/resize/5112x3408!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2F3e%2Fc5ae29784fd88e6c4a8b2e226241%2Fgettyimages-2307454220.jpg",
@@ -1681,7 +1867,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanadians%20win%201st-ever%20world%20title%20in%20womens%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
@@ -1713,7 +1899,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2412x1809+0+597/resize/2412x1809!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcb%2F8f%2F165548294af6a5e89a65519c3775%2Fgettyimages-50994149.jpg"
     },
     {
@@ -1732,7 +1918,7 @@
       "views": 0,
       "clicks": 0,
       "adRevenueUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "ctr": 0,
       "rpmUsd": 0,
       "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5834x3889+0+0/resize/5834x3889!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F96%2F7a%2F896f9686459d9efc335c68c08ed8%2F20261110-cvh-30203.jpg",
@@ -1769,7 +1955,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECENTCOM%E2%80%99s%20preliminary%20assessment%20indicates%20t%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
@@ -1800,7 +1986,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EU.S.%20Stocks%20Slide%20as%20OpenAI%20Revenue%2C%20Nvidia%20%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
@@ -1831,39 +2017,8 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EUS%20sets%20rules%20for%20ultraprocessed%20food%20after%20%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "hasFallbackImage": true
-    },
-    {
-      "id": "us-video-mna-holds-english-debate-on-2026-us-midterm-elections",
-      "region": "us",
-      "slug": "video-mna-holds-english-debate-on-2026-us-midterm-elections",
-      "title": "VIDEO: MNA holds English debate on 2026 US Midterm Elections",
-      "summary": "VIDEO: MNA holds English debate on 2026 US Midterm Elections continues to draw scrutiny across...",
-      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EVIDEO%3A%20MNA%20holds%20English%20debate%20on%202026%20US%20M%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "perspectives": [
-        "Core brief: <a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNMWYwNk9wQXZ6Nk1iWlRNVG53RUdaVDYtNTNpR1JnODM1QnRYdDVHWm1ELVQ0c1VLbTdBdk1weFYxMURubWdzWkJ4aWN0MkZmQndiTWNMQmU0emFRNHlsM1ZLNWtVdkxrS1lUekVtMUdpMzQ5TkNFUjNvVlZ4NnVHRkdjZlo5Z3pLZFZpSjItNEFiZDQ3TUZmNlZxZw",
-        "Social & X/Twitter discourse angle: Online commentators and policy voices are actively contesting framing, accountability, and real-world impact.",
-        "Stakeholder tension across U.S. federal, state, and local contexts: Proponents argue for decisive action and clear benchmarks, while critics warn about fiscal costs, execution risks, and unintended consequences for households and businesses."
-      ],
-      "tags": [
-        "US public debate",
-        "X/Twitter discussion trends",
-        "video",
-        "holds",
-        "english",
-        "2026"
-      ],
-      "sourceName": "US X/Twitter Debate Wire",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMWYwNk9wQXZ6Nk1iWlRNVG53RUdaVDYtNTNpR1JnODM1QnRYdDVHWm1ELVQ0c1VLbTdBdk1weFYxMURubWdzWkJ4aWN0MkZmQndiTWNMQmU0emFRNHlsM1ZLNWtVdkxrS1lUekVtMUdpMzQ5TkNFUjNvVlZ4NnVHRkdjZlo5Z3pLZFZpSjItNEFiZDQ3TUZmNlZxZw?oc=5",
-      "views": 0,
-      "clicks": 0,
-      "adRevenueUsd": 0,
-      "ctr": 0,
-      "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
-      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EVIDEO%3A%20MNA%20holds%20English%20debate%20on%202026%20US%20M%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
     {
@@ -1893,7 +2048,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EWhat%20the%20backlash%20against%20Clarence%20Thomas%20re%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
@@ -1924,7 +2079,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EThese%20Kyiv%20students%20are%20learning%20without%20pow%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
@@ -1955,7 +2110,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EIsrael%20opposition%20leader%20Eisenkot%20says%20he%20ha%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
@@ -1986,7 +2141,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ECanadian%20mining%20company%20Barrick%20suspends%20ope%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
@@ -2017,7 +2172,7 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3EUS%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EUS%20defense%20chief%20urges%20Congress%20to%20pass%20defe%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     },
@@ -2048,13 +2203,13 @@
       "adRevenueUsd": 0,
       "ctr": 0,
       "rpmUsd": 0,
-      "updatedAt": "2026-12-07T08:56:50.829Z",
+      "updatedAt": "2026-12-07T09:10:15.455Z",
       "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22420%22%20viewBox%3D%220%200%20800%20420%22%3E%3Crect%20width%3D%22800%22%20height%3D%22420%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%2236%22%20width%3D%22728%22%20height%3D%22348%22%20rx%3D%2216%22%20fill%3D%22%231e293b%22%20stroke%3D%22%23334155%22%2F%3E%3Ctext%20x%3D%2268%22%20y%3D%2296%22%20fill%3D%22%2338bdf8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%3ECA%20AGENDA%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22185%22%20fill%3D%22%23f8fafc%22%20font-family%3D%22sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EDespite%20deadly%20route%2C%20Canary%20Islands%20overwhe%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22330%22%20fill%3D%22%2394a3b8%22%20font-family%3D%22sans-serif%22%20font-size%3D%2218%22%3EAuto-generated%20editorial%20card%3C%2Ftext%3E%3C%2Fsvg%3E",
       "hasFallbackImage": true
     }
   ],
   "summary": {
-    "totalTopics": 68,
+    "totalTopics": 73,
     "totalViews": 240,
     "totalClicks": 30,
     "totalAdRevenueUsd": 0,
@@ -2073,16 +2228,19 @@
     "clicks": 30,
     "rev": 0
   },
-  "adPolicy": "expanded",
-  "adReview": "Reklam yorumu (1 slot): Trafik ve kalite eşiği güçlü (90/100); ana trafik hedefini bozmadan kademeli reklam genişletmesi değerlendirilebilir.",
+  "adPolicy": "balanced",
+  "adReview": "Reklam yorumu (1 slot): Dengeli mod. Öncelik trafik ve okunma süresi; reklamları artırmadan mevcut yerleşimi koruyun (puan 80/100).",
   "seoActions": [
-    "SEO genisleme: Yuksek kalite skorunda kontrollu reklam genisletmesi aktif."
+    "SEO dengesi: Reklam yuvasinin trafik ve okunabilirligi bozmayacagi dengeli mod secildi.",
+    "SEO baslik optimizasyonu: 1 baslik arama snippet uzunluguna cekildi."
   ],
   "mediaAudit": {
-    "missingMedia": 0,
-    "totalChecked": 68
+    "missingMedia": 5,
+    "totalChecked": 73
   },
-  "growthRules": [],
+  "growthRules": [
+    "Gorsel denetimi: 5/73 konuda dogrudan gorsel eksik; kart sunumu ve tiklama orani icin gorsel kaynagi eklenmeli."
+  ],
   "layoutProfile": "high-ctr-grid",
-  "layoutProfileReason": "Yuksek CTR gorsel-metin grid iskeleti (eksik gorsel orani: 0%, skor: 90)."
+  "layoutProfileReason": "Yuksek CTR gorsel-metin grid iskeleti (eksik gorsel orani: 7%, skor: 80)."
 }
