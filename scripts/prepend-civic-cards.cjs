@@ -34,8 +34,7 @@ function runPrependCivicCards() {
     seen.add(key);
     freshItems.push({
       title: title.slice(0, 115),
-      summary: (summary || "Regional institutional notice synthesized into a civic news brief.").slice(0, 220),
-      sourceName: String(it?.sourceName || "Civic News Desk").replace(/\s+/g, " ").trim()
+      summary: (summary || "Regional institutional notice synthesized into an on-site civic news report.").slice(0, 260)
     });
   }
 
@@ -43,49 +42,15 @@ function runPrependCivicCards() {
 
   let html = fs.readFileSync(civicHtmlPath, "utf8");
   html = html.replace(/<!-- PREPENDED_CIVIC_CARDS_START -->[\s\S]*?<!-- PREPENDED_CIVIC_CARDS_END -->\s*/g, "");
+  html = html.replace(/<script id="CIVIC_NEWS_CARD_INTERACTION">[\s\S]*?<\/script>\s*/g, "");
+  html = html.replace(/<script id="CIVIC_NEWS_MODAL_READER">[\s\S]*?<\/script>\s*/g, "");
 
-  // Convert existing external links on civic cards so they stay on-site as news cards instead of redirecting outside
-  html = html.replace(
-    /(<article\b[^>]*>[\s\S]*?)<a\b([^>]*)\bhref="https?:\/\/[^"]*"([^>]*)>([\s\S]*?)<\/a>([\s\S]*?<\/article>)/gi,
-    (_, before, a1, a2, inner, after) => {
-      const cleanInner = String(inner).replace(/Read Field Brief[^<]*/gi, "News Brief");
-      return `${before}<span${a1} role="button" tabindex="0"${a2}>${cleanInner}</span>${after}`;
-    }
-  );
+  // Convert external hrefs on cards to "#news" and label action as "Read News" so cards never redirect off-site
+  html = html.replace(/\bhref="https?:\/\/[^"]*"/gi, 'href="#news"');
+  html = html.replace(/Read Field Brief[^<]*/gi, "Read News");
 
-  // Make every <article> card clickable and expand/highlight its news brief on click without leaving the site
-  if (!html.includes("CIVIC_NEWS_CARD_INTERACTION")) {
-    const helperScript = `<script id="CIVIC_NEWS_CARD_INTERACTION">
-(function () {
-  if (window.__civicNewsCardBound) return;
-  window.__civicNewsCardBound = true;
-  document.addEventListener("click", function (ev) {
-    const card = ev.target && ev.target.closest ? ev.target.closest("article") : null;
-    if (!card) return;
-    const linkEl = ev.target.closest("a");
-    if (linkEl && linkEl.getAttribute("href") && !linkEl.getAttribute("href").startsWith("http")) return;
-    ev.preventDefault();
-    document.querySelectorAll("article[data-news-open='true']").forEach(function (el) {
-      if (el !== card) el.removeAttribute("data-news-open");
-    });
-    const isOpen = card.getAttribute("data-news-open") === "true";
-    if (isOpen) {
-      card.removeAttribute("data-news-open");
-    } else {
-      card.setAttribute("data-news-open", "true");
-    }
-    const p = card.querySelector("p");
-    if (p) {
-      p.style.display = "block";
-      p.style.webkitLineClamp = isOpen ? "" : "unset";
-      p.style.maxHeight = isOpen ? "" : "none";
-    }
-  });
-})();
-</script>`;
-    html = html.includes("</body>") ? html.replace("</body>", helperScript + "\n</body>") : html + helperScript;
-  }
-
+  // Prepend new cards using first <article> as template
+  let addedCount = 0;
   const firstArticleMatch = html.match(/<article\b[^>]*>[\s\S]*?<\/article>/i);
   if (firstArticleMatch && freshItems.length > 0) {
     const templateArticle = firstArticleMatch[0];
@@ -101,8 +66,6 @@ function runPrependCivicCards() {
     if (newCardsToPrepend.length > 0) {
       const renderedNewCards = newCardsToPrepend.map((it) => {
         let card = templateArticle;
-        card = card.replace(/\bhref="https?:\/\/[^"]*"/gi, 'href="#news-brief"');
-        card = card.replace(/Read Field Brief[^<]*/gi, "News Brief");
         card = card.replace(/(<h[1-4]\b[^>]*>)([\s\S]*?)(<\/h[1-4]>)/i, `$1${esc(it.title)}$3`);
         card = card.replace(/(<p\b[^>]*>)([\s\S]*?)(<\/p>)/i, `$1${esc(it.summary)}$3`);
         return card;
@@ -110,18 +73,65 @@ function runPrependCivicCards() {
 
       const block = `<!-- PREPENDED_CIVIC_CARDS_START -->\n${renderedNewCards}\n<!-- PREPENDED_CIVIC_CARDS_END -->\n`;
       html = html.replace(templateArticle, `${block}${templateArticle}`);
-      fs.writeFileSync(civicHtmlPath, html, "utf8");
-      return newCardsToPrepend.length;
+      addedCount = newCardsToPrepend.length;
     }
   }
 
+  // Attach reliable capture-phase click handler so clicking anywhere on an <article> opens the news brief on-site
+  const readerScript = `<script id="CIVIC_NEWS_MODAL_READER">
+(function () {
+  if (window.__civicNewsReaderBound) return;
+  window.__civicNewsReaderBound = true;
+
+  const style = document.createElement("style");
+  style.textContent = [
+    "article { cursor: pointer; position: relative; }",
+    "article a { pointer-events: none; }",
+    "#civic-news-drawer { display: none; position: fixed; inset: 0; background: rgba(15,23,42,0.55); z-index: 9999; align-items: center; justify-content: center; padding: 16px; }",
+    "#civic-news-drawer.open { display: flex; }",
+    "#civic-news-box { background: #fff; color: #0f172a; max-width: 640px; width: 100%; border-radius: 14px; padding: 24px; box-shadow: 0 20px 50px rgba(0,0,0,0.25); font-family: inherit; }",
+    "#civic-news-box h3 { margin: 0 0 12px; font-size: 1.25rem; line-height: 1.35; }",
+    "#civic-news-box p { margin: 0 0 20px; font-size: 1rem; line-height: 1.6; color: #334155; }",
+    "#civic-news-close { background: #0f766e; color: #fff; border: 0; border-radius: 8px; padding: 8px 16px; font-weight: 600; cursor: pointer; }"
+  ].join("\n");
+  document.head.appendChild(style);
+
+  const drawer = document.createElement("div");
+  drawer.id = "civic-news-drawer";
+  drawer.innerHTML = '<div id="civic-news-box"><h3 id="civic-news-title"></h3><p id="civic-news-body"></p><button type="button" id="civic-news-close">Close Brief</button></div>';
+  document.body.appendChild(drawer);
+
+  const titleEl = document.getElementById("civic-news-title");
+  const bodyEl = document.getElementById("civic-news-body");
+  const closeEl = document.getElementById("civic-news-close");
+
+  function closeDrawer() { drawer.classList.remove("open"); }
+  closeEl.addEventListener("click", closeDrawer);
+  drawer.addEventListener("click", function (e) { if (e.target === drawer) closeDrawer(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeDrawer(); });
+
+  document.addEventListener("click", function (ev) {
+    const card = ev.target && ev.target.closest ? ev.target.closest("article") : null;
+    if (!card) return;
+    ev.preventDefault();
+    ev.stopPropagation();
+    const h = card.querySelector("h1, h2, h3, h4");
+    const p = card.querySelector("p");
+    titleEl.textContent = h ? h.textContent.trim() : "Civic News Brief";
+    bodyEl.textContent = p ? p.textContent.trim() : "";
+    drawer.classList.add("open");
+  }, true);
+})();
+</script>`;
+
+  html = html.includes("</body>") ? html.replace("</body>", readerScript + "\n</body>") : html + readerScript;
   fs.writeFileSync(civicHtmlPath, html, "utf8");
-  return 0;
+  return addedCount;
 }
 
 if (require.main === module) {
   const added = runPrependCivicCards();
-  console.log("Updated news cards & prepended count:", added);
+  console.log("Updated clickable news cards & prepended count:", added);
 }
 
 module.exports = { runPrependCivicCards };
