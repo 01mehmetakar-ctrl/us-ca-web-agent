@@ -918,6 +918,19 @@ function synthesizeCivicNewsFromNotice(notice: PrimaryInstitutionalNotice) {
   };
 }
 
+function scoreNorthAmericaCivicPriority(item: any): number {
+  const text = `${item?.title || ""} ${item?.summary || ""} ${Array.isArray(item?.tags) ? item.tags.join(" ") : ""} ${item?.url || ""}`.toLowerCase();
+  let score = 0;
+  if (/\b(tax|refund|rebate|credit|fee|fine|bill|utility|hydro|electricity|water|rent|eviction|wage|benefit|grant|aid|discount|affordability)\b/i.test(text)) score += 25;
+  if (/\b(municipal|municipality|city|county|town|local|mayor|council|district|province|ontario|british columbia|alberta|new york|california|illinois|texas|toronto|vancouver|calgary)\b/i.test(text)) score += 20;
+  if (/\b(2026|2027|today|announced|opens|deadline|hearing|alert|advisory|update|new)\b/i.test(text)) score += 20;
+  if (/\.gov\b|\.gc\.ca\b|\.mil\b|municipal|public health|court|commission|agency|ministry/i.test(text)) score += 15;
+  if (/\b(application|apply|eligibility|benefit|grant|rebate|free|clinic|housing|hiring)\b/i.test(text)) score += 10;
+  if (/\b(notice|bulletin|hearing|board|zoning|water advisory|road closure|fire department|small claims)\b/i.test(text)) score += 10;
+  if (NOISE_LOW_RE.test(text)) score -= 30;
+  return Math.max(0, Math.min(100, score));
+}
+
 function scoreTopicNiche(item: any): number {
   const txt = typeof item === "string"
     ? item
@@ -925,6 +938,7 @@ function scoreTopicNiche(item: any): number {
   let s = 0;
   if (CIVIC_RE.test(txt)) s += 40;
   if (LOCAL_PUBLIC_RE.test(txt) || item?.isLocalPublicBulletin) s += 25;
+  s += Math.round(scoreNorthAmericaCivicPriority(item) * 0.35);
   if (NOISE_LOW_RE.test(txt)) s -= 30;
   return s;
 }
