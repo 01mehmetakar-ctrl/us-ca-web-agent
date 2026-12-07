@@ -1,9 +1,5 @@
 {
-<<<<<<< HEAD
-  "generatedAt": "2026-12-07T09:16:07.910Z",
-=======
-  "generatedAt": "2026-12-07T09:14:35.675Z",
->>>>>>> 2085ff4614778ffbda196323cd74ef2668cd3b1a
+  "generatedAt": "2026-12-07T09:19:10.298Z",
   "agent": "marketing-growth-agent",
   "costPolicy": "zero-spend-free-okx-only",
   "loopModel": "find-bring-enrich-send-watch-read",
