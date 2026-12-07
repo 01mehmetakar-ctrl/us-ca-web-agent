@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:26:49.510Z",
+  "generatedAt": "2026-12-07T06:30:18.113Z",
   "agent": "marketing-growth-agent",
   "costPolicy": "zero-spend-free-okx-only",
   "loopModel": "find-bring-enrich-send-watch-read",
@@ -20,7 +20,7 @@
     {
       "rank": 1,
       "region": "CA",
-      "distScore": 111,
+      "distScore": 110,
       "angle": "regional",
       "title": "Despite deadly route, Canary Islands overwhelmed by record migrant arrivals in November",
       "slug": "despite-deadly-route-canary-islands-overwhelmed-by-record-migran",
@@ -53,7 +53,7 @@
     {
       "rank": 2,
       "region": "US",
-      "distScore": 109,
+      "distScore": 108,
       "angle": "policy",
       "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
       "slug": "senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree",
@@ -86,7 +86,7 @@
     {
       "rank": 3,
       "region": "CA",
-      "distScore": 107,
+      "distScore": 106,
       "angle": "health",
       "title": "Could tear gas be harming women's reproductive health?",
       "slug": "could-tear-gas-be-harming-womens-reproductive-health",
@@ -121,11 +121,44 @@
       "region": "CA",
       "distScore": 100,
       "angle": "regional",
+      "title": "Father of Vancouver teen who died by suicide speaks out following arrest of alleged online...",
+      "slug": "father-of-vancouver-teen-who-died-by-suicide-speaks-out-followin",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/father-of-vancouver-teen-who-died-by-suicide-speaks-out-followin/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "ca-social-and-digest-channels",
+      "multiPlatformChannels": [
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Father of Vancouver teen who died by suicide speaks out following arrest of alleged online...\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across ca-social-and-digest-channels and provincial-and-municipal-discussion-boards with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/father-of-vancouver-teen-who-died-by-suicide-speaks-out-followin/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Father of Vancouver teen who died by suicide speaks out following arrest of alleged online...\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/father-of-vancouver-teen-who-died-by-suicide-speaks-out-followin/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Father of Vancouver teen who died by suicide speaks out following arrest of alleged online...\" (ca-social-and-digest-channels / provincial-and-municipal-discussion-boards): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/father-of-vancouver-teen-who-died-by-suicide-speaks-out-followin/",
+        "shortSocialNote": "[CA Regional] \"Father of Vancouver teen who died by suicide speaks out following arrest of alleged online...\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/father-of-vancouver-teen-who-died-by-suicide-speaks-out-followin/"
+      },
+      "gradualLevel": "level-1-gradual-core"
+    },
+    {
+      "rank": 5,
+      "region": "CA",
+      "distScore": 99,
+      "angle": "regional",
       "title": "PM Carney will not attend Montreal ceremony on anniversary of Polytechnique massacre",
       "slug": "pm-carney-will-not-attend-montreal-ceremony-on-anniversary-of-po",
       "pageUrl": "https://us-ca-agenda.pages.dev/ca/pm-carney-will-not-attend-montreal-ceremony-on-anniversary-of-po/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "ca-social-and-digest-channels",
+      "nicheSignalSource": "provincial-and-municipal-discussion-boards",
       "multiPlatformChannels": [
         "provincial-and-municipal-discussion-boards",
         "ca-policy-and-economy-threads",
@@ -135,7 +168,7 @@
       "depthLoops": {
         "cycle1_initialBrief": "Initial brief & core context for \"PM Carney will not attend Montreal ceremony on anniversary of Polytechnique massacre\" (CA, regional).",
         "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across ca-social-and-digest-channels and provincial-and-municipal-discussion-boards with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across provincial-and-municipal-discussion-boards and ca-policy-and-economy-threads."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -143,22 +176,22 @@
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"PM Carney will not attend Montreal ceremony on anniversary of Polytechnique massacre\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/pm-carney-will-not-attend-montreal-ceremony-on-anniversary-of-po/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"PM Carney will not attend Montreal ceremony on anniversary of Polytechnique massacre\" (ca-social-and-digest-channels / provincial-and-municipal-discussion-boards): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/pm-carney-will-not-attend-montreal-ceremony-on-anniversary-of-po/",
+        "threadValueReply": "\"PM Carney will not attend Montreal ceremony on anniversary of Polytechnique massacre\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/pm-carney-will-not-attend-montreal-ceremony-on-anniversary-of-po/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"PM Carney will not attend Montreal ceremony on anniversary of Polytechnique massacre\" (provincial-and-municipal-discussion-boards / ca-policy-and-economy-threads): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/pm-carney-will-not-attend-montreal-ceremony-on-anniversary-of-po/",
         "shortSocialNote": "[CA Regional] \"PM Carney will not attend Montreal ceremony on anniversary of Polytechnique massacre\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/pm-carney-will-not-attend-montreal-ceremony-on-anniversary-of-po/"
       },
-      "gradualLevel": "level-1-gradual-core"
+      "gradualLevel": "level-2-gradual-expanded"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "region": "CA",
-      "distScore": 99,
+      "distScore": 98,
       "angle": "regional",
       "title": "Child dies after being shot by another child in Esterhazy, Sask.: RCMP",
       "slug": "child-dies-after-being-shot-by-another-child-in-esterhazy-sask-r",
       "pageUrl": "https://us-ca-agenda.pages.dev/ca/child-dies-after-being-shot-by-another-child-in-esterhazy-sask-r/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "provincial-and-municipal-discussion-boards",
+      "nicheSignalSource": "ca-policy-and-economy-threads",
       "multiPlatformChannels": [
         "provincial-and-municipal-discussion-boards",
         "ca-policy-and-economy-threads",
@@ -168,7 +201,7 @@
       "depthLoops": {
         "cycle1_initialBrief": "Initial brief & core context for \"Child dies after being shot by another child in Esterhazy, Sask.: RCMP\" (CA, regional).",
         "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across provincial-and-municipal-discussion-boards and ca-policy-and-economy-threads."
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across ca-policy-and-economy-threads and historical-hansard-and-provincial-records."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -176,22 +209,22 @@
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "\"Child dies after being shot by another child in Esterhazy, Sask.: RCMP\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/child-dies-after-being-shot-by-another-child-in-esterhazy-sask-r/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Child dies after being shot by another child in Esterhazy, Sask.: RCMP\" (provincial-and-municipal-discussion-boards / ca-policy-and-economy-threads): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/child-dies-after-being-shot-by-another-child-in-esterhazy-sask-r/",
+        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Child dies after being shot by another child in Esterhazy, Sask.: RCMP\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/child-dies-after-being-shot-by-another-child-in-esterhazy-sask-r/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Child dies after being shot by another child in Esterhazy, Sask.: RCMP\" (ca-policy-and-economy-threads / historical-hansard-and-provincial-records): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/child-dies-after-being-shot-by-another-child-in-esterhazy-sask-r/",
         "shortSocialNote": "[CA Regional] \"Child dies after being shot by another child in Esterhazy, Sask.: RCMP\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/child-dies-after-being-shot-by-another-child-in-esterhazy-sask-r/"
       },
       "gradualLevel": "level-2-gradual-expanded"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "region": "CA",
-      "distScore": 98,
+      "distScore": 97,
       "angle": "regional",
       "title": "These Kyiv students are learning without power in an underground shelter",
       "slug": "these-kyiv-students-are-learning-without-power-in-an-underground",
       "pageUrl": "https://us-ca-agenda.pages.dev/ca/these-kyiv-students-are-learning-without-power-in-an-underground/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "ca-policy-and-economy-threads",
+      "nicheSignalSource": "historical-hansard-and-provincial-records",
       "multiPlatformChannels": [
         "provincial-and-municipal-discussion-boards",
         "ca-policy-and-economy-threads",
@@ -201,7 +234,7 @@
       "depthLoops": {
         "cycle1_initialBrief": "Initial brief & core context for \"These Kyiv students are learning without power in an underground shelter\" (CA, regional).",
         "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across ca-policy-and-economy-threads and historical-hansard-and-provincial-records."
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across historical-hansard-and-provincial-records and ca-social-and-digest-channels."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -209,22 +242,22 @@
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"These Kyiv students are learning without power in an underground shelter\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/these-kyiv-students-are-learning-without-power-in-an-underground/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"These Kyiv students are learning without power in an underground shelter\" (ca-policy-and-economy-threads / historical-hansard-and-provincial-records): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/these-kyiv-students-are-learning-without-power-in-an-underground/",
+        "threadValueReply": "\"These Kyiv students are learning without power in an underground shelter\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/these-kyiv-students-are-learning-without-power-in-an-underground/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"These Kyiv students are learning without power in an underground shelter\" (historical-hansard-and-provincial-records / ca-social-and-digest-channels): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/these-kyiv-students-are-learning-without-power-in-an-underground/",
         "shortSocialNote": "[CA Regional] \"These Kyiv students are learning without power in an underground shelter\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/these-kyiv-students-are-learning-without-power-in-an-underground/"
       },
       "gradualLevel": "level-2-gradual-expanded"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "region": "US",
-      "distScore": 97,
+      "distScore": 96,
       "angle": "policy",
       "title": "Senator Schumer announces plans to retire",
       "slug": "senator-schumer-announces-plans-to-retire",
       "pageUrl": "https://us-ca-agenda.pages.dev/us/senator-schumer-announces-plans-to-retire/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "public-records-and-hearings-log",
+      "nicheSignalSource": "community-policy-digests",
       "multiPlatformChannels": [
         "us-civic-policy-forums",
         "x-and-policy-news-threads",
@@ -234,7 +267,7 @@
       "depthLoops": {
         "cycle1_initialBrief": "Initial brief & core context for \"Senator Schumer announces plans to retire\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across public-records-and-hearings-log and community-policy-digests."
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across community-policy-digests and us-civic-policy-forums."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -242,42 +275,9 @@
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"Senator Schumer announces plans to retire\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/senator-schumer-announces-plans-to-retire/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Senator Schumer announces plans to retire\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/senator-schumer-announces-plans-to-retire/",
+        "threadValueReply": "We compared \"Senator Schumer announces plans to retire\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/senator-schumer-announces-plans-to-retire/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Senator Schumer announces plans to retire\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/senator-schumer-announces-plans-to-retire/",
         "shortSocialNote": "[US Policy] \"Senator Schumer announces plans to retire\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/senator-schumer-announces-plans-to-retire/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 8,
-      "region": "CA",
-      "distScore": 96,
-      "angle": "regional",
-      "title": "Interac says AI-assisted 'data security incident' detected, contained",
-      "slug": "interac-says-ai-assisted-data-security-incident-detected-contain",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/interac-says-ai-assisted-data-security-incident-detected-contain/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "ca-social-and-digest-channels",
-      "multiPlatformChannels": [
-        "provincial-and-municipal-discussion-boards",
-        "ca-policy-and-economy-threads",
-        "historical-hansard-and-provincial-records",
-        "ca-social-and-digest-channels"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Interac says AI-assisted 'data security incident' detected, contained\" (CA, regional).",
-        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across ca-social-and-digest-channels and provincial-and-municipal-discussion-boards."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/interac-says-ai-assisted-data-security-incident-detected-contain/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Interac says AI-assisted 'data security incident' detected, contained\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/interac-says-ai-assisted-data-security-incident-detected-contain/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Interac says AI-assisted 'data security incident' detected, contained\" (ca-social-and-digest-channels / provincial-and-municipal-discussion-boards): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/interac-says-ai-assisted-data-security-incident-detected-contain/",
-        "shortSocialNote": "[CA Regional] \"Interac says AI-assisted 'data security incident' detected, contained\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/interac-says-ai-assisted-data-security-incident-detected-contain/"
       },
       "gradualLevel": "level-2-gradual-expanded"
     },
@@ -286,9 +286,9 @@
       "region": "CA",
       "distScore": 95,
       "angle": "regional",
-      "title": "Israel opposition leader Eisenkot says he has formed new government for parliamentary approval",
-      "slug": "israel-opposition-leader-eisenkot-says-he-has-formed-new-governm",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/israel-opposition-leader-eisenkot-says-he-has-formed-new-governm/",
+      "title": "Interac says AI-assisted 'data security incident' detected, contained",
+      "slug": "interac-says-ai-assisted-data-security-incident-detected-contain",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/interac-says-ai-assisted-data-security-incident-detected-contain/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "provincial-and-municipal-discussion-boards",
       "multiPlatformChannels": [
@@ -298,19 +298,19 @@
         "ca-social-and-digest-channels"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Israel opposition leader Eisenkot says he has formed new government for parliamentary approval\" (CA, regional).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Interac says AI-assisted 'data security incident' detected, contained\" (CA, regional).",
         "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
         "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across provincial-and-municipal-discussion-boards and ca-policy-and-economy-threads."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/israel-opposition-leader-eisenkot-says-he-has-formed-new-governm/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/interac-says-ai-assisted-data-security-incident-detected-contain/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "\"Israel opposition leader Eisenkot says he has formed new government for parliamentary approval\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/israel-opposition-leader-eisenkot-says-he-has-formed-new-governm/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Israel opposition leader Eisenkot says he has formed new government for parliamentary approval\" (provincial-and-municipal-discussion-boards / ca-policy-and-economy-threads): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/israel-opposition-leader-eisenkot-says-he-has-formed-new-governm/",
-        "shortSocialNote": "[CA Regional] \"Israel opposition leader Eisenkot says he has formed new government for parliamentary approval\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/israel-opposition-leader-eisenkot-says-he-has-formed-new-governm/"
+        "threadValueReply": "\"Interac says AI-assisted 'data security incident' detected, contained\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/interac-says-ai-assisted-data-security-incident-detected-contain/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Interac says AI-assisted 'data security incident' detected, contained\" (provincial-and-municipal-discussion-boards / ca-policy-and-economy-threads): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/interac-says-ai-assisted-data-security-incident-detected-contain/",
+        "shortSocialNote": "[CA Regional] \"Interac says AI-assisted 'data security incident' detected, contained\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/interac-says-ai-assisted-data-security-incident-detected-contain/"
       },
       "gradualLevel": "level-3-gradual-tail"
     },
@@ -319,9 +319,9 @@
       "region": "CA",
       "distScore": 94,
       "angle": "regional",
-      "title": "Dozens gather in Montreal to commemorate 37th anniversary of Polytechnique massacre",
-      "slug": "dozens-gather-in-montreal-to-commemorate-37th-anniversary-of-pol",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/dozens-gather-in-montreal-to-commemorate-37th-anniversary-of-pol/",
+      "title": "Israel opposition leader Eisenkot says he has formed new government for parliamentary approval",
+      "slug": "israel-opposition-leader-eisenkot-says-he-has-formed-new-governm",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/israel-opposition-leader-eisenkot-says-he-has-formed-new-governm/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "ca-policy-and-economy-threads",
       "multiPlatformChannels": [
@@ -331,9 +331,42 @@
         "ca-social-and-digest-channels"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Dozens gather in Montreal to commemorate 37th anniversary of Polytechnique massacre\" (CA, regional).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Israel opposition leader Eisenkot says he has formed new government for parliamentary approval\" (CA, regional).",
         "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
         "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across ca-policy-and-economy-threads and historical-hansard-and-provincial-records."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/israel-opposition-leader-eisenkot-says-he-has-formed-new-governm/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Israel opposition leader Eisenkot says he has formed new government for parliamentary approval\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/israel-opposition-leader-eisenkot-says-he-has-formed-new-governm/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Israel opposition leader Eisenkot says he has formed new government for parliamentary approval\" (ca-policy-and-economy-threads / historical-hansard-and-provincial-records): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/israel-opposition-leader-eisenkot-says-he-has-formed-new-governm/",
+        "shortSocialNote": "[CA Regional] \"Israel opposition leader Eisenkot says he has formed new government for parliamentary approval\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/israel-opposition-leader-eisenkot-says-he-has-formed-new-governm/"
+      },
+      "gradualLevel": "level-3-gradual-tail"
+    },
+    {
+      "rank": 11,
+      "region": "CA",
+      "distScore": 93,
+      "angle": "regional",
+      "title": "Dozens gather in Montreal to commemorate 37th anniversary of Polytechnique massacre",
+      "slug": "dozens-gather-in-montreal-to-commemorate-37th-anniversary-of-pol",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/dozens-gather-in-montreal-to-commemorate-37th-anniversary-of-pol/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "historical-hansard-and-provincial-records",
+      "multiPlatformChannels": [
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Dozens gather in Montreal to commemorate 37th anniversary of Polytechnique massacre\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across historical-hansard-and-provincial-records and ca-social-and-digest-channels."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -341,22 +374,22 @@
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Dozens gather in Montreal to commemorate 37th anniversary of Polytechnique massacre\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/dozens-gather-in-montreal-to-commemorate-37th-anniversary-of-pol/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Dozens gather in Montreal to commemorate 37th anniversary of Polytechnique massacre\" (ca-policy-and-economy-threads / historical-hansard-and-provincial-records): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/dozens-gather-in-montreal-to-commemorate-37th-anniversary-of-pol/",
+        "threadValueReply": "\"Dozens gather in Montreal to commemorate 37th anniversary of Polytechnique massacre\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/dozens-gather-in-montreal-to-commemorate-37th-anniversary-of-pol/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Dozens gather in Montreal to commemorate 37th anniversary of Polytechnique massacre\" (historical-hansard-and-provincial-records / ca-social-and-digest-channels): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/dozens-gather-in-montreal-to-commemorate-37th-anniversary-of-pol/",
         "shortSocialNote": "[CA Regional] \"Dozens gather in Montreal to commemorate 37th anniversary of Polytechnique massacre\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/dozens-gather-in-montreal-to-commemorate-37th-anniversary-of-pol/"
       },
       "gradualLevel": "level-3-gradual-tail"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "region": "US",
-      "distScore": 94,
+      "distScore": 93,
       "angle": "policy",
       "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points",
       "slug": "week-in-politics-jensen-huangs-senate-hearing-sticking-points-on",
       "pageUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "public-records-and-hearings-log",
+      "nicheSignalSource": "community-policy-digests",
       "multiPlatformChannels": [
         "us-civic-policy-forums",
         "x-and-policy-news-threads",
@@ -366,7 +399,7 @@
       "depthLoops": {
         "cycle1_initialBrief": "Initial brief & core context for \"Week in Politics: Jensen Huang's Senate hearing; sticking points\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across public-records-and-hearings-log and community-policy-digests."
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across community-policy-digests and us-civic-policy-forums."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -374,42 +407,9 @@
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"Week in Politics: Jensen Huang's Senate hearing; sticking points\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Week in Politics: Jensen Huang's Senate hearing; sticking points\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
+        "threadValueReply": "We compared \"Week in Politics: Jensen Huang's Senate hearing; sticking points\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Week in Politics: Jensen Huang's Senate hearing; sticking points\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
         "shortSocialNote": "[US Policy] \"Week in Politics: Jensen Huang's Senate hearing; sticking points\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/"
-      },
-      "gradualLevel": "level-3-gradual-tail"
-    },
-    {
-      "rank": 12,
-      "region": "CA",
-      "distScore": 93,
-      "angle": "regional",
-      "title": "She was in the building during the Polytechnique massacre. Now her daughter is a student there",
-      "slug": "she-was-in-the-building-during-the-polytechnique-massacre-now-he",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/she-was-in-the-building-during-the-polytechnique-massacre-now-he/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "ca-social-and-digest-channels",
-      "multiPlatformChannels": [
-        "provincial-and-municipal-discussion-boards",
-        "ca-policy-and-economy-threads",
-        "historical-hansard-and-provincial-records",
-        "ca-social-and-digest-channels"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"She was in the building during the Polytechnique massacre. Now her daughter is a student there\" (CA, regional).",
-        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across ca-social-and-digest-channels and provincial-and-municipal-discussion-boards."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/she-was-in-the-building-during-the-polytechnique-massacre-now-he/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"She was in the building during the Polytechnique massacre. Now her daughter is a student there\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/she-was-in-the-building-during-the-polytechnique-massacre-now-he/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"She was in the building during the Polytechnique massacre. Now her daughter is a student there\" (ca-social-and-digest-channels / provincial-and-municipal-discussion-boards): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/she-was-in-the-building-during-the-polytechnique-massacre-now-he/",
-        "shortSocialNote": "[CA Regional] \"She was in the building during the Polytechnique massacre. Now her daughter is a student there\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/she-was-in-the-building-during-the-polytechnique-massacre-now-he/"
       },
       "gradualLevel": "level-3-gradual-tail"
     }
