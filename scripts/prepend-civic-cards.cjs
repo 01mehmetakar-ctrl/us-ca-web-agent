@@ -1,9 +1,18 @@
 const fs = require("fs");
 const path = require("path");
 
+function slugify(text) {
+  return String(text || "civic-story")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .slice(0, 72) || "civic-story";
+}
+
 function runPrependCivicCards() {
   const cwd = process.cwd();
-  const civicHtmlPath = path.join(cwd, "public", "civic-briefs", "index.html");
+  const civicDir = path.join(cwd, "public", "civic-briefs");
+  const civicHtmlPath = path.join(civicDir, "index.html");
   const synthPath = path.join(cwd, "data", "synthesized-civic-briefs.json");
   const localPath = path.join(cwd, "data", "local-civic-briefs.json");
 
@@ -23,19 +32,44 @@ function runPrependCivicCards() {
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
 
-  function buildRichBody(it, title, baseSummary) {
-    const region = String(it?.region || "US & CA").toUpperCase();
-    const sourceName = String(it?.sourceName || "Civic & Institutional Desk").replace(/\s+/g, " ").trim();
-    const category = String(it?.category || it?.kind || "Public Notice & Rule Dispatch").replace(/\s+/g, " ").trim();
-    const impact = String(it?.impact || it?.householdImpact || "Covers fee relief, eligibility rules, service schedules, and direct household budget impact.").replace(/\s+/g, " ").trim();
-    const cleanBase = baseSummary || "Regional public and semi-public institutions published an updated notice affecting residents and local service rules.";
-    return [
-      `[${region} • ${sourceName} • ${category}] ${cleanBase}`,
-      `Key takeaway for ${title}: ${impact}`
-    ].join(" ");
+  function buildArticlePageHtml(story) {
+    const safeTitle = esc(story.title);
+    const safeMeta = esc(story.metaLabel);
+    const safeSummary = esc(story.cardSummary);
+    const safeBody = esc(story.fullArticle);
+    return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>${safeTitle} — Civic &amp; Relief Briefs</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: #f8fafc; color: #0f172a; line-height: 1.65; }
+    .wrap { max-width: 820px; margin: 36px auto; padding: 0 20px; }
+    .back-link { display: inline-block; margin-bottom: 18px; color: #0f766e; font-weight: 600; text-decoration: none; }
+    .back-link:hover { text-decoration: underline; }
+    article.story-page { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 28px; box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05); }
+    .meta { font-size: 0.85rem; font-weight: 700; color: #0f766e; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 10px; }
+    h1 { margin: 0 0 14px; font-size: 1.85rem; line-height: 1.25; color: #0f172a; }
+    .lead { font-size: 1.1rem; color: #334155; font-weight: 500; margin: 0 0 18px; }
+    .body { font-size: 1rem; color: #1e293b; margin: 0; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="back-link" href="../">&larr; Back to Civic, Relief &amp; Field Briefs</a>
+    <article class="story-page">
+      <div class="meta">${safeMeta}</div>
+      <h1>${safeTitle}</h1>
+      <p class="lead">${safeSummary}</p>
+      <p class="body">${safeBody}</p>
+    </article>
+  </main>
+</body>
+</html>`;
   }
 
-  const freshItems = [];
+  const stories = [];
   const seen = new Set();
   for (const it of items) {
     const title = String(it?.title || "").replace(/\s+/g, " ").trim();
@@ -45,15 +79,35 @@ function runPrependCivicCards() {
     if (!key || seen.has(key)) continue;
     seen.add(key);
 
-    const shortCardSummary = (rawSummary || "Regional institutional notice synthesized into a full civic news brief.").slice(0, 210);
-    const fullArticleBody = buildRichBody(it, title.slice(0, 115), rawSummary);
+    const region = String(it?.region || "US & CA").toUpperCase();
+    const sourceName = String(it?.sourceName || "Civic & Institutional Desk").replace(/\s+/g, " ").trim();
+    const category = String(it?.category || it?.kind || "Public Notice & Rule Dispatch").replace(/\s+/g, " ").trim();
+    const impact = String(it?.impact || it?.householdImpact || "Covers public eligibility rules, notice terms, fee relief, service schedules, and household budget impact.").replace(/\s+/g, " ").trim();
+    const cardSummary = (rawSummary || "Regional institutional notice synthesized into a dedicated news brief.").slice(0, 210);
+    const fullArticle = [
+      `${rawSummary || cardSummary}`,
+      `Institutional scope (${region} - ${sourceName}, ${category}): ${impact}`
+    ].join(" ");
+    const slug = slugify(title);
+    const relUrl = `./${slug}/`;
 
-    freshItems.push({
+    stories.push({
       title: title.slice(0, 115),
-      cardSummary: shortCardSummary,
-      fullArticle: fullArticleBody,
-      metaLabel: `${String(it?.region || "US-CA").toUpperCase()} • ${String(it?.sourceName || "Institutional Desk").trim()}`
+      cardSummary,
+      fullArticle,
+      metaLabel: `${region} • ${sourceName} • ${category}`,
+      slug,
+      relUrl
     });
+
+    const storyDir = path.join(civicDir, slug);
+    fs.mkdirSync(storyDir, { recursive: true });
+    fs.writeFileSync(path.join(storyDir, "index.html"), buildArticlePageHtml({
+      title: title.slice(0, 115),
+      cardSummary,
+      fullArticle,
+      metaLabel: `${region} • ${sourceName} • ${category}`
+    }), "utf8");
   }
 
   if (!fs.existsSync(civicHtmlPath)) return 0;
@@ -64,14 +118,10 @@ function runPrependCivicCards() {
   html = html.replace(/<script id="CIVIC_NEWS_MODAL_READER">[\s\S]*?<\/script>\s*/g, "");
   html = html.replace(/<script id="CIVIC_NEWS_CARD_INTERACTION">[\s\S]*?<\/script>\s*/g, "");
 
-  html = html.replace(/\bhref="https?:\/\/[^"]*"/gi, 'href="#story"');
-  html = html.replace(/Read Field Brief[^<]*/gi, "Read Full Story");
-  html = html.replace(/Read News[^<]*/gi, "Read Full Story");
-
   let addedCount = 0;
   const firstArticleMatch = html.match(/<article\b[^>]*>[\s\S]*?<\/article>/i);
-  if (firstArticleMatch && freshItems.length > 0) {
-    const templateArticle = firstArticleMatch[0];
+  if (firstArticleMatch && stories.length > 0) {
+    const templateArticle = firstArticleMatch[0].replace(/\s*onclick="[^"]*"/gi, "");
     const existingArticles = [...html.matchAll(/<article\b[^>]*>[\s\S]*?<\/article>/gi)].map((m) => m[0]);
     const existingKeys = new Set(
       existingArticles.map((art) => {
@@ -80,126 +130,66 @@ function runPrependCivicCards() {
       }).filter(Boolean)
     );
 
-    const newCardsToPrepend = freshItems.filter((it) => !existingKeys.has(normTitle(it.title)));
-    if (newCardsToPrepend.length > 0) {
-      const renderedNewCards = newCardsToPrepend.map((it) => {
+    const newStories = stories.filter((st) => !existingKeys.has(normTitle(st.title)));
+    if (newStories.length > 0) {
+      const renderedNewCards = newStories.map((st) => {
         let card = templateArticle;
-        card = card.replace(/(<h[1-4]\b[^>]*>)([\s\S]*?)(<\/h[1-4]>)/i, `$1${esc(it.title)}$3`);
-        card = card.replace(/(<p\b[^>]*>)([\s\S]*?)(<\/p>)/i, `$1${esc(it.cardSummary)}$3`);
-        card = card.replace(/<\/article>\s*$/i, `<span class="civic-full-story" style="display:none;">${esc(it.fullArticle)}</span><span class="civic-meta-line" style="display:none;">${esc(it.metaLabel)}</span></article>`);
+        card = card.replace(/(<a\b[^>]*\bhref=")[^"]*(")/i, `$1${esc(st.relUrl)}$2`);
+        card = card.replace(/Read Field Brief[^<]*/gi, "Open Story");
+        card = card.replace(/(<h[1-4]\b[^>]*>)([\s\S]*?)(<\/h[1-4]>)/i, `$1${esc(st.title)}$3`);
+        card = card.replace(/(<p\b[^>]*>)([\s\S]*?)(<\/p>)/i, `$1${esc(st.cardSummary)}$3`);
+        card = card.replace(/<article\b([^>]*)>/i, `<article$1 data-story-url="${esc(st.relUrl)}" onclick="if(!event.target.closest('a')){window.location.href=this.getAttribute('data-story-url');}">`);
         return card;
       }).join("\n");
 
       const block = `<!-- PREPENDED_CIVIC_CARDS_START -->\n${renderedNewCards}\n<!-- PREPENDED_CIVIC_CARDS_END -->\n`;
-      html = html.replace(templateArticle, `${block}${templateArticle}`);
-      addedCount = newCardsToPrepend.length;
+      html = html.replace(firstArticleMatch[0], `${block}${firstArticleMatch[0]}`);
+      addedCount = newStories.length;
     }
   }
 
-  // Ensure every existing card also has rich full-story text and direct inline onclick handler
+  // Ensure all cards navigate to their own dedicated story page on click instead of expanding inside the card
   html = html.replace(/<article\b([^>]*)>([\s\S]*?)<\/article>/gi, function (_, attrs, inner) {
+    var hMatch = inner.match(/<h[1-4]\b[^>]*>([\s\S]*?)<\/h[1-4]>/i);
+    var tText = hMatch ? hMatch[1].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim() : "civic-story";
+    var slug = slugify(tText);
+    var relUrl = "./" + slug + "/";
+    var storyDir = path.join(civicDir, slug);
+    if (!fs.existsSync(path.join(storyDir, "index.html"))) {
+      var pMatch = inner.match(/<p\b[^>]*>([\s\S]*?)<\/p>/i);
+      var pText = pMatch ? pMatch[1].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim() : "";
+      fs.mkdirSync(storyDir, { recursive: true });
+      fs.writeFileSync(path.join(storyDir, "index.html"), buildArticlePageHtml({
+        title: tText,
+        cardSummary: pText,
+        fullArticle: pText + " Full institutional notice summary covering rules, eligibility, schedules, and household budget impact.",
+        metaLabel: "Civic & Institutional News Desk"
+      }), "utf8");
+    }
     var cleanAttrs = attrs
       .replace(/\s*onclick="[^"]*"/gi, "")
+      .replace(/\s*data-story-url="[^"]*"/gi, "")
       .replace(/\s*style="([^"]*)"/gi, function (__, s) {
         return ' style="' + s.replace(/cursor\s*:[^;]+;?/gi, "") + 'cursor:pointer;"';
       });
     if (!/style="/i.test(cleanAttrs)) {
       cleanAttrs += ' style="cursor:pointer;"';
     }
-    var hMatch = inner.match(/<h[1-4]\b[^>]*>([\s\S]*?)<\/h[1-4]>/i);
-    var pMatch = inner.match(/<p\b[^>]*>([\s\S]*?)<\/p>/i);
-    var tText = hMatch ? hMatch[1].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim() : "Civic News Dispatch";
-    var pText = pMatch ? pMatch[1].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim() : "";
-    var extra = "";
-    if (!/class="civic-full-story"/i.test(inner)) {
-      var rich = pText
-        ? pText + " Detailed institutional summary covering public notice terms, local eligibility rules, compliance dates, and household budget impact."
-        : "Institutional notice synthesized into a full on-site news report covering public rules, fee relief, and service updates.";
-      extra = '<span class="civic-full-story" style="display:none;">' + esc(rich) + '</span><span class="civic-meta-line" style="display:none;">Civic &amp; Institutional Desk • ' + esc(tText.slice(0, 48)) + '</span>';
-    }
-    return '<article' + cleanAttrs + ' onclick="window.__openCivicCard && window.__openCivicCard(this, event)">' + inner + extra + '</article>';
+    var updatedInner = inner
+      .replace(/\bhref="[^"]*"/gi, 'href="' + esc(relUrl) + '"')
+      .replace(/Read Field Brief[^<]*/gi, "Open Story")
+      .replace(/Read News[^<]*/gi, "Open Story")
+      .replace(/Read Full Story[^<]*/gi, "Open Story");
+    return '<article' + cleanAttrs + ' data-story-url="' + esc(relUrl) + '" onclick="if(!event.target.closest(\'a\')){window.location.href=this.getAttribute(\'data-story-url\');}">' + updatedInner + '</article>';
   });
 
-  const readerScript = `<script id="INLINE_CIVIC_CARD_READER">
-(function () {
-  function buildStoryBox() {
-    var box = document.getElementById("civic-onpage-article-panel");
-    if (box) return box;
-    box = document.createElement("div");
-    box.id = "civic-onpage-article-panel";
-    box.style.cssText = "display:none;margin:16px 0 24px;padding:22px;background:#ffffff;border:1px solid #cbd5e1;border-left:5px solid #0f766e;border-radius:12px;box-shadow:0 8px 24px rgba(15,23,42,0.08);";
-    box.innerHTML = '<div id="civic-onpage-meta" style="font-size:12px;font-weight:700;color:#0f766e;margin-bottom:8px;"></div><h2 id="civic-onpage-title" style="margin:0 0 10px;font-size:20px;line-height:1.35;color:#0f172a;"></h2><div id="civic-onpage-body" style="font-size:15px;line-height:1.65;color:#334155;margin-bottom:16px;"></div><button type="button" id="civic-onpage-close" style="background:#0f172a;color:#fff;border:0;border-radius:8px;padding:8px 16px;font-weight:600;cursor:pointer;">Close Story</button>';
-
-    var target = document.querySelector("article");
-    if (target && target.parentElement) {
-      target.parentElement.insertBefore(box, target);
-    } else {
-      document.body.insertBefore(box, document.body.firstChild);
-    }
-
-    var closeBtn = document.getElementById("civic-onpage-close");
-    if (closeBtn) {
-      closeBtn.onclick = function () {
-        box.style.display = "none";
-      };
-    }
-    return box;
-  }
-
-  window.__openCivicCard = function (cardEl, ev) {
-    try {
-      if (ev) {
-        if (typeof ev.preventDefault === "function") ev.preventDefault();
-        if (typeof ev.stopPropagation === "function") ev.stopPropagation();
-      }
-      var el = cardEl && cardEl.closest ? cardEl.closest("article") : cardEl;
-      if (!el) return false;
-
-      var box = buildStoryBox();
-      var metaEl = document.getElementById("civic-onpage-meta");
-      var titleEl = document.getElementById("civic-onpage-title");
-      var bodyEl = document.getElementById("civic-onpage-body");
-
-      var h = el.querySelector("h1, h2, h3, h4");
-      var p = el.querySelector("p");
-      var fullSpan = el.querySelector(".civic-full-story");
-      var metaSpan = el.querySelector(".civic-meta-line");
-
-      var titleTxt = h ? (h.textContent || "").trim() : "Civic News Brief";
-      var summaryTxt = p ? (p.textContent || "").trim() : "";
-      var fullTxt = fullSpan ? (fullSpan.textContent || "").trim() : "";
-      var metaTxt = metaSpan ? (metaSpan.textContent || "").trim() : "Civic & Institutional News Desk";
-
-      if (metaEl) metaEl.textContent = metaTxt;
-      if (titleEl) titleEl.textContent = titleTxt;
-      if (bodyEl) bodyEl.textContent = fullTxt || summaryTxt || (el.textContent || "").replace(/\s+/g, " ").trim();
-
-      box.style.display = "block";
-      if (typeof box.scrollIntoView === "function") {
-        box.scrollIntoView({ behavior: "smooth", block: "nearest" });
-      }
-    } catch (err) {
-      console.error("Civic card click error:", err);
-    }
-    return false;
-  };
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", buildStoryBox);
-  } else {
-    buildStoryBox();
-  }
-})();
-</script>`
-
-  html = html.includes("</body>") ? html.replace("</body>", readerScript + "\n</body>") : html + readerScript;
   fs.writeFileSync(civicHtmlPath, html, "utf8");
   return addedCount;
 }
 
 if (require.main === module) {
   const added = runPrependCivicCards();
-  console.log("Updated rich on-page news view & prepended count:", added);
+  console.log("Generated dedicated story pages & wired card navigation. New cards:", added);
 }
 
 module.exports = { runPrependCivicCards };
