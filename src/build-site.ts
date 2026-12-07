@@ -29,12 +29,15 @@ function finalizeSiteTabsAndBriefs(): void {
       html = `${bar}\n${html}`;
     }
     if (t.file.endsWith(path.join("civic-briefs", "index.html")) && civicPhotoPool.length > 0) {
+      const cleanPool = civicPhotoPool.filter((u) => !/tracking|pixel|npr-rss-pixel/i.test(u));
+      const activePool = cleanPool.length > 0 ? cleanPool : civicPhotoPool;
       let pIdx = 0;
-      html = html.replace(/<div[^>]*>(?:(?!<\/div>)[\s\S])*?Civic &amp; Relief Brief[\s\S]*?<\/div>\s*<\/div>/gi, () => {
-        const pic = civicPhotoPool[pIdx % civicPhotoPool.length];
+      html = html.replace(/<img\b[^>]*src=["']data:image\/svg\+xml[^"']*["'][^>]*>/gi, () => {
+        const pic = activePool[pIdx % activePool.length];
         pIdx++;
-        return '<div style="width:100%;height:190px;overflow:hidden;border-radius:10px 10px 0 0;background:#0f172a;"><img src="' + pic + '" alt="Brief photo" style="width:100%;height:100%;object-fit:cover;display:block;"></div>';
+        return '<img src="' + pic + '" alt="Civic and relief brief" style="width:100%;height:170px;object-fit:cover;border-radius:8px;display:block;">';
       });
+    });
       html = html.replace(/<div\s+style="max-width:1200px;margin:14px auto 0;padding:0 20px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;">[\s\S]*?<\/div>\s*/gi, "");
     }
     fs.writeFileSync(t.file, html, "utf8");
