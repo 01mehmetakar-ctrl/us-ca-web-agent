@@ -65,11 +65,87 @@ async function fetchLocalCitizenFeeds(): Promise<Array<{ title: string; link: st
 
 async function syncLocalCitizenBriefs(): Promise<void> {
   try {
-    const localItems = await fetchLocalCitizenFeeds();
+    const rawLocalItems = await fetchLocalCitizenFeeds();
+    const localItems = rawLocalItems.map((it: any) => buildCatchyCitizenNewsItem(it));
+    try {
+      if (fs.existsSync(DATA_PATH)) {
+        const st = JSON.parse(fs.readFileSync(DATA_PATH, "utf8"));
+        const arr = Array.isArray(st) ? st : (Array.isArray(st?.topics) ? st.topics : []);
+        for (const newsIt of localItems.slice(0, 6)) {
+          const slugBase = newsIt.title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 64);
+          if (!arr.some((x: any) => String(x?.title || "").toLowerCase() === newsIt.title.toLowerCase())) {
+            arr.unshift({
+              id: "local-" + slugBase,
+              slug: slugBase,
+              title: newsIt.title,
+              summary: newsIt.summary,
+              region: newsIt.region,
+              source: newsIt.source,
+              url: newsIt.url,
+              score: newsIt.score,
+              updatedAt: new Date().toISOString()
+            });
+          }
+        }
+        if (Array.isArray(st)) {
+          fs.writeFileSync(DATA_PATH, JSON.stringify(arr.slice(0, 80), null, 2), "utf8");
+        } else if (st && Array.isArray(st.topics)) {
+          st.topics = arr.slice(0, 80);
+          fs.writeFileSync(DATA_PATH, JSON.stringify(st, null, 2), "utf8");
+        }
+      }
+    } catch (_) {}
     const outPath = path.join(ROOT, "data", "local-civic-briefs.json");
     fs.writeFileSync(outPath, JSON.stringify({ updatedAt: new Date().toISOString(), count: localItems.length, items: localItems.slice(0, 25) }, null, 2), "utf8");
     console.log("Local citizen/rebate briefs synced:", localItems.length);
   } catch (_) {}
+}
+
+
+function buildCatchyCitizenNewsItem(raw: any): {
+  title: string;
+  originalTitle: string;
+  summary: string;
+  region: "us" | "ca";
+  category: string;
+  url: string;
+  source: string;
+  score: number;
+  isLocalCitizenNews: boolean;
+} {
+  const origTitle = String(raw?.title || "Local Citizen Notice").trim();
+  const origSummary = String(raw?.summary || raw?.description || "").trim();
+  const combined = `${origTitle} ${origSummary}`;
+  const reg: "us" | "ca" = /\b(canada|canadian|ontario|quebec|bc|vancouver|toronto|alberta|cpp|health canada)\b/i.test(combined) || raw?.region === "ca" ? "ca" : "us";
+
+  let catchyTitle = origTitle;
+  if (/\b(garbage|waste|trash|sanitation)\b.*\b(refund|rebate|tax|fee|credit)\b|\b(refund|rebate)\b.*\b(garbage|waste|trash|sanitation)\b/i.test(combined)) {
+    catchyTitle = `Municipality Garbage Tax & Fee Refund: What Residents Need to Know — ${origTitle}`;
+  } else if (/\b(property tax|municipal tax|local tax|city tax)\b.*\b(refund|rebate|relief|credit|waiver)\b/i.test(combined)) {
+    catchyTitle = `Local Property Tax Relief & Refund Alert for Households — ${origTitle}`;
+  } else if (/\b(water|hydro|utility|electric|power|heating|bill)\b.*\b(refund|rebate|relief|discount|assistance|credit)\b/i.test(combined)) {
+    catchyTitle = `Utility & Bill Relief Notice: Residents Can Claim Savings — ${origTitle}`;
+  } else if (/\b(refund|rebate|settlement|claim|grant|benefit|subsidy)\b/i.test(combined)) {
+    catchyTitle = `Citizen Relief & Refund Watch: ${origTitle}`;
+  }
+
+  const enrichedSummary = origSummary
+    ? `Local bulletin coverage: ${origSummary.slice(0, 220)}${origSummary.length > 220 ? "..." : ""}`
+    : `Published local/institutional notice converted into a citizen brief from ${raw?.source || "official feed"}.`;
+
+  const baseScore = scoreLocalCitizenItem({ ...raw, title: catchyTitle, summary: enrichedSummary });
+
+  return {
+    title: catchyTitle,
+    originalTitle: origTitle,
+    summary: enrichedSummary,
+    region: reg,
+    category: "civic-relief",
+    url: String(raw?.link || raw?.url || "https://www.ftc.gov/news-events/news/press-releases"),
+    source: String(raw?.source || "Local Civic Bulletin"),
+    score: Math.max(baseScore, 190),
+    isLocalCitizenNews: true
+  };
 }
 
 // === END LOCAL CITIZEN RULES ===
