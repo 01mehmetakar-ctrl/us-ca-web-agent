@@ -100,6 +100,18 @@ function filterCivicBriefHtml(html: string): string {
   });
 }
 
+const CIVIC_RE = /\b(tax|refund|rebate|relief|benefit|discount|healthcare|hospital|clinic|insurance|court|fine|fee|municipal|local government|tenant|rent|eviction|consumer|utility|hydro|electricity|bill|affordability|senior|disability)\b/i;
+const NOISE_LOW_RE = /\b(pizzagate|streamer|disneyland|eurovision|wiretap|celebrity|gossip|tabloid|viral stunt|mammogram|seniors' deals|kyiv|israel|pakistan|canary islands)\b/i;
+
+function filterCivicArticlesStrict(html: string): string {
+  return html.replace(/<article\b[\s\S]*?<\/article>/gi, (article) => {
+    const plain = article.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+    if (NOISE_LOW_RE.test(plain)) return "";
+    if (!CIVIC_RE.test(plain)) return "";
+    return article;
+  });
+}
+
 function finalizeSiteTabsAndBriefs(): void {
   const civicNamedPool: NamedPhoto[] = [
     { name: "civic-01-team-collab", url: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80" },
@@ -167,6 +179,9 @@ function finalizeSiteTabsAndBriefs(): void {
       html = `${bar}\n${html}`;
     }
     html = applyUniqueNamedPhotos(html, civicNamedPool, t.offset);
+    if (t.file.endsWith(path.join("civic-briefs", "index.html"))) {
+      html = filterCivicArticlesStrict(html);
+    }
     fs.writeFileSync(t.file, html, "utf8");
   }
 }

@@ -629,7 +629,7 @@ const GENERIC_BOILERPLATE_RE = /(Key developments, policy impact, and why public
 const CA_KEYWORDS_RE = /\b(canada|canadian|ottawa|toronto|vancouver|montreal|carney|poilievre|rcmp|cbc|ontario|quebec|alberta|manitoba|cpp|bill[-\s]?c-?39)\b/i;
 const US_KEYWORDS_RE = /\b(us|u\.s\.|america|american|washington|trump|biden|congress|senate|white house|pentagon|fort hood|nidal hasan|centcom|nvidia)\b/i;
 const NICHE_HIGH_RE = /\b(housing|affordability|rent|mortgage|healthcare|health care|wait times|er|hospital|economy|economic|jobs|unemployment|inflation|cost of living|tariff|tariffs|trade|oil|bill|legislation|senate|congress|parliament|policy)\b/i;
-const NOISE_LOW_RE = /\b(pizzagate|streamer|disneyland|eurovision|wiretap|celebrity|gossip|tabloid|viral stunt|mammogram|seniors' deals|detained by ice)\b/i;
+const NOISE_LOW_RE = /\b(pizzagate|streamer|disneyland|eurovision|wiretap|celebrity|gossip|tabloid|viral stunt|mammogram|seniors' deals|kyiv|israel|pakistan|canary islands)\b/i;
 
 function stripClickbaitPrefix(title: string): string {
   return String(title || "")
@@ -703,24 +703,16 @@ async function loadVerifiedMetricsMap(): Promise<Record<string, { views?: number
   return map;
 }
 
-function scoreTopicNiche(item: { title?: string; summary?: string; category?: string; region?: string; url?: string }): { niche: string; civicScore: number; isCivic: boolean } {
-  const text = `${item.title || ""} ${item.summary || ""} ${item.category || ""} ${item.url || ""}`.toLowerCase();
-  const region = `${item.region || ""}`.toLowerCase();
-  const foreignBlock = /\bisrael\b|\beisenkot\b|\bgaza\b|\bukraine\b|\bkyiv\b|\brussia\b|\biran\b|\bchina\b|\bmodi\b|\bcanary islands\b|\bworld title\b|\bwheelchair rugby\b|\bnhl\b|\bsuicide\b|\bshooting\b|\bfiring squad\b|\bexploitation\b/i;
-  const civicPillars = [
-    /tax refund|tax credit|rebate|fee waiver|wage relief|benefit|assistance|cpp|pension|affordability|housing|cost of living|child care|healthcare|health care|hospital|clinic|medicare|medicaid|prescription|patient|insurance/i,
-    /municipal court|local court|district court|small claims|consumer protection|consumer rights|tenant|landlord|utility|water bill|power grid|transit|public transit|infrastructure|city council|mayor|municipality|zoning|permit/i
-  ];
-  const usCaSignal = /\bus\b|\bu\.s\.\b|united states|canada|canadian|ontario|quebec|toronto|vancouver|ottawa|alberta|manitoba|congress|senate|white house|federal|state|province|municipal|city/i.test(`${text} ${region}`);
-  let civicScore = 0;
-  for (const rx of civicPillars) {
-    const matches = text.match(new RegExp(rx.source, "gi"));
-    if (matches) civicScore += matches.length * 10;
-  }
-  if (usCaSignal) civicScore += 8;
-  if (foreignBlock.test(text)) civicScore -= 40;
-  const isCivic = civicScore >= 12 && !foreignBlock.test(text);
-  return { niche: isCivic ? "civic" : "general", civicScore, isCivic };
+const CIVIC_RE = /\b(tax|refund|rebate|relief|benefit|discount|healthcare|hospital|clinic|insurance|court|fine|fee|municipal|local government|tenant|rent|eviction|consumer|utility|hydro|electricity|bill|affordability|senior|disability)\b/i;
+
+function scoreTopicNiche(item: any): number {
+  const txt = typeof item === "string"
+    ? item
+    : `${item?.title || ""} ${item?.summary || ""} ${Array.isArray(item?.tags) ? item.tags.join(" ") : (item?.category || "")} ${item?.url || ""} ${item?.region || ""}`;
+  let s = 0;
+  if (CIVIC_RE.test(txt)) s += 40;
+  if (NOISE_LOW_RE.test(txt)) s -= 30;
+  return s;
 }
 
 function buildFallbackCleanSummary(t: any, cleanTitle: string): string {
