@@ -1,14 +1,13 @@
 
+
 function insertCivicTopTabs(s: string): string {
-  if (typeof s !== "string" || s.includes('href="/civic-briefs/"')) return s;
+  if (typeof s !== "string") return s;
   const bar = "<div id=\"civic-top-tabs\" style=\"max-width:1200px;margin:14px auto 0;padding:0 20px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;\"><a href=\"/\" style=\"padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;background:#111827;color:#ffffff;\">1. Agenda Feed</a><a href=\"/civic-briefs/\" style=\"padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;background:#0f766e;color:#ffffff;\">2. Civic, Relief &amp; Field Briefs</a></div>";
-  if (/US &amp; Canada Debate &amp; Agenda Briefs|US & Canada Debate & Agenda Briefs/i.test(s)) {
-    return s.replace(/(US &amp; Canada Debate &amp; Agenda Briefs|US & Canada Debate & Agenda Briefs)/i, bar + "\n$1");
-  }
-  if (/<body[^>]*>/i.test(s)) {
-    return s.replace(/(<body[^>]*>)/i, "$1\n" + bar);
-  }
-  return bar + "\n" + s;
+  let out = s.replace(/<title>([\s\S]*?)<\/title>/i, (_, inner) => "<title>" + inner.replace(/<div id="civic-top-tabs"[\s\S]*?<\/div>\s*/gi, "").trim() + "</title>");
+  out = out.replace(/<div id="civic-top-tabs"[\s\S]*?<\/div>\s*/gi, "");
+  if (/<div class="wrap"[^>]*>/i.test(out)) return out.replace(/(<div class="wrap"[^>]*>)/i, "$1\n  " + bar);
+  if (/<body[^>]*>/i.test(out)) return out.replace(/(<body[^>]*>)/i, "$1\n" + bar);
+  return bar + "\n" + out;
 }
 
 
