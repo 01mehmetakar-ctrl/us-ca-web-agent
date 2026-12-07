@@ -1190,6 +1190,8 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
   console.log("GROWTH_RULES:", extraNotes.join(" | "));
   const activeLayout = applyHighTrafficLayoutProfile(state, critique);
   console.log("LAYOUT_PROFILE:", activeLayout, "-", state.layoutProfileReason);
+
+  try { const { createRequire } = require("module"); const _req = createRequire(__filename); const { runPrependCivicCards } = _req("../scripts/prepend-civic-cards.cjs"); const _added = runPrependCivicCards(); if (_added > 0) console.log("Prepended " + _added + " new civic card(s) at /civic-briefs/"); } catch (_) {}
   const growthLogs = runGrowthEngine(state, critique);
   const fallbackFilled = ensureTopicImages(state);
   if (fallbackFilled > 0) console.log("MEDIA_FALLBACK_FILLED:", fallbackFilled);
