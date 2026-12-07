@@ -9,9 +9,21 @@ function slugify(text) {
     .slice(0, 72) || "civic-brief";
 }
 
-function collectLocalImages(publicDir) {
+function normalizeImageSrc(rawSrc, publicDir) {
+  const s = String(rawSrc || "").trim();
+  if (!s) return "";
+  if (/^https?:\/\//i.test(s)) return s;
+  const cleaned = s.replace(/^(\.\.\/)+/, "").replace(/^\.\//, "").replace(/^\/+/, "");
+  const candidate = path.join(publicDir, cleaned);
+  if (fs.existsSync(candidate) && fs.statSync(candidate).isFile()) {
+    return "/" + cleaned.replace(/\\/g, "/");
+  }
+  return s.startsWith("/") ? s : ("/" + cleaned.replace(/\\/g, "/"));
+}
+
+function collectAllImages(publicDir) {
   const found = [];
-  const skipDirs = new Set(["node_modules", ".git", "civic-briefs"]);
+  const skipDirs = new Set(["node_modules", ".git"]);
   function walk(dir, relPrefix) {
     if (!fs.existsSync(dir)) return;
     const entries = fs.readdirSync(dir, { withFileTypes: true });
@@ -29,24 +41,6 @@ function collectLocalImages(publicDir) {
   }
   walk(publicDir, "");
   return found;
-}
-
-function findReferenceArticleHtml(publicDir) {
-  for (const regionDir of ["us", "ca"]) {
-    const fullRegion = path.join(publicDir, regionDir);
-    if (!fs.existsSync(fullRegion)) continue;
-    const subs = fs.readdirSync(fullRegion, { withFileTypes: true }).filter((d) => d.isDirectory());
-    for (const s of subs) {
-      const candidate = path.join(fullRegion, s.name, "index.html");
-      if (fs.existsSync(candidate)) {
-        const content = fs.readFileSync(candidate, "utf8");
-        if (/Key Perspectives/i.test(content) && /Full Context/i.test(content)) {
-          return content;
-        }
-      }
-    }
-  }
-  return "";
 }
 
 function runPrependCivicCards() {
@@ -73,24 +67,20 @@ function runPrependCivicCards() {
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
 
-  const images = collectLocalImages(publicDir);
-  const refHtml = findReferenceArticleHtml(publicDir);
+  const images = collectAllImages(publicDir);
+  const civicHtmlBefore = fs.existsSync(civicHtmlPath) ? fs.readFileSync(civicHtmlPath, "utf8") : "";
+  const cardImagesBySlug = new Map();
 
-  let refHead = "";
-  let refTopNav = "";
-  let refCardCss = "";
-  if (refHtml) {
-    const headMatch = refHtml.match(/<head[^>]*>([\s\S]*?)<\/head>/i);
-    if (headMatch) {
-      refHead = headMatch[1].replace(/<title>[\s\S]*?<\/title>/i, "");
-    }
-    const navMatch = refHtml.match(/<(nav|header)[^>]*>[\s\S]*?<\/(nav|header)>/i);
-    if (navMatch) {
-      refTopNav = navMatch[0];
-    }
-    const styleMatch = refHtml.match(/<style[^>]*>([\s\S]*?)<\/style>/i);
-    if (styleMatch) {
-      refCardCss = styleMatch[1];
+  for (const m of civicHtmlBefore.matchAll(/<article\b[^>]*>([\s\S]*?)<\/article>/gi)) {
+    const inner = m[1];
+    const hMatch = inner.match(/<h[1-4]\b[^>]*>([\s\S]*?)<\/h[1-4]>/i);
+    const imgMatch = inner.match(/<img\b[^>]*\bsrc="([^"]+)"/i);
+    if (hMatch && imgMatch) {
+      const t = hMatch[1].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+      const normImg = normalizeImageSrc(imgMatch[1], publicDir);
+      if (t && normImg) {
+        cardImagesBySlug.set(slugify(t), normImg);
+      }
     }
   }
 
@@ -112,10 +102,12 @@ function runPrependCivicCards() {
     const category = String(it?.category || it?.kind || "Public Notice & Rule Dispatch").replace(/\s+/g, " ").trim();
     const impact = String(it?.impact || it?.householdImpact || "Covers public eligibility rules, notice terms, fee relief, service schedules, and direct household budget impact.").replace(/\s+/g, " ").trim();
     const lead = summary || "Regional public and semi-public institutions published an updated notice affecting residents, local rules, and household costs.";
-    const heroImg = images.length > 0 ? images[idx % images.length] : "";
-    const secondImg = images.length > 0 ? images[(idx + 1) % images.length] : heroImg;
     const slug = slugify(title);
     const relUrl = `./${slug}/`;
+
+    const explicitImg = it?.image || it?.imageUrl || cardImagesBySlug.get(slug) || "";
+    const heroImg = normalizeImageSrc(explicitImg, publicDir) || (images.length > 0 ? images[idx % images.length] : "");
+    const secondImg = images.length > 0 ? images[(idx + 1) % images.length] : heroImg;
 
     const words = title.toLowerCase().replace(/[^a-z0-9\s]+/g, " ").split(/\s+/).filter((w) => w.length > 3).slice(0, 4);
     const tags = [
@@ -153,16 +145,11 @@ function runPrependCivicCards() {
 
     const tagHtml = story.tags.map((tg) => `<span class="pill-tag">${esc(tg)}</span>`).join("\n");
     const heroBlock = story.heroImg
-      ? `<div class="hero-media"><img src="${esc(story.heroImg)}" alt="${esc(story.title)}" /></div>`
+      ? `<div class="hero-media"><img src="${esc(story.heroImg)}" alt="${esc(story.title)}" loading="eager" /></div>`
       : "";
     const secondMediaBlock = story.secondImg
-      ? `<div class="secondary-media"><img src="${esc(story.secondImg)}" alt="${esc(story.title)} context" /><div class="media-caption-box"><div class="media-kicker">INSTITUTIONAL &amp; POLICY BRIEFING</div><div class="media-sub">Broader civic and institutional context surrounding the notice and household impact.</div></div></div>`
+      ? `<div class="secondary-media"><img src="${esc(story.secondImg)}" alt="${esc(story.title)} context" loading="lazy" /><div class="media-caption-box"><div class="media-kicker">INSTITUTIONAL &amp; POLICY BRIEFING</div><div class="media-sub">Broader civic and institutional context surrounding the notice and household impact.</div></div></div>`
       : "";
-
-    const defaultNav = `<nav class="top-nav"><a href="../">All Briefs</a><a href="../?region=us">United States</a><a href="../?region=ca">Canada</a></nav>`;
-    const topNavHtml = refTopNav
-      ? refTopNav.replace(/href="\//g, 'href="/')
-      : defaultNav;
 
     return `<!DOCTYPE html>
 <html lang="en">
@@ -170,17 +157,15 @@ function runPrependCivicCards() {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${esc(story.title)} — Civic, Relief &amp; Field Briefs</title>
-  ${refHead}
   <style>
-    ${refCardCss}
     body { margin: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f4f6f9; color: #0f172a; line-height: 1.65; }
     .page-shell { max-width: 820px; margin: 24px auto 56px; padding: 0 18px; }
-    .top-nav, nav.top-nav { display: flex; gap: 16px; align-items: center; margin-bottom: 16px; font-size: 14px; font-weight: 600; }
-    .top-nav a, nav.top-nav a { color: #334155; text-decoration: none; }
-    .top-nav a:hover, nav.top-nav a:hover { color: #0f172a; }
+    .top-nav { display: flex; gap: 16px; align-items: center; margin-bottom: 16px; font-size: 14px; font-weight: 600; }
+    .top-nav a { color: #334155; text-decoration: none; }
+    .top-nav a:hover { color: #0f172a; }
     .story-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04); }
-    .hero-media { margin-bottom: 18px; border-radius: 12px; overflow: hidden; background: #e2e8f0; }
-    .hero-media img { display: block; width: 100%; max-height: 400px; object-fit: cover; }
+    .hero-media { margin-bottom: 18px; border-radius: 12px; overflow: hidden; background: #e2e8f0; min-height: 220px; }
+    .hero-media img { display: block; width: 100%; max-height: 420px; object-fit: cover; }
     .meta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 10px; font-size: 13px; color: #64748b; }
     .region-badge { background: #1d4ed8; color: #ffffff; font-weight: 700; font-size: 12px; padding: 3px 10px; border-radius: 999px; }
     .story-title { margin: 0 0 10px; font-size: 2rem; line-height: 1.22; font-weight: 800; color: #0f172a; }
@@ -205,7 +190,7 @@ function runPrependCivicCards() {
 </head>
 <body>
   <div class="page-shell">
-    ${topNavHtml}
+    <nav class="top-nav"><a href="../">All Briefs</a><a href="../?region=us">United States</a><a href="../?region=ca">Canada</a></nav>
     <article class="story-card">
       ${heroBlock}
       <div class="meta-row">
@@ -274,9 +259,6 @@ function runPrependCivicCards() {
 
   let html = fs.readFileSync(civicHtmlPath, "utf8");
   html = html.replace(/<!-- PREPENDED_CIVIC_CARDS_START -->[\s\S]*?<!-- PREPENDED_CIVIC_CARDS_END -->\s*/g, "");
-  html = html.replace(/<script id="INLINE_CIVIC_CARD_READER">[\s\S]*?<\/script>\s*/g, "");
-  html = html.replace(/<script id="CIVIC_NEWS_MODAL_READER">[\s\S]*?<\/script>\s*/g, "");
-  html = html.replace(/<script id="CIVIC_NEWS_CARD_INTERACTION">[\s\S]*?<\/script>\s*/g, "");
 
   let addedCount = 0;
   const firstArticleMatch = html.match(/<article\b[^>]*>[\s\S]*?<\/article>/i);
@@ -299,6 +281,9 @@ function runPrependCivicCards() {
         card = card.replace(/Open Story[^<]*/gi, "Open Brief");
         card = card.replace(/(<h[1-4]\b[^>]*>)([\s\S]*?)(<\/h[1-4]>)/i, `$1${esc(st.title)}$3`);
         card = card.replace(/(<p\b[^>]*>)([\s\S]*?)(<\/p>)/i, `$1${esc(st.lead.slice(0, 185))}$3`);
+        if (st.heroImg) {
+          card = card.replace(/(<img\b[^>]*\bsrc=")[^"]*(")/i, `$1${esc(st.heroImg)}$2`);
+        }
         return card;
       }).join("\n");
 
@@ -315,6 +300,8 @@ function runPrependCivicCards() {
     var relUrl = "./" + slug + "/";
     var storyDir = path.join(civicDir, slug);
     var storyFile = path.join(storyDir, "index.html");
+    var imgMatch = inner.match(/<img\b[^>]*\bsrc="([^"]+)"/i);
+    var cardImg = imgMatch ? normalizeImageSrc(imgMatch[1], publicDir) : (images.length > 0 ? images[0] : "");
     if (!fs.existsSync(storyFile)) {
       var pMatch = inner.match(/<p\b[^>]*>([\s\S]*?)<\/p>/i);
       var pText = pMatch ? pMatch[1].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim() : "Regional public and institutional brief.";
@@ -326,8 +313,8 @@ function runPrependCivicCards() {
         sourceName: "Civic & Institutional Desk",
         category: "Public Notice & Rule Dispatch",
         impact: "Covers public eligibility rules, notice terms, fee relief, service schedules, and direct household budget impact.",
-        heroImg: images.length > 0 ? images[0] : "",
-        secondImg: images.length > 1 ? images[1] : (images[0] || ""),
+        heroImg: cardImg || (images.length > 0 ? images[0] : ""),
+        secondImg: images.length > 1 ? images[1] : (cardImg || ""),
         tags: ["civic notice", "policy & agenda analysis", "household budget"],
         slug: slug,
         relUrl: relUrl
@@ -357,7 +344,7 @@ function runPrependCivicCards() {
 
 if (require.main === module) {
   const added = runPrependCivicCards();
-  console.log("Generated full editorial brief pages & wired cards. New cards:", added);
+  console.log("Updated hero images & editorial brief pages. New cards:", added);
 }
 
 module.exports = { runPrependCivicCards };
