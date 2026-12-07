@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T08:56:51.624Z",
-  "totalTopics": 68,
+  "generatedAt": "2026-12-07T09:10:16.245Z",
+  "totalTopics": 73,
   "report": [
     {
       "query": "US housing affordability 2026",
@@ -94,20 +94,20 @@
           ]
         },
         {
-          "id": "ca-manitoba-premier-polls-as-most-popular-in-canada-albertas-leader",
+          "id": "ca-all-signs-point-to-bank-of-canada-raising-interest-rates-this-we",
           "region": "ca",
-          "slug": "manitoba-premier-polls-as-most-popular-in-canada-albertas-leader",
-          "title": "Manitoba premier polls as most popular in Canada;",
+          "slug": "all-signs-point-to-bank-of-canada-raising-interest-rates-this-we",
+          "title": "All signs point to Bank of Canada raising interest rates this week",
           "score": 11,
           "matched": [
             "canada"
           ]
         },
         {
-          "id": "ca-indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f",
+          "id": "ca-manitoba-premier-polls-as-most-popular-in-canada-albertas-leader",
           "region": "ca",
-          "slug": "indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f",
-          "title": "India's Modi to visit Canada Dec. 11-12 as countries",
+          "slug": "manitoba-premier-polls-as-most-popular-in-canada-albertas-leader",
+          "title": "Manitoba premier polls as most popular in Canada;",
           "score": 11,
           "matched": [
             "canada"
