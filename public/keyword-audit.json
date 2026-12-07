@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T08:37:43.679Z",
-  "totalTopics": 67,
+  "generatedAt": "2026-12-07T08:46:23.087Z",
+  "totalTopics": 68,
   "report": [
     {
       "query": "US housing affordability 2026",
@@ -170,6 +170,18 @@
       ],
       "topMatches": [
         {
+          "id": "us-supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter",
+          "region": "us",
+          "slug": "supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter",
+          "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood",
+          "score": 12,
+          "matched": [
+            "federal",
+            "policy",
+            "changes"
+          ]
+        },
+        {
           "id": "us-week-in-politics-jensen-huangs-senate-hearing-sticking-points-on",
           "region": "us",
           "slug": "week-in-politics-jensen-huangs-senate-hearing-sticking-points-on",
@@ -186,18 +198,6 @@
           "region": "us",
           "slug": "historian-alexander-avia-examines-trump-administration-policies",
           "title": "Historian Alexander Aviña examines Trump administration",
-          "score": 12,
-          "matched": [
-            "federal",
-            "policy",
-            "changes"
-          ]
-        },
-        {
-          "id": "us-democrats-learned-lessons-about-investigating-trump-can-they-app",
-          "region": "us",
-          "slug": "democrats-learned-lessons-about-investigating-trump-can-they-app",
-          "title": "Democrats learned lessons about investigating Trump. Can",
           "score": 12,
           "matched": [
             "federal",
