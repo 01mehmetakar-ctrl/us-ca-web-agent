@@ -1,5 +1,6 @@
 
 
+
 function insertCivicTopTabs(s: string): string {
   if (typeof s !== "string") return s;
   const bar = "<div id=\"civic-top-tabs\" style=\"max-width:1200px;margin:14px auto 0;padding:0 20px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;\"><a href=\"/\" style=\"padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;background:#111827;color:#ffffff;\">1. Agenda Feed</a><a href=\"/civic-briefs/\" style=\"padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;background:#0f766e;color:#ffffff;\">2. Civic, Relief &amp; Field Briefs</a></div>";
