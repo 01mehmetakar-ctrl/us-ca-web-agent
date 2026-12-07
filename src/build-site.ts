@@ -240,6 +240,9 @@ function finalizeSiteTabsAndBriefs(): void {
       html = filterCivicArticlesStrict(html);
       html = prioritizeUniqueLocalFirstOnCivicHtml(html);
 }
+    if (t.file.endsWith(path.join("civic-briefs", "index.html"))) {
+      html = renderSynthesizedCivicCardsOnPage(html);
+    }
     fs.writeFileSync(t.file, html, "utf8");
   }
 }
