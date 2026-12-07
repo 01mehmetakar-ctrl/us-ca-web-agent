@@ -30,7 +30,7 @@ function finalizeSiteTabsAndBriefs(): void {
     }
     if (t.file.endsWith(path.join("civic-briefs", "index.html")) && civicPhotoPool.length > 0) {
       let pIdx = 0;
-      html = html.replace(/<div[^>]*>(?:(?!<\/div>)[\s\S])*?Auto-generated editorial card[\s\S]*?<\/div>\s*<\/div>/gi, () => {
+      html = html.replace(/<div[^>]*>(?:(?!<\/div>)[\s\S])*?Civic &amp; Relief Brief[\s\S]*?<\/div>\s*<\/div>/gi, () => {
         const pic = civicPhotoPool[pIdx % civicPhotoPool.length];
         pIdx++;
         return '<div style="width:100%;height:190px;overflow:hidden;border-radius:10px 10px 0 0;background:#0f172a;"><img src="' + pic + '" alt="Brief photo" style="width:100%;height:100%;object-fit:cover;display:block;"></div>';
