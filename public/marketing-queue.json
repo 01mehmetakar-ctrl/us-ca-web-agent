@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-12-07T09:10:04.794Z",
+  "generatedAt": "2026-12-07T09:16:07.910Z",
   "count": 12,
   "campaigns": [
     {
       "rank": 1,
       "region": "US",
-      "distScore": 120,
-      "angle": "policy",
-      "title": "US chips bill draws backlash",
-      "slug": "us-chips-bill-draws-backlash",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
+      "distScore": 121,
+      "angle": "regional",
+      "title": "Is U.S. Housing Affordability a Supply or Rate Problem?",
+      "slug": "housing-affordability-debate",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "us-civic-policy-forums",
+      "nicheSignalSource": "us-state-and-metro-boards",
       "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
+        "us-state-and-metro-boards",
+        "local-environmental-and-grid-forums",
+        "regional-archive-and-sighting-logs",
+        "community-newsletter-and-social-notes"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"US chips bill draws backlash\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across us-civic-policy-forums and x-and-policy-news-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+        "cycle1_initialBrief": "Initial brief & core context for \"Is U.S. Housing Affordability a Supply or Rate Problem?\" (US, regional).",
+        "cycle2_precedentAndEvidence": "Cross-checks current local developments against earlier regional records, historical baselines, and prior project/incident cycles",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across us-state-and-metro-boards and local-environmental-and-grid-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"US chips bill draws backlash\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"US chips bill draws backlash\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
-        "shortSocialNote": "[US Policy] \"US chips bill draws backlash\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/"
+        "threadValueReply": "\"Is U.S. Housing Affordability a Supply or Rate Problem?\" reads differently beside earlier US records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Is U.S. Housing Affordability a Supply or Rate Problem?\" (us-state-and-metro-boards / local-environmental-and-grid-forums): what earlier US cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
+        "shortSocialNote": "[US Regional] \"Is U.S. Housing Affordability a Supply or Rate Problem?\" — precedents & evidence: https://us-ca-agenda.pages.dev/us/housing-affordability-debate/"
       },
       "gradualLevel": "level-1-gradual-core"
     },
     {
       "rank": 2,
       "region": "CA",
-      "distScore": 118,
+      "distScore": 119,
       "angle": "regional",
       "title": "Liberal government will defend Bill C-39 in court, if",
       "slug": "liberal-government-will-defend-bill-c-39-in-court-if-necessary-s",
@@ -71,11 +71,11 @@
     {
       "rank": 3,
       "region": "US",
-      "distScore": 117,
+      "distScore": 118,
       "angle": "policy",
-      "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood",
-      "slug": "supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter/",
+      "title": "US chips bill draws backlash",
+      "slug": "us-chips-bill-draws-backlash",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "public-records-and-hearings-log",
       "multiPlatformChannels": [
@@ -85,9 +85,75 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Supreme Court upholds execution of Nidal Hasan, Fort Hood\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"US chips bill draws backlash\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "On \"US chips bill draws backlash\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"US chips bill draws backlash\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
+        "shortSocialNote": "[US Policy] \"US chips bill draws backlash\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/"
+      },
+      "gradualLevel": "level-1-gradual-core"
+    },
+    {
+      "rank": 4,
+      "region": "CA",
+      "distScore": 117,
+      "angle": "regional",
+      "title": "Student on the hook for $10K after challenging bad grade on ethics exam in court",
+      "slug": "student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "ca-social-and-digest-channels",
+      "multiPlatformChannels": [
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Student on the hook for $10K after challenging bad grade on ethics exam in court\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across ca-social-and-digest-channels and provincial-and-municipal-discussion-boards with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Student on the hook for $10K after challenging bad grade on ethics exam in court\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Student on the hook for $10K after challenging bad grade on ethics exam in court\" (ca-social-and-digest-channels / provincial-and-municipal-discussion-boards): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/",
+        "shortSocialNote": "[CA Regional] \"Student on the hook for $10K after challenging bad grade on ethics exam in court\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/"
+      },
+      "gradualLevel": "level-1-gradual-core"
+    },
+    {
+      "rank": 5,
+      "region": "US",
+      "distScore": 115,
+      "angle": "policy",
+      "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood",
+      "slug": "supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "us-civic-policy-forums",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Supreme Court upholds execution of Nidal Hasan, Fort Hood\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across us-civic-policy-forums and x-and-policy-news-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -96,54 +162,21 @@
       },
       "returnDrafts": {
         "threadValueReply": "On \"Supreme Court upholds execution of Nidal Hasan, Fort Hood\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Supreme Court upholds execution of Nidal Hasan, Fort Hood\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Supreme Court upholds execution of Nidal Hasan, Fort Hood\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter/",
         "shortSocialNote": "[US Policy] \"Supreme Court upholds execution of Nidal Hasan, Fort Hood\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter/"
       },
-      "gradualLevel": "level-1-gradual-core"
+      "gradualLevel": "level-2-gradual-expanded"
     },
     {
-      "rank": 4,
+      "rank": 6,
       "region": "US",
-      "distScore": 116,
-      "angle": "regional",
-      "title": "Is U.S. Housing Affordability a Supply or Rate Problem?",
-      "slug": "housing-affordability-debate",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "community-newsletter-and-social-notes",
-      "multiPlatformChannels": [
-        "us-state-and-metro-boards",
-        "local-environmental-and-grid-forums",
-        "regional-archive-and-sighting-logs",
-        "community-newsletter-and-social-notes"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Is U.S. Housing Affordability a Supply or Rate Problem?\" (US, regional).",
-        "cycle2_precedentAndEvidence": "Cross-checks current local developments against earlier regional records, historical baselines, and prior project/incident cycles",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-newsletter-and-social-notes and us-state-and-metro-boards with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "Placed past US precedents, documented records, and alternative explanations alongside \"Is U.S. Housing Affordability a Supply or Rate Problem?\" to test recurring patterns: https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Is U.S. Housing Affordability a Supply or Rate Problem?\" (community-newsletter-and-social-notes / us-state-and-metro-boards): what earlier US cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
-        "shortSocialNote": "[US Regional] \"Is U.S. Housing Affordability a Supply or Rate Problem?\" — precedents & evidence: https://us-ca-agenda.pages.dev/us/housing-affordability-debate/"
-      },
-      "gradualLevel": "level-1-gradual-core"
-    },
-    {
-      "rank": 5,
-      "region": "US",
-      "distScore": 106,
+      "distScore": 113,
       "angle": "policy",
       "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
       "slug": "senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree",
       "pageUrl": "https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "us-civic-policy-forums",
+      "nicheSignalSource": "x-and-policy-news-threads",
       "multiPlatformChannels": [
         "us-civic-policy-forums",
         "x-and-policy-news-threads",
@@ -153,7 +186,7 @@
       "depthLoops": {
         "cycle1_initialBrief": "Initial brief & core context for \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across us-civic-policy-forums and x-and-policy-news-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across x-and-policy-news-threads and public-records-and-hearings-log with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -161,181 +194,16 @@
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
+        "threadValueReply": "We compared \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
         "shortSocialNote": "[US Policy] \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/"
       },
       "gradualLevel": "level-2-gradual-expanded"
     },
     {
-      "rank": 6,
-      "region": "CA",
-      "distScore": 104,
-      "angle": "health",
-      "title": "Could tear gas be harming women's reproductive health?",
-      "slug": "could-tear-gas-be-harming-womens-reproductive-health",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "provincial-policy-and-civic-threads",
-      "multiPlatformChannels": [
-        "canadian-health-and-public-interest-forums",
-        "provincial-policy-and-civic-threads",
-        "public-health-advisories-and-studies-index",
-        "ca-community-digests-and-social-streams"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Could tear gas be harming women's reproductive health?\" (CA, health).",
-        "cycle2_precedentAndEvidence": "Compares current health/exposure claims and provincial responses with earlier regional cases, clinical baselines, and documented caveats",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across provincial-policy-and-civic-threads and public-health-advisories-and-studies-index with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "For readers following \"Could tear gas be harming women's reproductive health?\", we grouped prior regional cases, documented evidence, and counter-caveats to make claims easier to weigh: https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Could tear gas be harming women's reproductive health?\" (provincial-policy-and-civic-threads / public-health-advisories-and-studies-index): key baselines and follow-up signals to watch next: https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/",
-        "shortSocialNote": "[CA Health] \"Could tear gas be harming women's reproductive health?\" — evidence & caveats: https://us-ca-agenda.pages.dev/ca/could-tear-gas-be-harming-womens-reproductive-health/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
       "rank": 7,
-      "region": "CA",
-      "distScore": 100,
-      "angle": "regional",
-      "title": "‘What equity looks like’: Toronto program teaches ICU staff",
-      "slug": "what-equity-looks-like-toronto-program-teaches-icu-staff-to-care",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/what-equity-looks-like-toronto-program-teaches-icu-staff-to-care/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "historical-hansard-and-provincial-records",
-      "multiPlatformChannels": [
-        "provincial-and-municipal-discussion-boards",
-        "ca-policy-and-economy-threads",
-        "historical-hansard-and-provincial-records",
-        "ca-social-and-digest-channels"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"‘What equity looks like’: Toronto program teaches ICU staff\" (CA, regional).",
-        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across historical-hansard-and-provincial-records and ca-social-and-digest-channels with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/what-equity-looks-like-toronto-program-teaches-icu-staff-to-care/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "\"‘What equity looks like’: Toronto program teaches ICU staff\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/what-equity-looks-like-toronto-program-teaches-icu-staff-to-care/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"‘What equity looks like’: Toronto program teaches ICU staff\" (historical-hansard-and-provincial-records / ca-social-and-digest-channels): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/what-equity-looks-like-toronto-program-teaches-icu-staff-to-care/",
-        "shortSocialNote": "[CA Regional] \"‘What equity looks like’: Toronto program teaches ICU staff\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/what-equity-looks-like-toronto-program-teaches-icu-staff-to-care/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 8,
       "region": "US",
-      "distScore": 99,
-      "angle": "regional",
-      "title": "Data Center Power Demand vs. Local Utility Costs in the U.S.",
-      "slug": "data-center-power-grid-debate",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/data-center-power-grid-debate/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "community-newsletter-and-social-notes",
-      "multiPlatformChannels": [
-        "us-state-and-metro-boards",
-        "local-environmental-and-grid-forums",
-        "regional-archive-and-sighting-logs",
-        "community-newsletter-and-social-notes"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Data Center Power Demand vs. Local Utility Costs in the U.S.\" (US, regional).",
-        "cycle2_precedentAndEvidence": "Cross-checks current local developments against earlier regional records, historical baselines, and prior project/incident cycles",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across community-newsletter-and-social-notes and us-state-and-metro-boards."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/data-center-power-grid-debate/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "Placed past US precedents, documented records, and alternative explanations alongside \"Data Center Power Demand vs. Local Utility Costs in the U.S.\" to test recurring patterns: https://us-ca-agenda.pages.dev/us/data-center-power-grid-debate/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Data Center Power Demand vs. Local Utility Costs in the U.S.\" (community-newsletter-and-social-notes / us-state-and-metro-boards): what earlier US cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/us/data-center-power-grid-debate/",
-        "shortSocialNote": "[US Regional] \"Data Center Power Demand vs. Local Utility Costs in the U.S.\" — precedents & evidence: https://us-ca-agenda.pages.dev/us/data-center-power-grid-debate/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 9,
-      "region": "US",
-      "distScore": 97,
-      "angle": "policy",
-      "title": "'I am certainly not a hero.' Luigi Mangione pens apology",
-      "slug": "i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "us-civic-policy-forums",
-      "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"'I am certainly not a hero.' Luigi Mangione pens apology\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across us-civic-policy-forums and x-and-policy-news-threads."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "On \"'I am certainly not a hero.' Luigi Mangione pens apology\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"'I am certainly not a hero.' Luigi Mangione pens apology\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe/",
-        "shortSocialNote": "[US Policy] \"'I am certainly not a hero.' Luigi Mangione pens apology\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe/"
-      },
-      "gradualLevel": "level-3-gradual-tail"
-    },
-    {
-      "rank": 10,
-      "region": "CA",
-      "distScore": 93,
-      "angle": "regional",
-      "title": "Father of Vancouver teen who died by suicide speaks out following arrest of alleged online...",
-      "slug": "father-of-vancouver-teen-who-died-by-suicide-speaks-out-followin",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/father-of-vancouver-teen-who-died-by-suicide-speaks-out-followin/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "ca-policy-and-economy-threads",
-      "multiPlatformChannels": [
-        "provincial-and-municipal-discussion-boards",
-        "ca-policy-and-economy-threads",
-        "historical-hansard-and-provincial-records",
-        "ca-social-and-digest-channels"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Father of Vancouver teen who died by suicide speaks out following arrest of alleged online...\" (CA, regional).",
-        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across ca-policy-and-economy-threads and historical-hansard-and-provincial-records."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/father-of-vancouver-teen-who-died-by-suicide-speaks-out-followin/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Father of Vancouver teen who died by suicide speaks out following arrest of alleged online...\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/father-of-vancouver-teen-who-died-by-suicide-speaks-out-followin/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Father of Vancouver teen who died by suicide speaks out following arrest of alleged online...\" (ca-policy-and-economy-threads / historical-hansard-and-provincial-records): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/father-of-vancouver-teen-who-died-by-suicide-speaks-out-followin/",
-        "shortSocialNote": "[CA Regional] \"Father of Vancouver teen who died by suicide speaks out following arrest of alleged online...\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/father-of-vancouver-teen-who-died-by-suicide-speaks-out-followin/"
-      },
-      "gradualLevel": "level-3-gradual-tail"
-    },
-    {
-      "rank": 11,
-      "region": "US",
-      "distScore": 93,
+      "distScore": 111,
       "angle": "policy",
       "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points",
       "slug": "week-in-politics-jensen-huangs-senate-hearing-sticking-points-on",
@@ -351,7 +219,7 @@
       "depthLoops": {
         "cycle1_initialBrief": "Initial brief & core context for \"Week in Politics: Jensen Huang's Senate hearing; sticking points\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across public-records-and-hearings-log and community-policy-digests."
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -363,18 +231,51 @@
         "cycle2FollowUpReply": "Cycle 2 follow-up on \"Week in Politics: Jensen Huang's Senate hearing; sticking points\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
         "shortSocialNote": "[US Policy] \"Week in Politics: Jensen Huang's Senate hearing; sticking points\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/"
       },
-      "gradualLevel": "level-3-gradual-tail"
+      "gradualLevel": "level-2-gradual-expanded"
     },
     {
-      "rank": 12,
-      "region": "CA",
-      "distScore": 92,
+      "rank": 8,
+      "region": "US",
+      "distScore": 100,
       "angle": "regional",
-      "title": "PM Carney will not attend Montreal ceremony on anniversary of Polytechnique massacre",
-      "slug": "pm-carney-will-not-attend-montreal-ceremony-on-anniversary-of-po",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/pm-carney-will-not-attend-montreal-ceremony-on-anniversary-of-po/",
+      "title": "Data Center Power Demand vs. Local Utility Costs in the U.S.",
+      "slug": "data-center-power-grid-debate",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/data-center-power-grid-debate/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "ca-social-and-digest-channels",
+      "nicheSignalSource": "community-newsletter-and-social-notes",
+      "multiPlatformChannels": [
+        "us-state-and-metro-boards",
+        "local-environmental-and-grid-forums",
+        "regional-archive-and-sighting-logs",
+        "community-newsletter-and-social-notes"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Data Center Power Demand vs. Local Utility Costs in the U.S.\" (US, regional).",
+        "cycle2_precedentAndEvidence": "Cross-checks current local developments against earlier regional records, historical baselines, and prior project/incident cycles",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-newsletter-and-social-notes and us-state-and-metro-boards with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/data-center-power-grid-debate/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "Placed past US precedents, documented records, and alternative explanations alongside \"Data Center Power Demand vs. Local Utility Costs in the U.S.\" to test recurring patterns: https://us-ca-agenda.pages.dev/us/data-center-power-grid-debate/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Data Center Power Demand vs. Local Utility Costs in the U.S.\" (community-newsletter-and-social-notes / us-state-and-metro-boards): what earlier US cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/us/data-center-power-grid-debate/",
+        "shortSocialNote": "[US Regional] \"Data Center Power Demand vs. Local Utility Costs in the U.S.\" — precedents & evidence: https://us-ca-agenda.pages.dev/us/data-center-power-grid-debate/"
+      },
+      "gradualLevel": "level-2-gradual-expanded"
+    },
+    {
+      "rank": 9,
+      "region": "CA",
+      "distScore": 98,
+      "angle": "regional",
+      "title": "‘What equity looks like’: Toronto program teaches ICU staff",
+      "slug": "what-equity-looks-like-toronto-program-teaches-icu-staff-to-care",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/what-equity-looks-like-toronto-program-teaches-icu-staff-to-care/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "provincial-and-municipal-discussion-boards",
       "multiPlatformChannels": [
         "provincial-and-municipal-discussion-boards",
         "ca-policy-and-economy-threads",
@@ -382,19 +283,118 @@
         "ca-social-and-digest-channels"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"PM Carney will not attend Montreal ceremony on anniversary of Polytechnique massacre\" (CA, regional).",
+        "cycle1_initialBrief": "Initial brief & core context for \"‘What equity looks like’: Toronto program teaches ICU staff\" (CA, regional).",
         "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across ca-social-and-digest-channels and provincial-and-municipal-discussion-boards."
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across provincial-and-municipal-discussion-boards and ca-policy-and-economy-threads."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/pm-carney-will-not-attend-montreal-ceremony-on-anniversary-of-po/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/what-equity-looks-like-toronto-program-teaches-icu-staff-to-care/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"PM Carney will not attend Montreal ceremony on anniversary of Polytechnique massacre\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/pm-carney-will-not-attend-montreal-ceremony-on-anniversary-of-po/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"PM Carney will not attend Montreal ceremony on anniversary of Polytechnique massacre\" (ca-social-and-digest-channels / provincial-and-municipal-discussion-boards): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/pm-carney-will-not-attend-montreal-ceremony-on-anniversary-of-po/",
-        "shortSocialNote": "[CA Regional] \"PM Carney will not attend Montreal ceremony on anniversary of Polytechnique massacre\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/pm-carney-will-not-attend-montreal-ceremony-on-anniversary-of-po/"
+        "threadValueReply": "\"‘What equity looks like’: Toronto program teaches ICU staff\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/what-equity-looks-like-toronto-program-teaches-icu-staff-to-care/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"‘What equity looks like’: Toronto program teaches ICU staff\" (provincial-and-municipal-discussion-boards / ca-policy-and-economy-threads): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/what-equity-looks-like-toronto-program-teaches-icu-staff-to-care/",
+        "shortSocialNote": "[CA Regional] \"‘What equity looks like’: Toronto program teaches ICU staff\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/what-equity-looks-like-toronto-program-teaches-icu-staff-to-care/"
+      },
+      "gradualLevel": "level-3-gradual-tail"
+    },
+    {
+      "rank": 10,
+      "region": "US",
+      "distScore": 94,
+      "angle": "policy",
+      "title": "'I am certainly not a hero.' Luigi Mangione pens apology",
+      "slug": "i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "x-and-policy-news-threads",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"'I am certainly not a hero.' Luigi Mangione pens apology\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across x-and-policy-news-threads and public-records-and-hearings-log."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "We compared \"'I am certainly not a hero.' Luigi Mangione pens apology\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"'I am certainly not a hero.' Luigi Mangione pens apology\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe/",
+        "shortSocialNote": "[US Policy] \"'I am certainly not a hero.' Luigi Mangione pens apology\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe/"
+      },
+      "gradualLevel": "level-3-gradual-tail"
+    },
+    {
+      "rank": 11,
+      "region": "CA",
+      "distScore": 92,
+      "angle": "regional",
+      "title": "Voters head to polls Monday for federal byelections in Ontario, Quebec, Saskatchewan",
+      "slug": "voters-head-to-polls-monday-for-federal-byelections-in-ontario-q",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/voters-head-to-polls-monday-for-federal-byelections-in-ontario-q/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "historical-hansard-and-provincial-records",
+      "multiPlatformChannels": [
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Voters head to polls Monday for federal byelections in Ontario, Quebec, Saskatchewan\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across historical-hansard-and-provincial-records and ca-social-and-digest-channels."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/voters-head-to-polls-monday-for-federal-byelections-in-ontario-q/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "\"Voters head to polls Monday for federal byelections in Ontario, Quebec, Saskatchewan\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/voters-head-to-polls-monday-for-federal-byelections-in-ontario-q/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Voters head to polls Monday for federal byelections in Ontario, Quebec, Saskatchewan\" (historical-hansard-and-provincial-records / ca-social-and-digest-channels): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/voters-head-to-polls-monday-for-federal-byelections-in-ontario-q/",
+        "shortSocialNote": "[CA Regional] \"Voters head to polls Monday for federal byelections in Ontario, Quebec, Saskatchewan\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/voters-head-to-polls-monday-for-federal-byelections-in-ontario-q/"
+      },
+      "gradualLevel": "level-3-gradual-tail"
+    },
+    {
+      "rank": 12,
+      "region": "US",
+      "distScore": 90,
+      "angle": "policy",
+      "title": "Politics chat: Huang hearing, G20 summit, Schumer's last term",
+      "slug": "politics-chat-huang-hearing-g20-summit-schumers-last-term",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/politics-chat-huang-hearing-g20-summit-schumers-last-term/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "community-policy-digests",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Politics chat: Huang hearing, G20 summit, Schumer's last term\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across community-policy-digests and us-civic-policy-forums."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/politics-chat-huang-hearing-g20-summit-schumers-last-term/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "We compared \"Politics chat: Huang hearing, G20 summit, Schumer's last term\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/politics-chat-huang-hearing-g20-summit-schumers-last-term/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Politics chat: Huang hearing, G20 summit, Schumer's last term\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/politics-chat-huang-hearing-g20-summit-schumers-last-term/",
+        "shortSocialNote": "[US Policy] \"Politics chat: Huang hearing, G20 summit, Schumer's last term\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/politics-chat-huang-hearing-g20-summit-schumers-last-term/"
       },
       "gradualLevel": "level-3-gradual-tail"
     }
