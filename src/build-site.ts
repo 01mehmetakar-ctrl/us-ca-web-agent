@@ -169,6 +169,35 @@ function prioritizeUniqueLocalFirstOnCivicHtml(html: string): string {
   return replaced;
 }
 
+function injectLocalCivicBulletinsFirst(html: string): string {
+  const p = path.join(process.cwd(), "data", "local-civic-briefs.json");
+  if (!fs.existsSync(p)) return html;
+  let items: any[] = [];
+  try { const j = JSON.parse(fs.readFileSync(p, "utf8")); if (Array.isArray(j?.items)) items = j.items; } catch (_) {}
+  if (!items.length) return html;
+  html = html.replace(/<!-- LOCAL_CIVIC_FIRST_START -->[\s\S]*?<!-- LOCAL_CIVIC_FIRST_END -->\s*/g, "");
+  const photos = [
+    "https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80"
+  ];
+  const cards = items.slice(0, 4).map((it: any, i: number) => {
+    const title = String(it.title || "Local Municipal Civic Bulletin").slice(0, 100);
+    const summary = String(it.summary || "Local public agency and municipal budget update.").slice(0, 150);
+    const region = String(it.region || "us").toLowerCase();
+    const source = String(it.sourceName || "Local Municipal Desk");
+    const url = String(it.url || "#");
+    const photo = photos[i % photos.length];
+    return `<article class="card local-civic-card" data-local-bulletin="true"><a class="card-link" href="${url}" target="_blank" rel="noopener noreferrer"><div class="card-media"><img src="${photo}" alt="${title}" loading="lazy" style="width:100%;height:170px;object-fit:cover;border-radius:8px;display:block;"></div><div class="card-body"><div class="card-meta"><span class="badge ${region}">${region.toUpperCase()}</span><span class="source">${source} · Local Bulletin</span></div><h2 class="card-title">${title}</h2><p class="card-summary">${summary}</p><div class="tags"><span class="tag">Local Civic Bulletin</span><span class="tag">Household &amp; Relief</span></div></div></a></article>`;
+  }).join("\n");
+  const wrapped = `<!-- LOCAL_CIVIC_FIRST_START -->\n${cards}\n<!-- LOCAL_CIVIC_FIRST_END -->`;
+  if (/<div\b[^>]*class=["'][^"']*(?:grid|cards|briefs-grid|feed-grid)[^"']*["'][^>]*>/i.test(html)) {
+    return html.replace(/(<div\b[^>]*class=["'][^"']*(?:grid|cards|briefs-grid|feed-grid)[^"']*["'][^>]*>)/i, `$1\n${wrapped}`);
+  }
+  return html.replace(/(<article\b)/i, `${wrapped}\n$1`);
+}
+
 function finalizeSiteTabsAndBriefs(): void {
   const civicNamedPool: NamedPhoto[] = [
     { name: "civic-01-team-collab", url: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80" },
@@ -239,6 +268,7 @@ function finalizeSiteTabsAndBriefs(): void {
     if (t.file.endsWith(path.join("civic-briefs", "index.html"))) {
       html = filterCivicArticlesStrict(html);
       html = prioritizeUniqueLocalFirstOnCivicHtml(html);
+      html = injectLocalCivicBulletinsFirst(html);
     }
     fs.writeFileSync(t.file, html, "utf8");
   }
