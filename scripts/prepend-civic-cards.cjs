@@ -122,80 +122,75 @@ function runPrependCivicCards() {
 
   const readerScript = `<script id="INLINE_CIVIC_CARD_READER">
 (function () {
-  if (!document.getElementById("civic-onpage-story-style")) {
-    var st = document.createElement("style");
-    st.id = "civic-onpage-story-style";
-    st.textContent = [
-      "article a { pointer-events: none; }",
-      "article.civic-card-active { outline: 2px solid #0f766e; background: #f0fdfa !important; }",
-      "#civic-onpage-article-panel { display: none; margin: 0 0 24px; padding: 24px; background: #ffffff; border: 1px solid #d1fae5; border-left: 5px solid #0f766e; border-radius: 14px; box-shadow: 0 8px 24px rgba(15,23,42,0.06); }",
-      "#civic-onpage-article-panel.open { display: block; }",
-      "#civic-onpage-meta { font-size: 0.85rem; font-weight: 600; color: #0f766e; margin-bottom: 8px; }",
-      "#civic-onpage-title { margin: 0 0 12px; font-size: 1.45rem; line-height: 1.3; color: #0f172a; }",
-      "#civic-onpage-body { margin: 0 0 18px; font-size: 1rem; line-height: 1.7; color: #334155; }",
-      "#civic-onpage-close { background: #0f172a; color: #ffffff; border: 0; border-radius: 8px; padding: 8px 16px; font-size: 0.9rem; font-weight: 600; cursor: pointer; }"
-    ].join("\n");
-    document.head.appendChild(st);
-  }
+  function buildStoryBox() {
+    var box = document.getElementById("civic-onpage-article-panel");
+    if (box) return box;
+    box = document.createElement("div");
+    box.id = "civic-onpage-article-panel";
+    box.style.cssText = "display:none;margin:16px 0 24px;padding:22px;background:#ffffff;border:1px solid #cbd5e1;border-left:5px solid #0f766e;border-radius:12px;box-shadow:0 8px 24px rgba(15,23,42,0.08);";
+    box.innerHTML = '<div id="civic-onpage-meta" style="font-size:12px;font-weight:700;color:#0f766e;margin-bottom:8px;"></div><h2 id="civic-onpage-title" style="margin:0 0 10px;font-size:20px;line-height:1.35;color:#0f172a;"></h2><div id="civic-onpage-body" style="font-size:15px;line-height:1.65;color:#334155;margin-bottom:16px;"></div><button type="button" id="civic-onpage-close" style="background:#0f172a;color:#fff;border:0;border-radius:8px;padding:8px 16px;font-weight:600;cursor:pointer;">Close Story</button>';
 
-  function ensurePanel() {
-    var panel = document.getElementById("civic-onpage-article-panel");
-    if (panel) return panel;
-    panel = document.createElement("section");
-    panel.id = "civic-onpage-article-panel";
-    panel.setAttribute("aria-live", "polite");
-    panel.innerHTML = '<div id="civic-onpage-meta"></div><h2 id="civic-onpage-title"></h2><p id="civic-onpage-body"></p><button type="button" id="civic-onpage-close">Hide Story</button>';
-
-    var firstArticle = document.querySelector("article");
-    if (firstArticle && firstArticle.parentElement) {
-      firstArticle.parentElement.insertBefore(panel, firstArticle);
+    var target = document.querySelector("article");
+    if (target && target.parentElement) {
+      target.parentElement.insertBefore(box, target);
     } else {
-      document.body.insertBefore(panel, document.body.firstChild);
+      document.body.insertBefore(box, document.body.firstChild);
     }
 
-    document.getElementById("civic-onpage-close").addEventListener("click", function () {
-      panel.classList.remove("open");
-      document.querySelectorAll("article.civic-card-active").forEach(function (el) {
-        el.classList.remove("civic-card-active");
-      });
-    });
-    return panel;
+    var closeBtn = document.getElementById("civic-onpage-close");
+    if (closeBtn) {
+      closeBtn.onclick = function () {
+        box.style.display = "none";
+      };
+    }
+    return box;
   }
 
   window.__openCivicCard = function (cardEl, ev) {
-    if (ev) {
-      ev.preventDefault();
-      ev.stopPropagation();
+    try {
+      if (ev) {
+        if (typeof ev.preventDefault === "function") ev.preventDefault();
+        if (typeof ev.stopPropagation === "function") ev.stopPropagation();
+      }
+      var el = cardEl && cardEl.closest ? cardEl.closest("article") : cardEl;
+      if (!el) return false;
+
+      var box = buildStoryBox();
+      var metaEl = document.getElementById("civic-onpage-meta");
+      var titleEl = document.getElementById("civic-onpage-title");
+      var bodyEl = document.getElementById("civic-onpage-body");
+
+      var h = el.querySelector("h1, h2, h3, h4");
+      var p = el.querySelector("p");
+      var fullSpan = el.querySelector(".civic-full-story");
+      var metaSpan = el.querySelector(".civic-meta-line");
+
+      var titleTxt = h ? (h.textContent || "").trim() : "Civic News Brief";
+      var summaryTxt = p ? (p.textContent || "").trim() : "";
+      var fullTxt = fullSpan ? (fullSpan.textContent || "").trim() : "";
+      var metaTxt = metaSpan ? (metaSpan.textContent || "").trim() : "Civic & Institutional News Desk";
+
+      if (metaEl) metaEl.textContent = metaTxt;
+      if (titleEl) titleEl.textContent = titleTxt;
+      if (bodyEl) bodyEl.textContent = fullTxt || summaryTxt || (el.textContent || "").replace(/\s+/g, " ").trim();
+
+      box.style.display = "block";
+      if (typeof box.scrollIntoView === "function") {
+        box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+    } catch (err) {
+      console.error("Civic card click error:", err);
     }
-    if (!cardEl) return;
-    var panel = ensurePanel();
-    var metaEl = document.getElementById("civic-onpage-meta");
-    var titleEl = document.getElementById("civic-onpage-title");
-    var bodyEl = document.getElementById("civic-onpage-body");
-
-    var h = cardEl.querySelector("h1, h2, h3, h4");
-    var p = cardEl.querySelector("p");
-    var fullSpan = cardEl.querySelector(".civic-full-story");
-    var metaSpan = cardEl.querySelector(".civic-meta-line");
-
-    var titleTxt = h ? (h.textContent || "").trim() : "Civic News Dispatch";
-    var summaryTxt = p ? (p.textContent || "").trim() : "";
-    var fullTxt = fullSpan ? (fullSpan.textContent || "").trim() : "";
-    var metaTxt = metaSpan ? (metaSpan.textContent || "").trim() : "Civic & Institutional News Desk";
-
-    metaEl.textContent = metaTxt;
-    titleEl.textContent = titleTxt;
-    bodyEl.textContent = fullTxt || summaryTxt || (cardEl.textContent || "").replace(/\s+/g, " ").trim();
-
-    document.querySelectorAll("article.civic-card-active").forEach(function (el) {
-      el.classList.remove("civic-card-active");
-    });
-    cardEl.classList.add("civic-card-active");
-    panel.classList.add("open");
-    panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    return false;
   };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", buildStoryBox);
+  } else {
+    buildStoryBox();
+  }
 })();
-</script>`;
+</script>`
 
   html = html.includes("</body>") ? html.replace("</body>", readerScript + "\n</body>") : html + readerScript;
   fs.writeFileSync(civicHtmlPath, html, "utf8");
