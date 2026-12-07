@@ -705,12 +705,125 @@ async function loadVerifiedMetricsMap(): Promise<Record<string, { views?: number
 
 const CIVIC_RE = /\b(tax|refund|rebate|relief|benefit|discount|healthcare|hospital|clinic|insurance|court|fine|fee|municipal|local government|tenant|rent|eviction|consumer|utility|hydro|electricity|bill|affordability|senior|disability)\b/i;
 
+async function enrichCivicBriefsViaFreeA2Mcp(existingItems: any[]): Promise<any[]> {
+  const endpoint = String(process.env.FREE_A2MCP_CIVIC_URL || process.env.A2MCP_FREE_ENDPOINT || "").trim();
+  const localBriefPath = path.join(process.cwd(), "data", "local-civic-briefs.json");
+  let rawSeeds: any[] = [];
+  if (fs.existsSync(localBriefPath)) {
+    try {
+      const parsed = JSON.parse(fs.readFileSync(localBriefPath, "utf8"));
+      if (Array.isArray(parsed?.items)) rawSeeds = parsed.items;
+    } catch (_) {}
+  }
+  if (!endpoint || rawSeeds.length === 0) return existingItems;
+  const civicSeeds = rawSeeds.filter((it: any) => {
+    const txt = `${it?.title || ""} ${it?.summary || ""} ${it?.url || ""}`;
+    return CIVIC_RE.test(txt) && !NOISE_LOW_RE.test(txt);
+  }).slice(0, 8);
+  if (civicSeeds.length === 0) return existingItems;
+  const enriched: any[] = [];
+  for (const seed of civicSeeds) {
+    try {
+      const res = await fetch(endpoint, {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({
+          jsonrpc: "2.0",
+          id: "civic-brief-enrich",
+          method: "tools/call",
+          params: {
+            name: "format_civic_brief",
+            arguments: {
+              title: seed.title || "",
+              url: seed.url || "",
+              region: seed.region || "us",
+              focus: ["tax-refund-relief", "healthcare-access", "local-court-consumer", "municipal-infrastructure"]
+            }
+          }
+        })
+      });
+      if (!res.ok) continue;
+      const data: any = await res.json().catch(() => null);
+      const candidateTitle = String(data?.result?.title || data?.title || seed.title || "").trim();
+      const candidateSummary = String(data?.result?.summary || data?.summary || seed.summary || "").trim();
+      if (candidateTitle && CIVIC_RE.test(`${candidateTitle} ${candidateSummary}`) && !NOISE_LOW_RE.test(`${candidateTitle} ${candidateSummary}`)) {
+        enriched.push({
+          ...seed,
+          title: candidateTitle,
+          summary: candidateSummary,
+          niche: "civic",
+          sourceType: "a2mcp-local-public-bulletin"
+        });
+      }
+    } catch (_) {}
+  }
+  return enriched.length > 0 ? [...enriched, ...existingItems] : existingItems;
+}
+
+const LOCAL_PUBLIC_RE = /\b(municipal|municipality|city council|mayor|local government|local court|municipal court|district court|small claims|consumer protection|consumer rights|tenant|rent|eviction|utility|hydro|electricity|water bill|transit|infrastructure|public health|clinic|hospital|tax|refund|rebate|relief|benefit|assistance|senior|disability)\b/i;
+
+function loadLocalMunicipalBulletins(): any[] {
+  const items: any[] = [];
+  const p = path.join(process.cwd(), "data", "local-civic-briefs.json");
+  if (fs.existsSync(p)) {
+    try {
+      const parsed = JSON.parse(fs.readFileSync(p, "utf8"));
+      if (Array.isArray(parsed?.items)) {
+        for (const it of parsed.items) {
+          if (it && it.title) {
+            items.push({ ...it, isLocalPublicBulletin: true, niche: "civic" });
+          }
+        }
+      }
+    } catch (_) {}
+  }
+  return items;
+}
+
+function isLocalCivicArticleHtml(articleHtml: string): boolean {
+  const plain = articleHtml.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+  if (NOISE_LOW_RE.test(plain)) return false;
+  return CIVIC_RE.test(plain) || LOCAL_PUBLIC_RE.test(plain);
+}
+
+function prioritizeUniqueLocalFirstOnCivicHtml(html: string): string {
+  const seenKeys = new Set<string>();
+  const articles: string[] = [];
+  for (const m of html.matchAll(/<article\b[\s\S]*?<\/article>/gi)) {
+    const art = m[0];
+    if (!isLocalCivicArticleHtml(art)) continue;
+    const titleMatch = art.match(/<h[1-4][^>]*>([\s\S]*?)<\/h[1-4]>/i) || art.match(/alt=["']([^"']+)["']/i);
+    const normKey = String(titleMatch ? titleMatch[1] : art)
+      .replace(/<[^>]+>/g, " ")
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, " ")
+      .trim()
+      .slice(0, 80);
+    if (!normKey || seenKeys.has(normKey)) continue;
+    seenKeys.add(normKey);
+    articles.push(art);
+  }
+  if (articles.length <= 1) return html;
+  const localFirstIdx = articles.findIndex((a) => {
+    const t = a.replace(/<[^>]+>/g, " ").toLowerCase();
+    return LOCAL_PUBLIC_RE.test(t) || /municipal|local court|city council|transit|clinic|utility|hydro|rebate|refund/i.test(t);
+  });
+  if (localFirstIdx > 0) {
+    const [picked] = articles.splice(localFirstIdx, 1);
+    articles.unshift(picked);
+  }
+  let idx = 0;
+  const replaced = html.replace(/<article\b[\s\S]*?<\/article>/gi, () => (idx < articles.length ? articles[idx++] : ""));
+  return replaced;
+}
+
 function scoreTopicNiche(item: any): number {
   const txt = typeof item === "string"
     ? item
     : `${item?.title || ""} ${item?.summary || ""} ${Array.isArray(item?.tags) ? item.tags.join(" ") : (item?.category || "")} ${item?.url || ""} ${item?.region || ""}`;
   let s = 0;
   if (CIVIC_RE.test(txt)) s += 40;
+  if (LOCAL_PUBLIC_RE.test(txt) || item?.isLocalPublicBulletin) s += 25;
   if (NOISE_LOW_RE.test(txt)) s -= 30;
   return s;
 }

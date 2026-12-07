@@ -112,6 +112,63 @@ function filterCivicArticlesStrict(html: string): string {
   });
 }
 
+const LOCAL_PUBLIC_RE = /\b(municipal|municipality|city council|mayor|local government|local court|municipal court|district court|small claims|consumer protection|consumer rights|tenant|rent|eviction|utility|hydro|electricity|water bill|transit|infrastructure|public health|clinic|hospital|tax|refund|rebate|relief|benefit|assistance|senior|disability)\b/i;
+
+function loadLocalMunicipalBulletins(): any[] {
+  const items: any[] = [];
+  const p = path.join(process.cwd(), "data", "local-civic-briefs.json");
+  if (fs.existsSync(p)) {
+    try {
+      const parsed = JSON.parse(fs.readFileSync(p, "utf8"));
+      if (Array.isArray(parsed?.items)) {
+        for (const it of parsed.items) {
+          if (it && it.title) {
+            items.push({ ...it, isLocalPublicBulletin: true, niche: "civic" });
+          }
+        }
+      }
+    } catch (_) {}
+  }
+  return items;
+}
+
+function isLocalCivicArticleHtml(articleHtml: string): boolean {
+  const plain = articleHtml.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+  if (NOISE_LOW_RE.test(plain)) return false;
+  return CIVIC_RE.test(plain) || LOCAL_PUBLIC_RE.test(plain);
+}
+
+function prioritizeUniqueLocalFirstOnCivicHtml(html: string): string {
+  const seenKeys = new Set<string>();
+  const articles: string[] = [];
+  for (const m of html.matchAll(/<article\b[\s\S]*?<\/article>/gi)) {
+    const art = m[0];
+    if (!isLocalCivicArticleHtml(art)) continue;
+    const titleMatch = art.match(/<h[1-4][^>]*>([\s\S]*?)<\/h[1-4]>/i) || art.match(/alt=["']([^"']+)["']/i);
+    const normKey = String(titleMatch ? titleMatch[1] : art)
+      .replace(/<[^>]+>/g, " ")
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, " ")
+      .trim()
+      .slice(0, 80);
+    if (!normKey || seenKeys.has(normKey)) continue;
+    seenKeys.add(normKey);
+    articles.push(art);
+  }
+  if (articles.length <= 1) return html;
+  const localFirstIdx = articles.findIndex((a) => {
+    const t = a.replace(/<[^>]+>/g, " ").toLowerCase();
+    return LOCAL_PUBLIC_RE.test(t) || /municipal|local court|city council|transit|clinic|utility|hydro|rebate|refund/i.test(t);
+  });
+  if (localFirstIdx > 0) {
+    const [picked] = articles.splice(localFirstIdx, 1);
+    articles.unshift(picked);
+  }
+  let idx = 0;
+  const replaced = html.replace(/<article\b[\s\S]*?<\/article>/gi, () => (idx < articles.length ? articles[idx++] : ""));
+  return replaced;
+}
+
 function finalizeSiteTabsAndBriefs(): void {
   const civicNamedPool: NamedPhoto[] = [
     { name: "civic-01-team-collab", url: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80" },
@@ -181,6 +238,7 @@ function finalizeSiteTabsAndBriefs(): void {
     html = applyUniqueNamedPhotos(html, civicNamedPool, t.offset);
     if (t.file.endsWith(path.join("civic-briefs", "index.html"))) {
       html = filterCivicArticlesStrict(html);
+      html = prioritizeUniqueLocalFirstOnCivicHtml(html);
     }
     fs.writeFileSync(t.file, html, "utf8");
   }
