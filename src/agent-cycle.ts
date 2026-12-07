@@ -1,4 +1,80 @@
 
+// === LOCAL CITIZEN, MUNICIPAL, STATE & REBATE PRIORITY RULES ===
+const LOCAL_CIVIC_SOURCES = [
+  { name: "FTC Consumer Alerts", region: "us", category: "refund-relief", url: "https://www.ftc.gov/feeds/press-release.xml" },
+  { name: "CFPB Enforcement & Relief", region: "us", category: "refund-relief", url: "https://www.consumerfinance.gov/about-us/newsroom/feed/" },
+  { name: "FDA Recalls & Safety", region: "us", category: "health-safety", url: "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/recalls/rss.xml" },
+  { name: "Health Canada Advisories", region: "ca", category: "health-safety", url: "https://recalls-rappels.canada.ca/en/rss/health-canada-recalls-and-safety-alerts" },
+  { name: "Municipal & State Relief Queries", region: "us-ca", category: "municipal-rebate", queries: [
+    "municipal property tax rebate relief residents",
+    "state tax refund rebate application deadline residents",
+    "city council utility water hydro bill relief residents",
+    "local county housing grant tenant relief program",
+    "state consumer refund settlement claims residents"
+  ] }
+];
+
+const LOCAL_RELIEF_RE = /\b(refund|rebate|tax relief|property tax|state tax|utility bill|water bill|hydro|garbage fee|waste fee|fee waiver|grant|benefit|subsidy|discount|claim|settlement|tenant|rent relief|cost of living|affordability|cpp|allowance|credit)\b/i;
+const LOCAL_MUNICIPAL_RE = /\b(municipal|municipality|city council|county|borough|ward|district|statewide|province|provincial|health|hospital|clinic|medical|patient|pharmacy|court|tribunal|bylaw|ordinance|regulation|ombudsman|consumer|recall|advisory|transit|school board)\b/i;
+const GLOBAL_NOISE_RE = /\b(spacex|satellites|orbit|iran|missile|drone|military|shooter|execution|firing squad|jail|prison|mangione|nhl|golfers|billie holiday|stock slide|crypto)\b/i;
+
+function scoreLocalCitizenItem(entry: any): number {
+  const text = `${entry?.title || ""} ${entry?.summary || entry?.description || ""} ${entry?.source || ""}`;
+  let score = Number(entry?.score) || 0;
+  if (LOCAL_RELIEF_RE.test(text)) score += 140;
+  if (LOCAL_MUNICIPAL_RE.test(text)) score += 80;
+  if (GLOBAL_NOISE_RE.test(text)) score -= 180;
+  return score;
+}
+
+async function fetchLocalCitizenFeeds(): Promise<Array<{ title: string; link: string; source: string; region: string; category: string; score: number }>> {
+  const results: Array<{ title: string; link: string; source: string; region: string; category: string; score: number }> = [];
+  for (const src of LOCAL_CIVIC_SOURCES) {
+    if (!("url" in src) || !src.url) continue;
+    try {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 7000);
+      const res = await fetch(src.url, { signal: controller.signal, headers: { "User-Agent": "us-ca-web-agent/1.0" } });
+      clearTimeout(timer);
+      if (!res.ok) continue;
+      const xml = await res.text();
+      const itemRegex = /<(?:item|entry)\b[\s\S]*?<\/(?:item|entry)>/gi;
+      const matches = xml.match(itemRegex) || [];
+      for (const rawItem of matches.slice(0, 12)) {
+        const titleMatch = rawItem.match(/<title(?:[^>]*)>([\s\S]*?)<\/title>/i);
+        const linkMatch = rawItem.match(/<link[^>]*>([^<]+)<\/link>/i) || rawItem.match(/<link[^>]*href=["']([^"']+)["']/i);
+        const descMatch = rawItem.match(/<(?:description|summary|content:encoded)(?:[^>]*)>([\s\S]*?)<\/(?:description|summary|content:encoded)>/i);
+        const clean = (s: string) => s.replace(/<!\[CDATA\[|\]\]>/g, "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+        const title = clean(titleMatch?.[1] || "");
+        const link = clean(linkMatch?.[1] || "");
+        const summary = clean(descMatch?.[1] || "");
+        if (!title) continue;
+        const itemObj = { title, link, summary, source: src.name, region: src.region, category: src.category, score: 50 };
+        itemObj.score = scoreLocalCitizenItem(itemObj);
+        if (itemObj.score > 0) {
+          results.push(itemObj);
+        }
+      }
+    } catch (_) {
+      // Skip unreachable or timed-out local feed gracefully
+    }
+  }
+  return results.sort((a, b) => b.score - a.score);
+}
+
+
+async function syncLocalCitizenBriefs(): Promise<void> {
+  try {
+    const localItems = await fetchLocalCitizenFeeds();
+    const outPath = path.join(ROOT, "data", "local-civic-briefs.json");
+    fs.writeFileSync(outPath, JSON.stringify({ updatedAt: new Date().toISOString(), count: localItems.length, items: localItems.slice(0, 25) }, null, 2), "utf8");
+    console.log("Local citizen/rebate briefs synced:", localItems.length);
+  } catch (_) {}
+}
+
+// === END LOCAL CITIZEN RULES ===
+
+
 const FIELD_SCOUT_FEEDS = [
   { name: "FTC Consumer & Refund Alerts", url: "https://www.ftc.gov/feeds/press-release.xml", region: "US" },
   { name: "CFPB Enforcement & Consumer Relief", url: "https://www.consumerfinance.gov/activity-log/feed/", region: "US" },
@@ -347,7 +423,7 @@ function applyHighTrafficLayoutProfile(state: any, critique: any): string {
   return profile;
 }
 
-async function main() {
+async function syncLocalCitizenBriefs().then(() => main());{
   const now = new Date().toISOString();
   const state: AgentState = JSON.parse(fs.readFileSync(DATA_PATH, "utf8"));
   const metrics = readMetrics();
