@@ -1,46 +1,46 @@
 US & CA AGENDA — FREE DISTRIBUTION & SHOWCASE PACK
-Generated: 2026-12-07T07:13:36.325Z
+Generated: 2026-12-07T07:20:35.967Z
 Hub URL: https://us-ca-agenda.pages.dev
 Usage: Copy/adapt concise briefs below for relevant communities, newsletters, forums, and directories.
 
-1. [US] John Bolton sentenced to 6 months in prison over sharing
-   Brief: Bolton was a former national security adviser to President Trump who later became a staunch...
-   Tags: US public debate, policy & agenda analysis, john, bolton
-   Hook: Key question (US): John Bolton sentenced to 6 months in prison over sharing — what are the practical trade-offs?
-   Share: [US] John Bolton sentenced to 6 months in prison over sharing | Bolton was a former national security adviser to President Trump who later became a staunch... -> https://us-ca-agenda.pages.dev/topics/john-bolton-sentenced-to-6-months-in-prison-over-sharing-classif.html
-   Link: https://us-ca-agenda.pages.dev/topics/john-bolton-sentenced-to-6-months-in-prison-over-sharing-classif.html
-
-2. [CA] Why Russia is treating a crude, fake Burnham-Macron
-   Brief: Even though Russia's own pro-war bloggers admit a leaked call between U.K. and French leaders...
-   Tags: Canada public debate, policy & agenda analysis, russia, treating
-   Hook: Key question (CA): Why Russia is treating a crude, fake Burnham-Macron — what are the practical trade-offs?
-   Share: [CA] Why Russia is treating a crude, fake Burnham-Macron | Even though Russia's own pro-war bloggers admit a leaked call between U.K. and French leaders... -> https://us-ca-agenda.pages.dev/topics/why-russia-is-treating-a-crude-fake-burnham-macron-wiretap-as-th.html
-   Link: https://us-ca-agenda.pages.dev/topics/why-russia-is-treating-a-crude-fake-burnham-macron-wiretap-as-th.html
-
-3. [CA] Porter pilots vote in favour of striking if contract
+1. [CA] Porter pilots vote in favour of striking if contract
    Brief: The strike vote comes as Porter pilots try to negotiate their first-ever contract with the airline.
    Tags: Canada public debate, policy & agenda analysis, porter, pilots
    Hook: Key question (CA): Porter pilots vote in favour of striking if contract — what are the practical trade-offs?
    Share: [CA] Porter pilots vote in favour of striking if contract | The strike vote comes as Porter pilots try to negotiate their first-ever contract with the airline. -> https://us-ca-agenda.pages.dev/topics/porter-pilots-vote-in-favour-of-striking-if-contract-talks-fail.html
    Link: https://us-ca-agenda.pages.dev/topics/porter-pilots-vote-in-favour-of-striking-if-contract-talks-fail.html
 
-4. [CA] Trump adviser-turned-critic John Bolton gets 6 months
+2. [CA] Trump adviser-turned-critic John Bolton gets 6 months
    Brief: John Bolton, a former national security adviser to Donald Trump who later became a persistent...
    Tags: Canada public debate, policy & agenda analysis, trump, adviser
    Hook: Key question (CA): Trump adviser-turned-critic John Bolton gets 6 months — what are the practical trade-offs?
    Share: [CA] Trump adviser-turned-critic John Bolton gets 6 months | John Bolton, a former national security adviser to Donald Trump who later became a persistent... -> https://us-ca-agenda.pages.dev/topics/trump-adviser-turned-critic-john-bolton-gets-6-months-in-prison.html
    Link: https://us-ca-agenda.pages.dev/topics/trump-adviser-turned-critic-john-bolton-gets-6-months-in-prison.html
 
-5. [US] FBI interviews former USAID officials about documents
+3. [US] FBI interviews former USAID officials about documents
    Brief: The United States Agency for International Development website had been frozen since Trump...
    Tags: US public debate, policy & agenda analysis, interviews, former
    Hook: Key question (US): FBI interviews former USAID officials about documents — what are the practical trade-offs?
    Share: [US] FBI interviews former USAID officials about documents | The United States Agency for International Development website had been frozen since Trump... -> https://us-ca-agenda.pages.dev/topics/fbi-interviews-former-usaid-officials-about-documents-newly-post.html
    Link: https://us-ca-agenda.pages.dev/topics/fbi-interviews-former-usaid-officials-about-documents-newly-post.html
 
-6. [CA] India's Modi to visit Canada Dec. 11-12 as countries
+4. [CA] India's Modi to visit Canada Dec. 11-12 as countries
    Brief: Indian Prime Minister Narendra Modi will visit Canada later this month as he and Prime Minister...
    Tags: Canada public debate, policy & agenda analysis, india, modi
    Hook: Key question (CA): India's Modi to visit Canada Dec. 11-12 as countries — what are the practical trade-offs?
    Share: [CA] India's Modi to visit Canada Dec. 11-12 as countries | Indian Prime Minister Narendra Modi will visit Canada later this month as he and Prime Minister... -> https://us-ca-agenda.pages.dev/topics/indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f.html
    Link: https://us-ca-agenda.pages.dev/topics/indias-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-f.html
+
+5. [CA] Family of NHL prospect Matthew Mayich files claim
+   Brief: The U.S. law firm representing the family of Hamilton-born NHL prospect Matthew Mayich has...
+   Tags: Canada public debate, policy & agenda analysis, family, prospect
+   Hook: Key question (CA): Family of NHL prospect Matthew Mayich files claim — what are the practical trade-offs?
+   Share: [CA] Family of NHL prospect Matthew Mayich files claim | The U.S. law firm representing the family of Hamilton-born NHL prospect Matthew Mayich has... -> https://us-ca-agenda.pages.dev/topics/family-of-nhl-prospect-matthew-mayich-files-claim-notice-seeking.html
+   Link: https://us-ca-agenda.pages.dev/topics/family-of-nhl-prospect-matthew-mayich-files-claim-notice-seeking.html
+
+6. [CA] Innu child services report makes 56 recommendations —
+   Brief: Innu child services report makes 56 recommendations —... Reporting from CBC Top Stories examines...
+   Tags: Canada public debate, policy & agenda analysis, innu, child
+   Hook: Key question (CA): Innu child services report makes 56 recommendations — — what are the practical trade-offs?
+   Share: [CA] Innu child services report makes 56 recommendations — | Innu child services report makes 56 recommendations —... Reporting from CBC Top Stories examines... -> https://us-ca-agenda.pages.dev/topics/innu-child-services-report-makes-56-recommendations-calls-on-nl.html
+   Link: https://us-ca-agenda.pages.dev/topics/innu-child-services-report-makes-56-recommendations-calls-on-nl.html
