@@ -22,7 +22,7 @@
       <div style="font-size:12px;color:#0f766e;font-weight:700;">us • Field & Institutional Desk</div>
       <h2 style="font-size:18px;line-height:1.35;margin:0;">City infrastructure and transit agencies roll out municipal pass discounts and roadwork notices</h2>
       <p style="font-size:14px;color:#374151;margin:0;">Local transit authorities and city public works departments posted discounted fare programs, municipal service schedules, and neighborhood infrastructure updates.</p>
-      <a href="https://www.canada.ca/en/services/benefits.html" style="font-size:13px;font-weight:600;color:#0f766e;text-decoration:none;">Read Field Brief →</a>
+      <span  role="button" tabindex="0" style="font-size:13px;font-weight:600;color:#0f766e;text-decoration:none;">News Brief</span>
     </article>
 <!-- PREPENDED_CIVIC_CARDS_END -->
 <article style="border:1px solid #e5e7eb;border-radius:12px;padding:16px;background:#ffffff;display:flex;flex-direction:column;gap:10px;">
@@ -30,7 +30,7 @@
       <div style="font-size:12px;color:#0f766e;font-weight:700;">us • Field & Institutional Desk</div>
       <h2 style="font-size:18px;line-height:1.35;margin:0;">Municipal utility bill relief and winter electricity fee protection opened for low-income households</h2>
       <p style="font-size:14px;color:#374151;margin:0;">Local public utility and municipal assistance desks announced utility bill relief, fee waivers, and payment protections for eligible residents and seniors.</p>
-      <a href="https://www.usa.gov/benefit-finder" style="font-size:13px;font-weight:600;color:#0f766e;text-decoration:none;">Read Field Brief →</a>
+      <span  role="button" tabindex="0" style="font-size:13px;font-weight:600;color:#0f766e;text-decoration:none;">News Brief</span>
     </article>
 
 
@@ -41,7 +41,7 @@
       <div style="font-size:12px;color:#0f766e;font-weight:700;">ca • Field & Institutional Desk</div>
       <h2 style="font-size:18px;line-height:1.35;margin:0;">Local health clinics and hospital billing offices expand sliding-scale care and fee-waiver review</h2>
       <p style="font-size:14px;color:#374151;margin:0;">Regional public health agencies and municipal clinics updated patient financial assistance, hospital bill review, and local care access guidelines.</p>
-      <a href="https://www.healthcare.gov/" style="font-size:13px;font-weight:600;color:#0f766e;text-decoration:none;">Read Field Brief →</a>
+      <span  role="button" tabindex="0" style="font-size:13px;font-weight:600;color:#0f766e;text-decoration:none;">News Brief</span>
     </article>
 
 
@@ -50,7 +50,7 @@
       <div style="font-size:12px;color:#0f766e;font-weight:700;">us • Field & Institutional Desk</div>
       <h2 style="font-size:18px;line-height:1.35;margin:0;">Municipal court consumer protection and tenant dispute clinics publish updated filing fee relief</h2>
       <p style="font-size:14px;color:#374151;margin:0;">Local courts and consumer affairs offices issued guidance on tenant rights, small-claims fee waivers, and consumer refund protections.</p>
-      <a href="https://www.canada.ca/en/services/finance/consumer.html" style="font-size:13px;font-weight:600;color:#0f766e;text-decoration:none;">Read Field Brief →</a>
+      <span  role="button" tabindex="0" style="font-size:13px;font-weight:600;color:#0f766e;text-decoration:none;">News Brief</span>
     </article>
 
 
@@ -69,5 +69,33 @@
 
     </section>
   </div>
+<script id="CIVIC_NEWS_CARD_INTERACTION">
+(function () {
+  if (window.__civicNewsCardBound) return;
+  window.__civicNewsCardBound = true;
+  document.addEventListener("click", function (ev) {
+    const card = ev.target && ev.target.closest ? ev.target.closest("article") : null;
+    if (!card) return;
+    const linkEl = ev.target.closest("a");
+    if (linkEl && linkEl.getAttribute("href") && !linkEl.getAttribute("href").startsWith("http")) return;
+    ev.preventDefault();
+    document.querySelectorAll("article[data-news-open='true']").forEach(function (el) {
+      if (el !== card) el.removeAttribute("data-news-open");
+    });
+    const isOpen = card.getAttribute("data-news-open") === "true";
+    if (isOpen) {
+      card.removeAttribute("data-news-open");
+    } else {
+      card.setAttribute("data-news-open", "true");
+    }
+    const p = card.querySelector("p");
+    if (p) {
+      p.style.display = "block";
+      p.style.webkitLineClamp = isOpen ? "" : "unset";
+      p.style.maxHeight = isOpen ? "" : "none";
+    }
+  });
+})();
+</script>
 </body>
 </html>
