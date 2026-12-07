@@ -703,13 +703,24 @@ async function loadVerifiedMetricsMap(): Promise<Record<string, { views?: number
   return map;
 }
 
-function scoreTopicNiche(t: any): number {
-  const txt = `${String(t.title || "")} ${String(t.summary || "")} ${(Array.isArray(t.tags) ? t.tags.join(" ") : "")}`;
-  let s = 0;
-  if (NICHE_HIGH_RE.test(txt)) s += 25;
-  if (t.channel === "news") s += 5;
-  if (NOISE_LOW_RE.test(txt)) s -= 30;
-  return s;
+function scoreTopicNiche(item: { title?: string; summary?: string; category?: string; region?: string; url?: string }): { niche: string; civicScore: number; isCivic: boolean } {
+  const text = `${item.title || ""} ${item.summary || ""} ${item.category || ""} ${item.url || ""}`.toLowerCase();
+  const region = `${item.region || ""}`.toLowerCase();
+  const foreignBlock = /\bisrael\b|\beisenkot\b|\bgaza\b|\bukraine\b|\bkyiv\b|\brussia\b|\biran\b|\bchina\b|\bmodi\b|\bcanary islands\b|\bworld title\b|\bwheelchair rugby\b|\bnhl\b|\bsuicide\b|\bshooting\b|\bfiring squad\b|\bexploitation\b/i;
+  const civicPillars = [
+    /tax refund|tax credit|rebate|fee waiver|wage relief|benefit|assistance|cpp|pension|affordability|housing|cost of living|child care|healthcare|health care|hospital|clinic|medicare|medicaid|prescription|patient|insurance/i,
+    /municipal court|local court|district court|small claims|consumer protection|consumer rights|tenant|landlord|utility|water bill|power grid|transit|public transit|infrastructure|city council|mayor|municipality|zoning|permit/i
+  ];
+  const usCaSignal = /\bus\b|\bu\.s\.\b|united states|canada|canadian|ontario|quebec|toronto|vancouver|ottawa|alberta|manitoba|congress|senate|white house|federal|state|province|municipal|city/i.test(`${text} ${region}`);
+  let civicScore = 0;
+  for (const rx of civicPillars) {
+    const matches = text.match(new RegExp(rx.source, "gi"));
+    if (matches) civicScore += matches.length * 10;
+  }
+  if (usCaSignal) civicScore += 8;
+  if (foreignBlock.test(text)) civicScore -= 40;
+  const isCivic = civicScore >= 12 && !foreignBlock.test(text);
+  return { niche: isCivic ? "civic" : "general", civicScore, isCivic };
 }
 
 function buildFallbackCleanSummary(t: any, cleanTitle: string): string {

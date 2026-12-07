@@ -70,6 +70,36 @@ function applyUniqueNamedPhotos(html: string, pool: NamedPhoto[], startOffset = 
   });
 }
 
+function scoreTopicNiche(item: { title?: string; summary?: string; category?: string; region?: string; url?: string }): { niche: string; civicScore: number; isCivic: boolean } {
+  const text = `${item.title || ""} ${item.summary || ""} ${item.category || ""} ${item.url || ""}`.toLowerCase();
+  const region = `${item.region || ""}`.toLowerCase();
+  const foreignBlock = /\bisrael\b|\beisenkot\b|\bgaza\b|\bukraine\b|\bkyiv\b|\brussia\b|\biran\b|\bchina\b|\bmodi\b|\bcanary islands\b|\bworld title\b|\bwheelchair rugby\b|\bnhl\b|\bsuicide\b|\bshooting\b|\bfiring squad\b|\bexploitation\b/i;
+  const civicPillars = [
+    /tax refund|tax credit|rebate|fee waiver|wage relief|benefit|assistance|cpp|pension|affordability|housing|cost of living|child care|healthcare|health care|hospital|clinic|medicare|medicaid|prescription|patient|insurance/i,
+    /municipal court|local court|district court|small claims|consumer protection|consumer rights|tenant|landlord|utility|water bill|power grid|transit|public transit|infrastructure|city council|mayor|municipality|zoning|permit/i
+  ];
+  const usCaSignal = /\bus\b|\bu\.s\.\b|united states|canada|canadian|ontario|quebec|toronto|vancouver|ottawa|alberta|manitoba|congress|senate|white house|federal|state|province|municipal|city/i.test(`${text} ${region}`);
+  let civicScore = 0;
+  for (const rx of civicPillars) {
+    const matches = text.match(new RegExp(rx.source, "gi"));
+    if (matches) civicScore += matches.length * 10;
+  }
+  if (usCaSignal) civicScore += 8;
+  if (foreignBlock.test(text)) civicScore -= 40;
+  const isCivic = civicScore >= 12 && !foreignBlock.test(text);
+  return { niche: isCivic ? "civic" : "general", civicScore, isCivic };
+}
+function filterCivicBriefHtml(html: string): string {
+  const civicMatch = /tax refund|tax credit|rebate|fee waiver|wage relief|benefit|assistance|cpp|pension|affordability|housing|cost of living|child care|healthcare|health care|hospital|clinic|medicare|medicaid|prescription|patient|insurance|municipal court|local court|district court|small claims|consumer protection|consumer rights|tenant|landlord|utility|water bill|power grid|transit|public transit|infrastructure|city council|mayor|municipality|zoning|permit/i;
+  const offTopicMatch = /\bisrael\b|\beisenkot\b|\bgaza\b|\bukraine\b|\bkyiv\b|\brussia\b|\biran\b|\bchina\b|\bmodi\b|\bcanary islands\b|\bworld title\b|\bwheelchair rugby\b|\bnhl\b|\bsuicide\b|\bshooting\b|\bfiring squad\b|\bexploitation\b/i;
+  return html.replace(/<article\b[\s\S]*?<\/article>/gi, (article) => {
+    const plain = article.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+    if (offTopicMatch.test(plain)) return "";
+    if (!civicMatch.test(plain)) return "";
+    return article;
+  });
+}
+
 function finalizeSiteTabsAndBriefs(): void {
   const civicNamedPool: NamedPhoto[] = [
     { name: "civic-01-team-collab", url: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80" },
