@@ -939,6 +939,7 @@ function scoreTopicNiche(item: any): number {
   if (CIVIC_RE.test(txt)) s += 40;
   if (LOCAL_PUBLIC_RE.test(txt) || item?.isLocalPublicBulletin) s += 25;
   s += Math.round(scoreNorthAmericaCivicPriority(item) * 0.35);
+  s += Math.round(scoreNorthAmericaCivicPriority(item) * 0.35);
   if (NOISE_LOW_RE.test(txt)) s -= 30;
   return s;
 }
