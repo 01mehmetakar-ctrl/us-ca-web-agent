@@ -1191,6 +1191,8 @@ function runSelfCritique(state: AgentState): SelfCritiqueResult {
   const activeLayout = applyHighTrafficLayoutProfile(state, critique);
   console.log("LAYOUT_PROFILE:", activeLayout, "-", state.layoutProfileReason);
 
+  try { const { createRequire } = require("module"); const _freq = createRequire(__filename); const _fAdded = _freq("../scripts/feed-civic-sources.cjs").runFeedCivicSources(); if (_fAdded > 0) console.log("Fed " + _fAdded + " fresh civic brief(s) from sources"); } catch (_) {}
+
   try { const { createRequire } = require("module"); const _req = createRequire(__filename); const { runPrependCivicCards } = _req("../scripts/prepend-civic-cards.cjs"); const _added = runPrependCivicCards(); if (_added > 0) console.log("Prepended " + _added + " new civic card(s) at /civic-briefs/"); } catch (_) {}
   const growthLogs = runGrowthEngine(state, critique);
   const fallbackFilled = ensureTopicImages(state);

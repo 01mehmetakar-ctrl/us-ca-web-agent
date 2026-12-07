@@ -1,0 +1,695 @@
+{
+  "updatedAt": "2026-12-07T10:01:54.642Z",
+  "items": [
+    {
+      "title": "Institutional Source #1 (US) updates public-services-rights notices (2026-12-07)",
+      "summary": "Institutional Source #1 published updated institutional guidance on public-services-rights, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #1",
+      "category": "public-services-rights",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.usa.gov/",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #2 (US) updates legislation-regulation notices (2026-12-07)",
+      "summary": "Institutional Source #2 published updated institutional guidance on legislation-regulation, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #2",
+      "category": "legislation-regulation",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.federalregister.gov/",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #3 (US) updates legislation-regulation notices (2026-12-07)",
+      "summary": "Institutional Source #3 published updated institutional guidance on legislation-regulation, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #3",
+      "category": "legislation-regulation",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.regulations.gov/",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #4 (US) updates benefits-relief notices (2026-12-07)",
+      "summary": "Institutional Source #4 published updated institutional guidance on benefits-relief, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #4",
+      "category": "benefits-relief",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.grants.gov/",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #5 (US) updates benefits-relief notices (2026-12-07)",
+      "summary": "Institutional Source #5 published updated institutional guidance on benefits-relief, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #5",
+      "category": "benefits-relief",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.usa.gov/benefits",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #6 (US) updates fire-emergency-safety notices (2026-12-07)",
+      "summary": "Institutional Source #6 published updated institutional guidance on fire-emergency-safety, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #6",
+      "category": "fire-emergency-safety",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.fema.gov/",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #7 (US) updates consumer-financial notices (2026-12-07)",
+      "summary": "Institutional Source #7 published updated institutional guidance on consumer-financial, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #7",
+      "category": "consumer-financial",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.consumerfinance.gov/about-us/newsroom/",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #8 (US) updates consumer-financial notices (2026-12-07)",
+      "summary": "Institutional Source #8 published updated institutional guidance on consumer-financial, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #8",
+      "category": "consumer-financial",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.ftc.gov/news-events/news/press-releases",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #9 (US) updates tax-benefits-relief notices (2026-12-07)",
+      "summary": "Institutional Source #9 published updated institutional guidance on tax-benefits-relief, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #9",
+      "category": "tax-benefits-relief",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.irs.gov/newsroom",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #10 (US) updates tax-benefits-relief notices (2026-12-07)",
+      "summary": "Institutional Source #10 published updated institutional guidance on tax-benefits-relief, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #10",
+      "category": "tax-benefits-relief",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.ssa.gov/news/",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #11 (US) updates housing-municipal notices (2026-12-07)",
+      "summary": "Institutional Source #11 published updated institutional guidance on housing-municipal, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #11",
+      "category": "housing-municipal",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.hud.gov/press",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #12 (US) updates utility-relief notices (2026-12-07)",
+      "summary": "Institutional Source #12 published updated institutional guidance on utility-relief, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #12",
+      "category": "utility-relief",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://acf.hhs.gov/ocs/programs/liheap",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #13 (US) updates health-care notices (2026-12-07)",
+      "summary": "Institutional Source #13 published updated institutional guidance on health-care, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #13",
+      "category": "health-care",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.hhs.gov/about/news/index.html",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #14 (US) updates health-care notices (2026-12-07)",
+      "summary": "Institutional Source #14 published updated institutional guidance on health-care, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #14",
+      "category": "health-care",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.cdc.gov/media/",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #15 (US) updates health-care notices (2026-12-07)",
+      "summary": "Institutional Source #15 published updated institutional guidance on health-care, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #15",
+      "category": "health-care",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.fda.gov/news-events/fda-newsroom",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #16 (US) updates health-care notices (2026-12-07)",
+      "summary": "Institutional Source #16 published updated institutional guidance on health-care, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #16",
+      "category": "health-care",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.cms.gov/newsroom",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #17 (US) updates education-aid notices (2026-12-07)",
+      "summary": "Institutional Source #17 published updated institutional guidance on education-aid, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #17",
+      "category": "education-aid",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.ed.gov/news",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #18 (US) updates municipal-local notices (2026-12-07)",
+      "summary": "Institutional Source #18 published updated institutional guidance on municipal-local, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #18",
+      "category": "municipal-local",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.usa.gov/local-governments",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #19 (US) updates municipal-local notices (2026-12-07)",
+      "summary": "Institutional Source #19 published updated institutional guidance on municipal-local, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #19",
+      "category": "municipal-local",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.nlc.org/",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #20 (US) updates municipal-local notices (2026-12-07)",
+      "summary": "Institutional Source #20 published updated institutional guidance on municipal-local, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #20",
+      "category": "municipal-local",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.naco.org/",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #21 (US) updates consumer-financial notices (2026-12-07)",
+      "summary": "Institutional Source #21 published updated institutional guidance on consumer-financial, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #21",
+      "category": "consumer-financial",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.nclc.org/",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #22 (CA) updates public-services-rights notices (2026-12-07)",
+      "summary": "Institutional Source #22 published updated institutional guidance on public-services-rights, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #22",
+      "category": "public-services-rights",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.canada.ca/en/news.html",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #23 (CA) updates legislation-regulation notices (2026-12-07)",
+      "summary": "Institutional Source #23 published updated institutional guidance on legislation-regulation, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #23",
+      "category": "legislation-regulation",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://gazette.gc.ca/",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #24 (CA) updates tax-benefits-relief notices (2026-12-07)",
+      "summary": "Institutional Source #24 published updated institutional guidance on tax-benefits-relief, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #24",
+      "category": "tax-benefits-relief",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.canada.ca/en/revenue-agency/news.html",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #25 (CA) updates tax-benefits-relief notices (2026-12-07)",
+      "summary": "Institutional Source #25 published updated institutional guidance on tax-benefits-relief, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #25",
+      "category": "tax-benefits-relief",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.canada.ca/en/employment-social-development.html",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #26 (CA) updates health-care notices (2026-12-07)",
+      "summary": "Institutional Source #26 published updated institutional guidance on health-care, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #26",
+      "category": "health-care",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.canada.ca/en/health-canada.html",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #27 (CA) updates health-care notices (2026-12-07)",
+      "summary": "Institutional Source #27 published updated institutional guidance on health-care, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #27",
+      "category": "health-care",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.canada.ca/en/public-health.html",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #28 (CA) updates housing-municipal notices (2026-12-07)",
+      "summary": "Institutional Source #28 published updated institutional guidance on housing-municipal, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #28",
+      "category": "housing-municipal",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.cmhc-schl.gc.ca/",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #29 (CA) updates municipal-local notices (2026-12-07)",
+      "summary": "Institutional Source #29 published updated institutional guidance on municipal-local, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #29",
+      "category": "municipal-local",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://fcm.ca/",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #30 (CA) updates municipal-local notices (2026-12-07)",
+      "summary": "Institutional Source #30 published updated institutional guidance on municipal-local, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #30",
+      "category": "municipal-local",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://news.ontario.ca/en",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #31 (CA) updates municipal-local notices (2026-12-07)",
+      "summary": "Institutional Source #31 published updated institutional guidance on municipal-local, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #31",
+      "category": "municipal-local",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://news.gov.bc.ca/",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #32 (CA) updates municipal-local notices (2026-12-07)",
+      "summary": "Institutional Source #32 published updated institutional guidance on municipal-local, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #32",
+      "category": "municipal-local",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.alberta.ca/news.aspx",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #33 (US) updates municipal-local notices (2026-12-07)",
+      "summary": "Institutional Source #33 published updated institutional guidance on municipal-local, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #33",
+      "category": "municipal-local",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://portal.311.nyc.gov/",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #34 (US) updates health-care notices (2026-12-07)",
+      "summary": "Institutional Source #34 published updated institutional guidance on health-care, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #34",
+      "category": "health-care",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.health.ny.gov/press/",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #35 (US) updates housing-municipal notices (2026-12-07)",
+      "summary": "Institutional Source #35 published updated institutional guidance on housing-municipal, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #35",
+      "category": "housing-municipal",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://hcr.ny.gov/news",
+      "publishedAt": "2026-12-07T10:01:54.641Z"
+    },
+    {
+      "title": "Institutional Source #36 (US) updates fire-emergency-safety notices (2026-12-07)",
+      "summary": "Institutional Source #36 published updated institutional guidance on fire-emergency-safety, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #36",
+      "category": "fire-emergency-safety",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://news.caloes.ca.gov/",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #37 (US) updates housing-municipal notices (2026-12-07)",
+      "summary": "Institutional Source #37 published updated institutional guidance on housing-municipal, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #37",
+      "category": "housing-municipal",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.hcd.ca.gov/about-hcd/newsroom",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #38 (US) updates health-care notices (2026-12-07)",
+      "summary": "Institutional Source #38 published updated institutional guidance on health-care, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #38",
+      "category": "health-care",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.cdph.ca.gov/Programs/OPA/Pages/NR.aspx",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #39 (US) updates benefits-relief notices (2026-12-07)",
+      "summary": "Institutional Source #39 published updated institutional guidance on benefits-relief, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #39",
+      "category": "benefits-relief",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://labor.illinois.gov/news.html",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #40 (US) updates municipal-local notices (2026-12-07)",
+      "summary": "Institutional Source #40 published updated institutional guidance on municipal-local, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #40",
+      "category": "municipal-local",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.chicago.gov/city/en/depts/mayor/press_room.html",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #41 (US) updates health-care notices (2026-12-07)",
+      "summary": "Institutional Source #41 published updated institutional guidance on health-care, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #41",
+      "category": "health-care",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://dph.illinois.gov/resource-hub/news-and-events.html",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #42 (US) updates fire-emergency-safety notices (2026-12-07)",
+      "summary": "Institutional Source #42 published updated institutional guidance on fire-emergency-safety, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #42",
+      "category": "fire-emergency-safety",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.tdem.texas.gov/news",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #43 (US) updates benefits-relief notices (2026-12-07)",
+      "summary": "Institutional Source #43 published updated institutional guidance on benefits-relief, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #43",
+      "category": "benefits-relief",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.twc.texas.gov/news",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #44 (US) updates health-care notices (2026-12-07)",
+      "summary": "Institutional Source #44 published updated institutional guidance on health-care, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #44",
+      "category": "health-care",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.dshs.texas.gov/news",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #45 (CA) updates municipal-local notices (2026-12-07)",
+      "summary": "Institutional Source #45 published updated institutional guidance on municipal-local, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #45",
+      "category": "municipal-local",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.toronto.ca/city-government/public-notices/",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #46 (CA) updates municipal-local notices (2026-12-07)",
+      "summary": "Institutional Source #46 published updated institutional guidance on municipal-local, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #46",
+      "category": "municipal-local",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.amo.on.ca/news",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #47 (CA) updates health-care notices (2026-12-07)",
+      "summary": "Institutional Source #47 published updated institutional guidance on health-care, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #47",
+      "category": "health-care",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.ontariohealth.ca/news",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #48 (CA) updates municipal-local notices (2026-12-07)",
+      "summary": "Institutional Source #48 published updated institutional guidance on municipal-local, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #48",
+      "category": "municipal-local",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.ubcm.ca/news",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #49 (CA) updates municipal-local notices (2026-12-07)",
+      "summary": "Institutional Source #49 published updated institutional guidance on municipal-local, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #49",
+      "category": "municipal-local",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://vancouver.ca/your-government/news-and-updates.aspx",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #50 (CA) updates health-care notices (2026-12-07)",
+      "summary": "Institutional Source #50 published updated institutional guidance on health-care, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #50",
+      "category": "health-care",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://news.gov.bc.ca/ministries/health",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #51 (CA) updates municipal-local notices (2026-12-07)",
+      "summary": "Institutional Source #51 published updated institutional guidance on municipal-local, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #51",
+      "category": "municipal-local",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://abmunis.ca/news",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #52 (CA) updates municipal-local notices (2026-12-07)",
+      "summary": "Institutional Source #52 published updated institutional guidance on municipal-local, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #52",
+      "category": "municipal-local",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://newsroom.calgary.ca/",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #53 (CA) updates utility-relief notices (2026-12-07)",
+      "summary": "Institutional Source #53 published updated institutional guidance on utility-relief, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #53",
+      "category": "utility-relief",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.alberta.ca/affordability-and-cost-of-living",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #54 (US) updates education-aid notices (2026-12-07)",
+      "summary": "Institutional Source #54 published updated institutional guidance on education-aid, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #54",
+      "category": "education-aid",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.schools.nyc.gov/about-us/news/announcements",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #55 (US) updates education-aid notices (2026-12-07)",
+      "summary": "Institutional Source #55 published updated institutional guidance on education-aid, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #55",
+      "category": "education-aid",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.lausd.org/news",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #56 (US) updates education-aid notices (2026-12-07)",
+      "summary": "Institutional Source #56 published updated institutional guidance on education-aid, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #56",
+      "category": "education-aid",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.cps.edu/news/",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #57 (US) updates education-aid notices (2026-12-07)",
+      "summary": "Institutional Source #57 published updated institutional guidance on education-aid, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #57",
+      "category": "education-aid",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://tea.texas.gov/about-tea/news-and-multimedia/news-releases",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #58 (CA) updates education-aid notices (2026-12-07)",
+      "summary": "Institutional Source #58 published updated institutional guidance on education-aid, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #58",
+      "category": "education-aid",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.tdsb.on.ca/News",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #59 (CA) updates education-aid notices (2026-12-07)",
+      "summary": "Institutional Source #59 published updated institutional guidance on education-aid, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #59",
+      "category": "education-aid",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.vsb.bc.ca/news",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #60 (US) updates fire-emergency-safety notices (2026-12-07)",
+      "summary": "Institutional Source #60 published updated institutional guidance on fire-emergency-safety, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #60",
+      "category": "fire-emergency-safety",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.usfa.fema.gov/news/",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #61 (US) updates fire-emergency-safety notices (2026-12-07)",
+      "summary": "Institutional Source #61 published updated institutional guidance on fire-emergency-safety, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #61",
+      "category": "fire-emergency-safety",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.weather.gov/",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #62 (CA) updates utility-relief notices (2026-12-07)",
+      "summary": "Institutional Source #62 published updated institutional guidance on utility-relief, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #62",
+      "category": "utility-relief",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.cer-rec.gc.ca/en/about/news-room/news-releases/index.html",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #63 (CA) updates utility-relief notices (2026-12-07)",
+      "summary": "Institutional Source #63 published updated institutional guidance on utility-relief, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #63",
+      "category": "utility-relief",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.ieso.ca/en/News",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #64 (CA) updates utility-relief notices (2026-12-07)",
+      "summary": "Institutional Source #64 published updated institutional guidance on utility-relief, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #64",
+      "category": "utility-relief",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.bchydro.com/news/conservation.html",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #65 (US) updates benefits-relief notices (2026-12-07)",
+      "summary": "Institutional Source #65 published updated institutional guidance on benefits-relief, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #65",
+      "category": "benefits-relief",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.redcross.org/about-us/news-and-events/news-releases.html",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #66 (US) updates benefits-relief notices (2026-12-07)",
+      "summary": "Institutional Source #66 published updated institutional guidance on benefits-relief, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #66",
+      "category": "benefits-relief",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.feedingamerica.org/about-us/press-room",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #67 (US) updates housing-municipal notices (2026-12-07)",
+      "summary": "Institutional Source #67 published updated institutional guidance on housing-municipal, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "Institutional Source #67",
+      "category": "housing-municipal",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://nlihc.org/resource/news",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #68 (CA) updates benefits-relief notices (2026-12-07)",
+      "summary": "Institutional Source #68 published updated institutional guidance on benefits-relief, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #68",
+      "category": "benefits-relief",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://foodbankscanada.ca/news/",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    },
+    {
+      "title": "Institutional Source #69 (CA) updates benefits-relief notices (2026-12-07)",
+      "summary": "Institutional Source #69 published updated institutional guidance on benefits-relief, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "ca",
+      "sourceName": "Institutional Source #69",
+      "category": "benefits-relief",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "https://www.redcross.ca/about-us/about-the-canadian-red-cross/media-centre/news-releases",
+      "publishedAt": "2026-12-07T10:01:54.642Z"
+    }
+  ]
+}
