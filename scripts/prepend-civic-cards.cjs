@@ -274,15 +274,16 @@ function runPrependCivicCards() {
 
     const newStories = stories.filter((st) => !existingKeys.has(normTitle(st.title)));
     if (newStories.length > 0) {
-      const renderedNewCards = newStories.map((st) => {
+      const renderedNewCards = newStories.map((st, cardIdx) => {
         let card = templateArticle;
         card = card.replace(/(<a\b[^>]*\bhref=")[^"]*(")/i, `$1${esc(st.relUrl)}$2`);
         card = card.replace(/Read Field Brief[^<]*/gi, "Open Brief");
         card = card.replace(/Open Story[^<]*/gi, "Open Brief");
         card = card.replace(/(<h[1-4]\b[^>]*>)([\s\S]*?)(<\/h[1-4]>)/i, `$1${esc(st.title)}$3`);
         card = card.replace(/(<p\b[^>]*>)([\s\S]*?)(<\/p>)/i, `$1${esc(st.lead.slice(0, 185))}$3`);
-        if (st.heroImg) {
-          card = card.replace(/(<img\b[^>]*\bsrc=")[^"]*(")/i, `$1${esc(st.heroImg)}$2`);
+        const pickedImg = images.length > 0 ? images[(cardIdx + 1) % images.length] : st.heroImg;
+        if (pickedImg) {
+          card = card.replace(/(<img\b[^>]*\bsrc=")[^"]*(")/i, `$1${esc(pickedImg)}$2`);
         }
         return card;
       }).join("\n");

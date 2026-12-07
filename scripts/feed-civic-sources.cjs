@@ -47,7 +47,8 @@ function runFeedCivicSources() {
 
   for (let i = 0; i < sources.length; i++) {
     const src = sources[i] || {};
-    const srcName = String(src.name || src.sourceName || src.agency || src.title || ("Institutional Source #" + (i + 1))).replace(/\s+/g, " ").trim();
+    const rawName = String(src.name || src.sourceName || src.agency || src.title || (src.url ? new URL(src.url).hostname.replace(/^www\./, "") : ("Civic Desk " + (i + 1))));
+    const srcName = (/^Institutional Source #\d+$/i.test(rawName.trim()) && src.url) ? new URL(src.url).hostname.replace(/^www\./, "") : rawName.replace(/\s+/g, " ").trim();
     const regionRaw = String(src.region || src.country || "us").toLowerCase();
     const region = regionRaw.startsWith("ca") || /canada|ontario|bc|quebec|ottawa|toronto|vancouver/i.test(srcName) ? "ca" : "us";
     const topic = String(src.topic || src.category || src.focus || "Public Notice, Fee Relief & Household Benefit").replace(/\s+/g, " ").trim();
