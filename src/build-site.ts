@@ -1,80 +1,69 @@
 
-function applyCivicTopTabsOnBuild(html: string): string {
-  if (typeof html !== "string" || html.includes('href="/civic-briefs/"')) return html;
-  const bar = "<div id=\"civic-top-tabs\" style=\"max-width:1200px;margin:14px auto 0;padding:0 20px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;\"><a href=\"/\" style=\"padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;background:#111827;color:#ffffff;\">1. Agenda Feed</a><a href=\"/civic-briefs/\" style=\"padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;background:#0f766e;color:#ffffff;\">2. Civic, Relief &amp; Field Briefs</a></div>";
-  if (/<div class="wrap"[^>]*>/i.test(html)) {
-    return html.replace(/(<div class="wrap"[^>]*>)/i, "$1\n  " + bar);
+function finalizeSiteTabsAndBriefs(): void {
+  const pubDir = path.join(process.cwd(), "public");
+  if (!fs.existsSync(pubDir)) return;
+
+  const makeBar = (active: "agenda" | "civic") =>
+    `<div id="global-civic-tabs" style="max-width:1200px;margin:14px auto 6px;padding:0 20px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-family:system-ui,-apple-system,sans-serif;">
+      <a href="/" style="padding:8px 16px;border-radius:999px;text-decoration:none;font-weight:700;font-size:13px;${active === "agenda" ? "background:#111827;color:#ffffff;" : "background:#f3f4f6;color:#111827;border:1px solid #e5e7eb;"}">1. Agenda Feed</a>
+      <a href="/civic-briefs/" style="padding:8px 16px;border-radius:999px;text-decoration:none;font-weight:700;font-size:13px;${active === "civic" ? "background:#0f766e;color:#ffffff;" : "background:#f0fdfa;color:#0f766e;border:1px solid #99f6e4;"}">2. Civic, Relief &amp; Field Briefs</a>
+    </div>`;
+
+  const targets = [
+    { file: path.join(pubDir, "index.html"), active: "agenda" as const },
+    { file: path.join(pubDir, "us", "index.html"), active: "agenda" as const },
+    { file: path.join(pubDir, "ca", "index.html"), active: "agenda" as const },
+    { file: path.join(pubDir, "civic-briefs", "index.html"), active: "civic" as const }
+  ];
+
+  for (const t of targets) {
+    if (!fs.existsSync(t.file)) continue;
+    let html = fs.readFileSync(t.file, "utf8");
+    html = html.replace(/<div id="(?:civic-tabs-bar|civic-top-tabs|global-civic-tabs)"[sS]*?</div>s*/gi, "");
+    html = html.replace(/<nav[^>]*>[sS]*?2.s*Civic,s*Reliefs*&amp;s*Fields*Briefs[sS]*?</nav>s*/gi, "");
+    const bar = makeBar(t.active);
+    if (/<body[^>]*>/i.test(html)) {
+      html = html.replace(/(<body[^>]*>)/i, `$1\n${bar}`);
+    } else {
+      html = `${bar}\n${html}`;
+    }
+    fs.writeFileSync(t.file, html, "utf8");
   }
-  if (/<body[^>]*>/i.test(html)) {
-    return html.replace(/(<body[^>]*>)/i, "$1\n" + bar);
-  }
-  return bar + "\n" + html;
 }
 
 
 
 
-function insertCivicTopTabs(s: string): string {
-  if (typeof s !== "string") return s;
-  const bar = "<div id=\"civic-top-tabs\" style=\"max-width:1200px;margin:14px auto 0;padding:0 20px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;\"><a href=\"/\" style=\"padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;background:#111827;color:#ffffff;\">1. Agenda Feed</a><a href=\"/civic-briefs/\" style=\"padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;background:#0f766e;color:#ffffff;\">2. Civic, Relief &amp; Field Briefs</a></div>";
-  let out = s.replace(/<title>([\s\S]*?)<\/title>/i, (_, inner) => "<title>" + inner.replace(/<div id="civic-top-tabs"[\s\S]*?<\/div>\s*/gi, "").trim() + "</title>");
-  out = out.replace(/<div id="civic-top-tabs"[\s\S]*?<\/div>\s*/gi, "");
-  if (/<div class="wrap"[^>]*>/i.test(out)) return out.replace(/(<div class="wrap"[^>]*>)/i, "$1\n  " + bar);
-  if (/<body[^>]*>/i.test(out)) return out.replace(/(<body[^>]*>)/i, "$1\n" + bar);
-  return bar + "\n" + out;
-}
 
 
-function withCivicTabsBar(html: string): string {
-  if (typeof html !== "string" || html.includes('href="/civic-briefs/"')) return html;
-  const bar = '<div id="civic-tabs-bar" style="max-width:1200px;margin:14px auto 0;padding:0 20px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;"><a href="/" style="padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;background:#111827;color:#ffffff;">1. Agenda Feed</a><a href="/civic-briefs/" style="padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;background:#0f766e;color:#ffffff;">2. Civic, Relief &amp; Field Briefs</a></div>';
-  if (/<body[^>]*>/i.test(html)) {
-    return html.replace(/(<body[^>]*>)/i, '$1\n' + bar);
-  }
-  return bar + html;
-}
 
 
-function ensureCivicTabsInHtml(html: string): string {
-  if (typeof html !== "string" || html.includes('href="/civic-briefs/"')) return html;
-  const tabBar = '<div id="civic-tab-switch" style="max-width:1200px;margin:14px auto 0;padding:0 20px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;"><a href="/" style="padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;background:#111827;color:#ffffff;">1. Agenda Feed</a><a href="/civic-briefs/" style="padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;background:#0f766e;color:#ffffff;">2. Civic, Relief &amp; Field Briefs</a></div>';
-  if (/<body[^>]*>/i.test(html)) {
-    return html.replace(/(<body[^>]*>)/i, '$1\n' + tabBar);
-  }
-  return tabBar + html;
-}
 
 
-function appendCivicTopBar(html: string): string {
-  if (!html || html.includes('href="/civic-briefs/"')) return html;
-  const bar = '<div id="civic-briefs-top-bar" style="max-width:1200px;margin:14px auto 0;padding:0 20px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;"><a href="/" style="padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;background:#111827;color:#ffffff;">1. Agenda Feed</a><a href="/civic-briefs/" style="padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;background:#0f766e;color:#ffffff;">2. Civic, Relief &amp; Field Briefs</a></div>';
-  if (/<body[^>]*>/i.test(html)) {
-    return html.replace(/(<body[^>]*>)/i, '$1\n' + bar);
-  }
-  return bar + html;
-}
 
 
-function injectCivicTabNav(html: string, activeTab: "agenda" | "civic"): string {
-  const navHtml = `<nav class="site-tabs" style="display:flex;gap:10px;align-items:center;margin:12px 0 18px;flex-wrap:wrap"><a href="/" style="padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:600;${activeTab === "agenda" ? "background:#111827;color:#ffffff;" : "background:#f3f4f6;color:#111827;"}">1. Agenda Feed</a><a href="/civic-briefs/" style="padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:600;${activeTab === "civic" ? "background:#0f766e;color:#ffffff;" : "background:#f0fdfa;color:#0f766e;border:1px solid #99f6e4;"}">2. Civic, Relief &amp; Field Briefs</a></nav>`;
-  if (/<body[^>]*>/i.test(html)) {
-    return html.replace(/(<body[^>]*>)/i, `$1\n<div style="max-width:1200px;margin:0 auto;padding:0 16px;">${navHtml}</div>`);
-  }
-  return navHtml + html;
-}
+
+
 
 function buildCivicBriefsPages(topics: any[]): void {
   const civicDir = path.join(process.cwd(), "public", "civic-briefs");
   fs.mkdirSync(civicDir, { recursive: true });
 
-  const reliefRe = /(refund|rebate|tax|fee|waiver|grant|benefit|subsidy|discount|claim|settlement|court|tribunal|municipal|city|county|district|health|hospital|clinic|regulation|statute|ordinance|bylaw|cost|afford)/i;
+  const highReliefRe = /\b(refund|rebate|tax relief|property tax|waste fee|garbage fee|fee waiver|grant|benefit|subsidy|discount|claim|settlement|cost of living|affordability|cpp|pension|allowance|credit)\b/i;
+  const civicInstRe = /\b(municipal|city council|county|borough|ward|district|health|hospital|clinic|medical|patient|pharmacy|court|tribunal|bylaw|ordinance|regulation|statute|ombudsman|consumer|recall|advisory|housing|transit|utility|hydro|water bill)\b/i;
+  const noiseRe = /\b(spacex|satellites|orbit|iran|missile|drone|military|shooter|execution|firing squad|jail|prison|mangione|nhl|golfers|billie holiday)\b/i;
+
   const ranked = [...(Array.isArray(topics) ? topics : [])]
-    .sort((a, b) => {
-      const aHit = reliefRe.test(`${a?.title || ""} ${a?.summary || ""}`) ? 1 : 0;
-      const bHit = reliefRe.test(`${b?.title || ""} ${b?.summary || ""}`) ? 1 : 0;
-      if (bHit !== aHit) return bHit - aHit;
-      return (Number(b?.score) || 0) - (Number(a?.score) || 0);
+    .map((item) => {
+      const txt = `${item?.title || ""} ${item?.summary || ""} ${item?.source || ""}`;
+      let rScore = Number(item?.score) || 0;
+      if (highReliefRe.test(txt)) rScore += 120;
+      if (civicInstRe.test(txt)) rScore += 60;
+      if (noiseRe.test(txt)) rScore -= 150;
+      return { item, rScore };
     })
+    .sort((a, b) => b.rScore - a.rScore)
+    .map((x) => x.item)
     .slice(0, 24);
 
   const cardsHtml = ranked.map((item, idx) => {
@@ -1115,6 +1104,7 @@ function writeFeedAndOutreachPack(topics: Topic[]) {
 }
 writeFeedAndOutreachPack(state.topics);
   buildCivicBriefsPages(Array.isArray(state?.topics) ? state.topics : []);
+  finalizeSiteTabsAndBriefs();
 console.log(`Built ${sortedTopics.length} topic pages + visual cards + JSON-LD + sitemap.xml + robots.txt + feed.xml + outreach-pack.txt`);
 }
 
