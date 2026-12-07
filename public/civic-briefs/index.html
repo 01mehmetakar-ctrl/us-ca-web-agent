@@ -17,7 +17,7 @@
     </header>
     <section style="display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;">
       <!-- PREPENDED_CIVIC_CARDS_START -->
-<article style="border:1px solid #e5e7eb;border-radius:12px;padding:16px;background:#ffffff;display:flex;flex-direction:column;gap:10px;">
+<article style="border:1px solid #e5e7eb;border-radius:12px;padding:16px;background:#ffffff;display:flex;flex-direction:column;gap:10px;cursor:pointer;" onclick="window.__openCivicCard && window.__openCivicCard(this, event)">
       <img data-photo-name="civic-22-digital-network" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80" alt="Civic and relief brief" style="width:100%;height:170px;object-fit:cover;border-radius:8px;display:block;">
       <div style="font-size:12px;color:#0f766e;font-weight:700;">us • Field & Institutional Desk</div>
       <h2 style="font-size:18px;line-height:1.35;margin:0;">City infrastructure and transit agencies roll out municipal pass discounts and roadwork notices</h2>
@@ -25,7 +25,7 @@
       <span  role="button" tabindex="0" style="font-size:13px;font-weight:600;color:#0f766e;text-decoration:none;">News Brief</span>
     </article>
 <!-- PREPENDED_CIVIC_CARDS_END -->
-<article style="border:1px solid #e5e7eb;border-radius:12px;padding:16px;background:#ffffff;display:flex;flex-direction:column;gap:10px;">
+<article style="border:1px solid #e5e7eb;border-radius:12px;padding:16px;background:#ffffff;display:flex;flex-direction:column;gap:10px;cursor:pointer;" onclick="window.__openCivicCard && window.__openCivicCard(this, event)">
       <img data-photo-name="civic-22-digital-network" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80" alt="Civic and relief brief" style="width:100%;height:170px;object-fit:cover;border-radius:8px;display:block;">
       <div style="font-size:12px;color:#0f766e;font-weight:700;">us • Field & Institutional Desk</div>
       <h2 style="font-size:18px;line-height:1.35;margin:0;">Municipal utility bill relief and winter electricity fee protection opened for low-income households</h2>
@@ -36,7 +36,7 @@
 
 
 
-<article style="border:1px solid #e5e7eb;border-radius:12px;padding:16px;background:#ffffff;display:flex;flex-direction:column;gap:10px;">
+<article style="border:1px solid #e5e7eb;border-radius:12px;padding:16px;background:#ffffff;display:flex;flex-direction:column;gap:10px;cursor:pointer;" onclick="window.__openCivicCard && window.__openCivicCard(this, event)">
       <img data-photo-name="civic-27-green-energy" src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1200&q=80" alt="Civic and relief brief" style="width:100%;height:170px;object-fit:cover;border-radius:8px;display:block;">
       <div style="font-size:12px;color:#0f766e;font-weight:700;">ca • Field & Institutional Desk</div>
       <h2 style="font-size:18px;line-height:1.35;margin:0;">Local health clinics and hospital billing offices expand sliding-scale care and fee-waiver review</h2>
@@ -45,7 +45,7 @@
     </article>
 
 
-<article style="border:1px solid #e5e7eb;border-radius:12px;padding:16px;background:#ffffff;display:flex;flex-direction:column;gap:10px;">
+<article style="border:1px solid #e5e7eb;border-radius:12px;padding:16px;background:#ffffff;display:flex;flex-direction:column;gap:10px;cursor:pointer;" onclick="window.__openCivicCard && window.__openCivicCard(this, event)">
       <img data-photo-name="civic-30-trade-port" src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1200&q=80" alt="Civic and relief brief" style="width:100%;height:170px;object-fit:cover;border-radius:8px;display:block;">
       <div style="font-size:12px;color:#0f766e;font-weight:700;">us • Field & Institutional Desk</div>
       <h2 style="font-size:18px;line-height:1.35;margin:0;">Municipal court consumer protection and tenant dispute clinics publish updated filing fee relief</h2>
@@ -113,6 +113,59 @@
     bodyEl.textContent = p ? p.textContent.trim() : "";
     drawer.classList.add("open");
   }, true);
+})();
+</script>
+<script id="INLINE_CIVIC_CARD_READER">
+(function () {
+  if (!document.getElementById("civic-inline-modal-style")) {
+    var st = document.createElement("style");
+    st.id = "civic-inline-modal-style";
+    st.textContent = [
+      "article a { pointer-events: none; }",
+      "#civic-inline-backdrop { display: none; position: fixed; inset: 0; background: rgba(15,23,42,0.6); z-index: 2147483647; align-items: center; justify-content: center; padding: 16px; }",
+      "#civic-inline-backdrop.open { display: flex; }",
+      "#civic-inline-panel { background: #ffffff; color: #0f172a; max-width: 680px; width: 100%; border-radius: 14px; padding: 24px; box-shadow: 0 24px 60px rgba(0,0,0,0.3); font-family: inherit; }",
+      "#civic-inline-panel h2, #civic-inline-panel h3 { margin: 0 0 12px; font-size: 1.25rem; line-height: 1.35; }",
+      "#civic-inline-panel p { margin: 0 0 20px; font-size: 1rem; line-height: 1.65; color: #334155; }",
+      "#civic-inline-close-btn { background: #0f766e; color: #ffffff; border: 0; border-radius: 8px; padding: 9px 18px; font-weight: 600; cursor: pointer; }"
+    ].join("\n");
+    document.head.appendChild(st);
+  }
+
+  if (!document.getElementById("civic-inline-backdrop")) {
+    var wrap = document.createElement("div");
+    wrap.id = "civic-inline-backdrop";
+    wrap.innerHTML = '<div id="civic-inline-panel"><h3 id="civic-inline-title"></h3><p id="civic-inline-text"></p><button type="button" id="civic-inline-close-btn">Close News</button></div>';
+    document.body.appendChild(wrap);
+
+    var closeBtn = document.getElementById("civic-inline-close-btn");
+    function hideModal() { wrap.classList.remove("open"); }
+    closeBtn.addEventListener("click", hideModal);
+    wrap.addEventListener("click", function (ev) { if (ev.target === wrap) hideModal(); });
+    document.addEventListener("keydown", function (ev) { if (ev.key === "Escape") hideModal(); });
+  }
+
+  window.__openCivicCard = function (cardEl, ev) {
+    if (ev) {
+      ev.preventDefault();
+      ev.stopPropagation();
+    }
+    var wrap = document.getElementById("civic-inline-backdrop");
+    var tEl = document.getElementById("civic-inline-title");
+    var pEl = document.getElementById("civic-inline-text");
+    if (!wrap || !cardEl) return;
+
+    var heading = cardEl.querySelector("h1, h2, h3, h4");
+    var paras = Array.from(cardEl.querySelectorAll("p"));
+    var bodyText = paras.map(function (p) { return (p.textContent || "").trim(); }).filter(Boolean).join(" ");
+    if (!bodyText) {
+      bodyText = (cardEl.textContent || "").replace(/s+/g, " ").trim();
+    }
+
+    tEl.textContent = heading ? (heading.textContent || "").trim() : "Civic News Brief";
+    pEl.textContent = bodyText;
+    wrap.classList.add("open");
+  };
 })();
 </script>
 </body>
