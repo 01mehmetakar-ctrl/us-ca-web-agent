@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T07:02:34.790Z",
-  "totalTopics": 90,
+  "generatedAt": "2026-12-08T13:04:21.920Z",
+  "totalTopics": 97,
   "report": [
     {
       "query": "US housing affordability 2026",
@@ -94,20 +94,20 @@
           ]
         },
         {
-          "id": "ca-all-signs-point-to-bank-of-canada-raising-interest-rates-this-we",
+          "id": "ca-as-possible-bank-of-canada-hikes-loom-mortgage-brokers-warn-agai",
           "region": "ca",
-          "slug": "all-signs-point-to-bank-of-canada-raising-interest-rates-this-we",
-          "title": "All signs point to Bank of Canada raising interest rates this week",
+          "slug": "as-possible-bank-of-canada-hikes-loom-mortgage-brokers-warn-agai",
+          "title": "As possible Bank of Canada hikes loom, mortgage brokers warn against chasing the lowest rate",
           "score": 11,
           "matched": [
             "canada"
           ]
         },
         {
-          "id": "ca-manitoba-premier-polls-as-most-popular-in-canada-albertas-leader",
+          "id": "ca-all-signs-point-to-bank-of-canada-raising-interest-rates-this-we",
           "region": "ca",
-          "slug": "manitoba-premier-polls-as-most-popular-in-canada-albertas-leader",
-          "title": "Manitoba premier polls as most popular in Canada;",
+          "slug": "all-signs-point-to-bank-of-canada-raising-interest-rates-this-we",
+          "title": "All signs point to Bank of Canada raising interest rates this week",
           "score": 11,
           "matched": [
             "canada"

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:02:23.205Z",
+  "generatedAt": "2026-12-08T13:04:10.150Z",
   "count": 12,
   "campaigns": [
     {
@@ -302,11 +302,11 @@
     {
       "rank": 10,
       "region": "US",
-      "distScore": 94,
-      "angle": "policy",
-      "title": "'I am certainly not a hero.' Luigi Mangione pens apology",
-      "slug": "i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe/",
+      "distScore": 96,
+      "angle": "health",
+      "title": "US state health officials agree on measles death definition after Kennedy controversy",
+      "slug": "us-state-health-officials-agree-on-measles-death-definition-afte",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/us-state-health-officials-agree-on-measles-death-definition-afte/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "x-and-policy-news-threads",
       "multiPlatformChannels": [
@@ -316,9 +316,42 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"'I am certainly not a hero.' Luigi Mangione pens apology\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"US state health officials agree on measles death definition after Kennedy controversy\" (US, health).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across x-and-policy-news-threads and public-records-and-hearings-log."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/us-state-health-officials-agree-on-measles-death-definition-afte/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "For readers following \"US state health officials agree on measles death definition after Kennedy controversy\", we grouped prior regional cases, documented evidence, and counter-caveats to make claims easier to weigh: https://us-ca-agenda.pages.dev/us/us-state-health-officials-agree-on-measles-death-definition-afte/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"US state health officials agree on measles death definition after Kennedy controversy\" (x-and-policy-news-threads / public-records-and-hearings-log): key baselines and follow-up signals to watch next: https://us-ca-agenda.pages.dev/us/us-state-health-officials-agree-on-measles-death-definition-afte/",
+        "shortSocialNote": "[US Health] \"US state health officials agree on measles death definition after Kennedy controversy\" — evidence & caveats: https://us-ca-agenda.pages.dev/us/us-state-health-officials-agree-on-measles-death-definition-afte/"
+      },
+      "gradualLevel": "level-3-gradual-tail"
+    },
+    {
+      "rank": 11,
+      "region": "US",
+      "distScore": 94,
+      "angle": "policy",
+      "title": "'I am certainly not a hero.' Luigi Mangione pens apology",
+      "slug": "i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "public-records-and-hearings-log",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"'I am certainly not a hero.' Luigi Mangione pens apology\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across public-records-and-hearings-log and community-policy-digests."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -326,14 +359,14 @@
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "We compared \"'I am certainly not a hero.' Luigi Mangione pens apology\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"'I am certainly not a hero.' Luigi Mangione pens apology\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe/",
+        "threadValueReply": "On \"'I am certainly not a hero.' Luigi Mangione pens apology\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"'I am certainly not a hero.' Luigi Mangione pens apology\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe/",
         "shortSocialNote": "[US Policy] \"'I am certainly not a hero.' Luigi Mangione pens apology\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahe/"
       },
       "gradualLevel": "level-3-gradual-tail"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "region": "CA",
       "distScore": 92,
       "angle": "regional",
@@ -341,7 +374,7 @@
       "slug": "metro-vancouver-transit-system-has-been-restored-after-police-in",
       "pageUrl": "https://us-ca-agenda.pages.dev/ca/metro-vancouver-transit-system-has-been-restored-after-police-in/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "historical-hansard-and-provincial-records",
+      "nicheSignalSource": "ca-social-and-digest-channels",
       "multiPlatformChannels": [
         "provincial-and-municipal-discussion-boards",
         "ca-policy-and-economy-threads",
@@ -351,7 +384,7 @@
       "depthLoops": {
         "cycle1_initialBrief": "Initial brief & core context for \"Metro Vancouver transit system has been restored after 'police incident'\" (CA, regional).",
         "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across historical-hansard-and-provincial-records and ca-social-and-digest-channels."
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across ca-social-and-digest-channels and provincial-and-municipal-discussion-boards."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -359,42 +392,9 @@
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "\"Metro Vancouver transit system has been restored after 'police incident'\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/metro-vancouver-transit-system-has-been-restored-after-police-in/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Metro Vancouver transit system has been restored after 'police incident'\" (historical-hansard-and-provincial-records / ca-social-and-digest-channels): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/metro-vancouver-transit-system-has-been-restored-after-police-in/",
+        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Metro Vancouver transit system has been restored after 'police incident'\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/metro-vancouver-transit-system-has-been-restored-after-police-in/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Metro Vancouver transit system has been restored after 'police incident'\" (ca-social-and-digest-channels / provincial-and-municipal-discussion-boards): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/metro-vancouver-transit-system-has-been-restored-after-police-in/",
         "shortSocialNote": "[CA Regional] \"Metro Vancouver transit system has been restored after 'police incident'\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/metro-vancouver-transit-system-has-been-restored-after-police-in/"
-      },
-      "gradualLevel": "level-3-gradual-tail"
-    },
-    {
-      "rank": 12,
-      "region": "US",
-      "distScore": 92,
-      "angle": "health",
-      "title": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike",
-      "slug": "jobs-report-may-resurface-fed-debate-over-health-of-us-labor-mar",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/jobs-report-may-resurface-fed-debate-over-health-of-us-labor-mar/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "community-policy-digests",
-      "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike\" (US, health).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across community-policy-digests and us-civic-policy-forums."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/jobs-report-may-resurface-fed-debate-over-health-of-us-labor-mar/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "For readers following \"Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike\", we grouped prior regional cases, documented evidence, and counter-caveats to make claims easier to weigh: https://us-ca-agenda.pages.dev/us/jobs-report-may-resurface-fed-debate-over-health-of-us-labor-mar/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike\" (community-policy-digests / us-civic-policy-forums): key baselines and follow-up signals to watch next: https://us-ca-agenda.pages.dev/us/jobs-report-may-resurface-fed-debate-over-health-of-us-labor-mar/",
-        "shortSocialNote": "[US Health] \"Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike\" — evidence & caveats: https://us-ca-agenda.pages.dev/us/jobs-report-may-resurface-fed-debate-over-health-of-us-labor-mar/"
       },
       "gradualLevel": "level-3-gradual-tail"
     }
