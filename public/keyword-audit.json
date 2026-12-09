@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T18:51:41.664Z",
-  "totalTopics": 102,
+  "generatedAt": "2026-12-09T01:02:13.737Z",
+  "totalTopics": 109,
   "report": [
     {
       "query": "US housing affordability 2026",
@@ -83,6 +83,17 @@
       ],
       "topMatches": [
         {
+          "id": "ca-the-united-states-will-not-stand-idly-by-a-brief-history-of-cana",
+          "region": "ca",
+          "slug": "the-united-states-will-not-stand-idly-by-a-brief-history-of-cana",
+          "title": "'The United States will not stand idly by': A brief history of Canada-U.S. military relations",
+          "score": 18,
+          "matched": [
+            "canada",
+            "relations"
+          ]
+        },
+        {
           "id": "us-nvidia-controversy-complicates-us-china-relations",
           "region": "us",
           "slug": "nvidia-controversy-complicates-us-china-relations",
@@ -98,16 +109,6 @@
           "region": "ca",
           "slug": "as-possible-bank-of-canada-hikes-loom-mortgage-brokers-warn-agai",
           "title": "As possible Bank of Canada hikes loom, mortgage brokers warn against chasing the lowest rate",
-          "score": 11,
-          "matched": [
-            "canada"
-          ]
-        },
-        {
-          "id": "ca-all-signs-point-to-bank-of-canada-raising-interest-rates-this-we",
-          "region": "ca",
-          "slug": "all-signs-point-to-bank-of-canada-raising-interest-rates-this-we",
-          "title": "All signs point to Bank of Canada raising interest rates this week",
           "score": 11,
           "matched": [
             "canada"
