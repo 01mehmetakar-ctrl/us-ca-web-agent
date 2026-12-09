@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T13:20:22.433Z",
+  "generatedAt": "2026-12-09T18:52:15.132Z",
   "count": 12,
   "campaigns": [
     {
@@ -203,7 +203,7 @@
     {
       "rank": 7,
       "region": "US",
-      "distScore": 109,
+      "distScore": 108,
       "angle": "policy",
       "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
       "slug": "alexandria-ocasio-cortez-says-she-will-run-for-us-senate",
@@ -236,7 +236,7 @@
     {
       "rank": 8,
       "region": "US",
-      "distScore": 107,
+      "distScore": 106,
       "angle": "policy",
       "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
       "slug": "senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree",
@@ -269,7 +269,7 @@
     {
       "rank": 9,
       "region": "US",
-      "distScore": 105,
+      "distScore": 104,
       "angle": "policy",
       "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points",
       "slug": "week-in-politics-jensen-huangs-senate-hearing-sticking-points-on",
