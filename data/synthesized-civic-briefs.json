@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-10T01:18:45.236Z",
+  "updatedAt": "2026-12-10T07:39:35.977Z",
   "items": [
+    {
+      "title": "Field update: usa.gov (US) updates public-services-rights notices (2026-12-10) — implementation & resident guidance",
+      "summary": "usa.gov published updated institutional guidance on public-services-rights, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "usa.gov",
+      "category": "public-services-rights",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "",
+      "publishedAt": "2026-12-10T07:39:35.977Z"
+    },
+    {
+      "title": "Field update: regulations.gov (US) updates legislation-regulation notices (2026-12-10) — implementation & resident ",
+      "summary": "regulations.gov published updated institutional guidance on legislation-regulation, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "regulations.gov",
+      "category": "legislation-regulation",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "",
+      "publishedAt": "2026-12-10T07:39:35.977Z"
+    },
     {
       "title": "usa.gov (US) updates public-services-rights notices (2026-12-10)",
       "summary": "usa.gov published updated institutional guidance on public-services-rights, outlining eligibility rules, application steps, and direct household budget impacts.",
