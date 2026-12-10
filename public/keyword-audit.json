@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T07:39:36.954Z",
-  "totalTopics": 131,
+  "generatedAt": "2026-12-10T13:30:54.331Z",
+  "totalTopics": 136,
   "report": [
     {
       "query": "US housing affordability 2026",
@@ -105,10 +105,10 @@
           ]
         },
         {
-          "id": "ca-bank-of-canada-raises-key-interest-rate-to-275-amid-inflation-co",
+          "id": "ca-after-back-to-back-bank-of-canada-rate-hikes-are-more-coming-in",
           "region": "ca",
-          "slug": "bank-of-canada-raises-key-interest-rate-to-275-amid-inflation-co",
-          "title": "Bank of Canada raises key interest rate to 2.75% amid inflation concerns",
+          "slug": "after-back-to-back-bank-of-canada-rate-hikes-are-more-coming-in",
+          "title": "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
           "score": 11,
           "matched": [
             "canada"

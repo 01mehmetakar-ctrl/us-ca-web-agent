@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T07:39:25.283Z",
+  "generatedAt": "2026-12-10T13:30:42.679Z",
   "agent": "marketing-growth-agent",
   "costPolicy": "zero-spend-free-okx-only",
   "loopModel": "find-bring-enrich-send-watch-read",
@@ -88,11 +88,44 @@
       "region": "US",
       "distScore": 116,
       "angle": "policy",
+      "title": "House passes bill that would ban lawmakers from buying stocks",
+      "slug": "house-passes-bill-that-would-ban-lawmakers-from-buying-stocks",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "public-records-and-hearings-log",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"House passes bill that would ban lawmakers from buying stocks\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "On \"House passes bill that would ban lawmakers from buying stocks\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"House passes bill that would ban lawmakers from buying stocks\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
+        "shortSocialNote": "[US Policy] \"House passes bill that would ban lawmakers from buying stocks\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/"
+      },
+      "gradualLevel": "level-1-gradual-core"
+    },
+    {
+      "rank": 4,
+      "region": "US",
+      "distScore": 115,
+      "angle": "policy",
       "title": "US chips bill draws backlash",
       "slug": "us-chips-bill-draws-backlash",
       "pageUrl": "https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "public-records-and-hearings-log",
+      "nicheSignalSource": "community-policy-digests",
       "multiPlatformChannels": [
         "us-civic-policy-forums",
         "x-and-policy-news-threads",
@@ -102,7 +135,7 @@
       "depthLoops": {
         "cycle1_initialBrief": "Initial brief & core context for \"US chips bill draws backlash\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -110,185 +143,20 @@
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"US chips bill draws backlash\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"US chips bill draws backlash\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
+        "threadValueReply": "We compared \"US chips bill draws backlash\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"US chips bill draws backlash\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
         "shortSocialNote": "[US Policy] \"US chips bill draws backlash\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/"
       },
       "gradualLevel": "level-1-gradual-core"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "region": "US",
-      "distScore": 115,
+      "distScore": 114,
       "angle": "policy",
       "title": "Supreme Court heads toward possibly dismantling another federal voting law",
       "slug": "supreme-court-heads-toward-possibly-dismantling-another-federal",
       "pageUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-heads-toward-possibly-dismantling-another-federal/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "community-policy-digests",
-      "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Supreme Court heads toward possibly dismantling another federal voting law\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-heads-toward-possibly-dismantling-another-federal/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "We compared \"Supreme Court heads toward possibly dismantling another federal voting law\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/supreme-court-heads-toward-possibly-dismantling-another-federal/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Supreme Court heads toward possibly dismantling another federal voting law\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/supreme-court-heads-toward-possibly-dismantling-another-federal/",
-        "shortSocialNote": "[US Policy] \"Supreme Court heads toward possibly dismantling another federal voting law\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/supreme-court-heads-toward-possibly-dismantling-another-federal/"
-      },
-      "gradualLevel": "level-1-gradual-core"
-    },
-    {
-      "rank": 5,
-      "region": "CA",
-      "distScore": 113,
-      "angle": "regional",
-      "title": "Student on the hook for $10K after challenging bad grade on ethics exam in court",
-      "slug": "student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "provincial-and-municipal-discussion-boards",
-      "multiPlatformChannels": [
-        "provincial-and-municipal-discussion-boards",
-        "ca-policy-and-economy-threads",
-        "historical-hansard-and-provincial-records",
-        "ca-social-and-digest-channels"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Student on the hook for $10K after challenging bad grade on ethics exam in court\" (CA, regional).",
-        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across provincial-and-municipal-discussion-boards and ca-policy-and-economy-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "\"Student on the hook for $10K after challenging bad grade on ethics exam in court\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Student on the hook for $10K after challenging bad grade on ethics exam in court\" (provincial-and-municipal-discussion-boards / ca-policy-and-economy-threads): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/",
-        "shortSocialNote": "[CA Regional] \"Student on the hook for $10K after challenging bad grade on ethics exam in court\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 6,
-      "region": "US",
-      "distScore": 111,
-      "angle": "policy",
-      "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood",
-      "slug": "supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "x-and-policy-news-threads",
-      "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Supreme Court upholds execution of Nidal Hasan, Fort Hood\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across x-and-policy-news-threads and public-records-and-hearings-log with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "We compared \"Supreme Court upholds execution of Nidal Hasan, Fort Hood\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Supreme Court upholds execution of Nidal Hasan, Fort Hood\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter/",
-        "shortSocialNote": "[US Policy] \"Supreme Court upholds execution of Nidal Hasan, Fort Hood\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 7,
-      "region": "US",
-      "distScore": 108,
-      "angle": "policy",
-      "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
-      "slug": "alexandria-ocasio-cortez-says-she-will-run-for-us-senate",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/alexandria-ocasio-cortez-says-she-will-run-for-us-senate/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "public-records-and-hearings-log",
-      "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Alexandria Ocasio-Cortez says she will run for U.S. Senate\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/alexandria-ocasio-cortez-says-she-will-run-for-us-senate/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "On \"Alexandria Ocasio-Cortez says she will run for U.S. Senate\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/alexandria-ocasio-cortez-says-she-will-run-for-us-senate/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Alexandria Ocasio-Cortez says she will run for U.S. Senate\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/alexandria-ocasio-cortez-says-she-will-run-for-us-senate/",
-        "shortSocialNote": "[US Policy] \"Alexandria Ocasio-Cortez says she will run for U.S. Senate\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/alexandria-ocasio-cortez-says-she-will-run-for-us-senate/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 8,
-      "region": "US",
-      "distScore": 106,
-      "angle": "policy",
-      "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
-      "slug": "senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "community-policy-digests",
-      "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "We compared \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
-        "shortSocialNote": "[US Policy] \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 9,
-      "region": "US",
-      "distScore": 104,
-      "angle": "policy",
-      "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points",
-      "slug": "week-in-politics-jensen-huangs-senate-hearing-sticking-points-on",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "us-civic-policy-forums",
       "multiPlatformChannels": [
@@ -298,63 +166,63 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Week in Politics: Jensen Huang's Senate hearing; sticking points\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Supreme Court heads toward possibly dismantling another federal voting law\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across us-civic-policy-forums and x-and-policy-news-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-heads-toward-possibly-dismantling-another-federal/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"Week in Politics: Jensen Huang's Senate hearing; sticking points\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Week in Politics: Jensen Huang's Senate hearing; sticking points\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
-        "shortSocialNote": "[US Policy] \"Week in Politics: Jensen Huang's Senate hearing; sticking points\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/"
+        "threadValueReply": "On \"Supreme Court heads toward possibly dismantling another federal voting law\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/supreme-court-heads-toward-possibly-dismantling-another-federal/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Supreme Court heads toward possibly dismantling another federal voting law\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/supreme-court-heads-toward-possibly-dismantling-another-federal/",
+        "shortSocialNote": "[US Policy] \"Supreme Court heads toward possibly dismantling another federal voting law\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/supreme-court-heads-toward-possibly-dismantling-another-federal/"
       },
-      "gradualLevel": "level-3-gradual-tail"
+      "gradualLevel": "level-2-gradual-expanded"
     },
     {
-      "rank": 10,
-      "region": "US",
-      "distScore": 100,
+      "rank": 6,
+      "region": "CA",
+      "distScore": 112,
       "angle": "regional",
-      "title": "Data Center Power Demand vs. Local Utility Costs in the U.S.",
-      "slug": "data-center-power-grid-debate",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/data-center-power-grid-debate/",
+      "title": "Student on the hook for $10K after challenging bad grade on ethics exam in court",
+      "slug": "student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "local-environmental-and-grid-forums",
+      "nicheSignalSource": "ca-policy-and-economy-threads",
       "multiPlatformChannels": [
-        "us-state-and-metro-boards",
-        "local-environmental-and-grid-forums",
-        "regional-archive-and-sighting-logs",
-        "community-newsletter-and-social-notes"
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Data Center Power Demand vs. Local Utility Costs in the U.S.\" (US, regional).",
-        "cycle2_precedentAndEvidence": "Cross-checks current local developments against earlier regional records, historical baselines, and prior project/incident cycles",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across local-environmental-and-grid-forums and regional-archive-and-sighting-logs with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+        "cycle1_initialBrief": "Initial brief & core context for \"Student on the hook for $10K after challenging bad grade on ethics exam in court\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across ca-policy-and-economy-threads and historical-hansard-and-provincial-records with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/data-center-power-grid-debate/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "Placed past US precedents, documented records, and alternative explanations alongside \"Data Center Power Demand vs. Local Utility Costs in the U.S.\" to test recurring patterns: https://us-ca-agenda.pages.dev/us/data-center-power-grid-debate/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Data Center Power Demand vs. Local Utility Costs in the U.S.\" (local-environmental-and-grid-forums / regional-archive-and-sighting-logs): what earlier US cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/us/data-center-power-grid-debate/",
-        "shortSocialNote": "[US Regional] \"Data Center Power Demand vs. Local Utility Costs in the U.S.\" — precedents & evidence: https://us-ca-agenda.pages.dev/us/data-center-power-grid-debate/"
+        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Student on the hook for $10K after challenging bad grade on ethics exam in court\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Student on the hook for $10K after challenging bad grade on ethics exam in court\" (ca-policy-and-economy-threads / historical-hansard-and-provincial-records): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/",
+        "shortSocialNote": "[CA Regional] \"Student on the hook for $10K after challenging bad grade on ethics exam in court\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/"
       },
-      "gradualLevel": "level-3-gradual-tail"
+      "gradualLevel": "level-2-gradual-expanded"
     },
     {
-      "rank": 11,
+      "rank": 7,
       "region": "US",
-      "distScore": 98,
+      "distScore": 110,
       "angle": "policy",
-      "title": "The US Debate on Raising Tax Rates is Just Getting Started",
-      "slug": "the-us-debate-on-raising-tax-rates-is-just-getting-started",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/the-us-debate-on-raising-tax-rates-is-just-getting-started/",
+      "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood",
+      "slug": "supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "public-records-and-hearings-log",
       "multiPlatformChannels": [
@@ -364,9 +232,174 @@
         "community-policy-digests"
       ],
       "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Supreme Court upholds execution of Nidal Hasan, Fort Hood\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "On \"Supreme Court upholds execution of Nidal Hasan, Fort Hood\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Supreme Court upholds execution of Nidal Hasan, Fort Hood\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter/",
+        "shortSocialNote": "[US Policy] \"Supreme Court upholds execution of Nidal Hasan, Fort Hood\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter/"
+      },
+      "gradualLevel": "level-2-gradual-expanded"
+    },
+    {
+      "rank": 8,
+      "region": "US",
+      "distScore": 107,
+      "angle": "policy",
+      "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+      "slug": "alexandria-ocasio-cortez-says-she-will-run-for-us-senate",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/alexandria-ocasio-cortez-says-she-will-run-for-us-senate/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "community-policy-digests",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Alexandria Ocasio-Cortez says she will run for U.S. Senate\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/alexandria-ocasio-cortez-says-she-will-run-for-us-senate/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "We compared \"Alexandria Ocasio-Cortez says she will run for U.S. Senate\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/alexandria-ocasio-cortez-says-she-will-run-for-us-senate/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Alexandria Ocasio-Cortez says she will run for U.S. Senate\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/alexandria-ocasio-cortez-says-she-will-run-for-us-senate/",
+        "shortSocialNote": "[US Policy] \"Alexandria Ocasio-Cortez says she will run for U.S. Senate\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/alexandria-ocasio-cortez-says-she-will-run-for-us-senate/"
+      },
+      "gradualLevel": "level-2-gradual-expanded"
+    },
+    {
+      "rank": 9,
+      "region": "US",
+      "distScore": 105,
+      "angle": "policy",
+      "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
+      "slug": "senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "us-civic-policy-forums",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across us-civic-policy-forums and x-and-policy-news-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "On \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/",
+        "shortSocialNote": "[US Policy] \"Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree/"
+      },
+      "gradualLevel": "level-3-gradual-tail"
+    },
+    {
+      "rank": 10,
+      "region": "US",
+      "distScore": 103,
+      "angle": "policy",
+      "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points",
+      "slug": "week-in-politics-jensen-huangs-senate-hearing-sticking-points-on",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "x-and-policy-news-threads",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Week in Politics: Jensen Huang's Senate hearing; sticking points\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across x-and-policy-news-threads and public-records-and-hearings-log with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "We compared \"Week in Politics: Jensen Huang's Senate hearing; sticking points\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Week in Politics: Jensen Huang's Senate hearing; sticking points\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/",
+        "shortSocialNote": "[US Policy] \"Week in Politics: Jensen Huang's Senate hearing; sticking points\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on/"
+      },
+      "gradualLevel": "level-3-gradual-tail"
+    },
+    {
+      "rank": 11,
+      "region": "US",
+      "distScore": 100,
+      "angle": "regional",
+      "title": "Data Center Power Demand vs. Local Utility Costs in the U.S.",
+      "slug": "data-center-power-grid-debate",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/data-center-power-grid-debate/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "regional-archive-and-sighting-logs",
+      "multiPlatformChannels": [
+        "us-state-and-metro-boards",
+        "local-environmental-and-grid-forums",
+        "regional-archive-and-sighting-logs",
+        "community-newsletter-and-social-notes"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Data Center Power Demand vs. Local Utility Costs in the U.S.\" (US, regional).",
+        "cycle2_precedentAndEvidence": "Cross-checks current local developments against earlier regional records, historical baselines, and prior project/incident cycles",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across regional-archive-and-sighting-logs and community-newsletter-and-social-notes with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/data-center-power-grid-debate/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "\"Data Center Power Demand vs. Local Utility Costs in the U.S.\" reads differently beside earlier US records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/us/data-center-power-grid-debate/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Data Center Power Demand vs. Local Utility Costs in the U.S.\" (regional-archive-and-sighting-logs / community-newsletter-and-social-notes): what earlier US cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/us/data-center-power-grid-debate/",
+        "shortSocialNote": "[US Regional] \"Data Center Power Demand vs. Local Utility Costs in the U.S.\" — precedents & evidence: https://us-ca-agenda.pages.dev/us/data-center-power-grid-debate/"
+      },
+      "gradualLevel": "level-3-gradual-tail"
+    },
+    {
+      "rank": 12,
+      "region": "US",
+      "distScore": 98,
+      "angle": "policy",
+      "title": "The US Debate on Raising Tax Rates is Just Getting Started",
+      "slug": "the-us-debate-on-raising-tax-rates-is-just-getting-started",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/the-us-debate-on-raising-tax-rates-is-just-getting-started/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "community-policy-digests",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
         "cycle1_initialBrief": "Initial brief & core context for \"The US Debate on Raising Tax Rates is Just Getting Started\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across public-records-and-hearings-log and community-policy-digests."
+        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across community-policy-digests and us-civic-policy-forums."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -374,42 +407,9 @@
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"The US Debate on Raising Tax Rates is Just Getting Started\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/the-us-debate-on-raising-tax-rates-is-just-getting-started/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"The US Debate on Raising Tax Rates is Just Getting Started\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/the-us-debate-on-raising-tax-rates-is-just-getting-started/",
+        "threadValueReply": "We compared \"The US Debate on Raising Tax Rates is Just Getting Started\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/the-us-debate-on-raising-tax-rates-is-just-getting-started/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"The US Debate on Raising Tax Rates is Just Getting Started\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/the-us-debate-on-raising-tax-rates-is-just-getting-started/",
         "shortSocialNote": "[US Policy] \"The US Debate on Raising Tax Rates is Just Getting Started\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/the-us-debate-on-raising-tax-rates-is-just-getting-started/"
-      },
-      "gradualLevel": "level-3-gradual-tail"
-    },
-    {
-      "rank": 12,
-      "region": "CA",
-      "distScore": 97,
-      "angle": "regional",
-      "title": "‘What equity looks like’: Toronto program teaches ICU staff",
-      "slug": "what-equity-looks-like-toronto-program-teaches-icu-staff-to-care",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/what-equity-looks-like-toronto-program-teaches-icu-staff-to-care/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "ca-social-and-digest-channels",
-      "multiPlatformChannels": [
-        "provincial-and-municipal-discussion-boards",
-        "ca-policy-and-economy-threads",
-        "historical-hansard-and-provincial-records",
-        "ca-social-and-digest-channels"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"‘What equity looks like’: Toronto program teaches ICU staff\" (CA, regional).",
-        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "Monitor initial dwell & click signal before escalating across ca-social-and-digest-channels and provincial-and-municipal-discussion-boards."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/what-equity-looks-like-toronto-program-teaches-icu-staff-to-care/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"‘What equity looks like’: Toronto program teaches ICU staff\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/what-equity-looks-like-toronto-program-teaches-icu-staff-to-care/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"‘What equity looks like’: Toronto program teaches ICU staff\" (ca-social-and-digest-channels / provincial-and-municipal-discussion-boards): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/what-equity-looks-like-toronto-program-teaches-icu-staff-to-care/",
-        "shortSocialNote": "[CA Regional] \"‘What equity looks like’: Toronto program teaches ICU staff\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/what-equity-looks-like-toronto-program-teaches-icu-staff-to-care/"
       },
       "gradualLevel": "level-3-gradual-tail"
     }
