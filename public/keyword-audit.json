@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T13:17:47.907Z",
-  "totalTopics": 154,
+  "generatedAt": "2026-12-11T19:04:37.741Z",
+  "totalTopics": 157,
   "report": [
     {
       "query": "US housing affordability 2026",
@@ -105,10 +105,10 @@
           ]
         },
         {
-          "id": "ca-after-back-to-back-bank-of-canada-rate-hikes-are-more-coming-in",
+          "id": "ca-protesters-gather-in-toronto-ahead-of-rally-kicking-off-indian-p",
           "region": "ca",
-          "slug": "after-back-to-back-bank-of-canada-rate-hikes-are-more-coming-in",
-          "title": "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
+          "slug": "protesters-gather-in-toronto-ahead-of-rally-kicking-off-indian-p",
+          "title": "Protesters gather in Toronto ahead of rally kicking off Indian PM's Canada visit",
           "score": 11,
           "matched": [
             "canada"
