@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-11T07:33:25.017Z",
+  "updatedAt": "2026-12-11T13:17:46.776Z",
   "items": [
+    {
+      "title": "Field update: usa.gov (US) updates benefits-relief notices (2026-12-11) — implementation & resident guidance",
+      "summary": "usa.gov published updated institutional guidance on benefits-relief, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "usa.gov",
+      "category": "benefits-relief",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "",
+      "publishedAt": "2026-12-11T13:17:46.776Z"
+    },
+    {
+      "title": "Field update: fema.gov (US) updates fire-emergency-safety notices (2026-12-11) — implementation & resident guidance",
+      "summary": "fema.gov published updated institutional guidance on fire-emergency-safety, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "fema.gov",
+      "category": "fire-emergency-safety",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "",
+      "publishedAt": "2026-12-11T13:17:46.776Z"
+    },
     {
       "title": "Field update: usa.gov (US) updates public-services-rights notices (2026-12-11) — implementation & resident guidance",
       "summary": "usa.gov published updated institutional guidance on public-services-rights, outlining eligibility rules, application steps, and direct household budget impacts.",

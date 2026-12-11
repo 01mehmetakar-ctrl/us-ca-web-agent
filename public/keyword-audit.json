@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T07:33:25.785Z",
-  "totalTopics": 147,
+  "generatedAt": "2026-12-11T13:17:47.907Z",
+  "totalTopics": 154,
   "report": [
     {
       "query": "US housing affordability 2026",
@@ -171,6 +171,17 @@
       ],
       "topMatches": [
         {
+          "id": "us-a-federal-thc-ban-is-a-buzzkill-for-customers-and-businesses",
+          "region": "us",
+          "slug": "a-federal-thc-ban-is-a-buzzkill-for-customers-and-businesses",
+          "title": "A Federal THC ban is a buzzkill for customers and businesses",
+          "score": 15,
+          "matched": [
+            "federal",
+            "policy"
+          ]
+        },
+        {
           "id": "us-supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter",
           "region": "us",
           "slug": "supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter",
@@ -187,18 +198,6 @@
           "region": "us",
           "slug": "week-in-politics-jensen-huangs-senate-hearing-sticking-points-on",
           "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points",
-          "score": 12,
-          "matched": [
-            "federal",
-            "policy",
-            "changes"
-          ]
-        },
-        {
-          "id": "us-historian-alexander-avia-examines-trump-administration-policies",
-          "region": "us",
-          "slug": "historian-alexander-avia-examines-trump-administration-policies",
-          "title": "Historian Alexander Aviña examines Trump administration",
           "score": 12,
           "matched": [
             "federal",
