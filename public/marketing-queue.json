@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:08:23.830Z",
+  "generatedAt": "2026-12-11T01:11:07.834Z",
   "count": 12,
   "campaigns": [
     {
@@ -71,7 +71,7 @@
     {
       "rank": 3,
       "region": "US",
-      "distScore": 116,
+      "distScore": 115,
       "angle": "policy",
       "title": "House passes bill that would ban lawmakers from buying stocks",
       "slug": "house-passes-bill-that-would-ban-lawmakers-from-buying-stocks",
@@ -104,7 +104,7 @@
     {
       "rank": 4,
       "region": "US",
-      "distScore": 115,
+      "distScore": 114,
       "angle": "policy",
       "title": "US chips bill draws backlash",
       "slug": "us-chips-bill-draws-backlash",
@@ -137,7 +137,7 @@
     {
       "rank": 5,
       "region": "US",
-      "distScore": 114,
+      "distScore": 113,
       "angle": "policy",
       "title": "Supreme Court heads toward possibly dismantling another federal voting law",
       "slug": "supreme-court-heads-toward-possibly-dismantling-another-federal",
@@ -170,7 +170,7 @@
     {
       "rank": 6,
       "region": "CA",
-      "distScore": 112,
+      "distScore": 111,
       "angle": "regional",
       "title": "Student on the hook for $10K after challenging bad grade on ethics exam in court",
       "slug": "student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic",
@@ -203,7 +203,7 @@
     {
       "rank": 7,
       "region": "US",
-      "distScore": 110,
+      "distScore": 109,
       "angle": "policy",
       "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood",
       "slug": "supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter",
@@ -236,7 +236,7 @@
     {
       "rank": 8,
       "region": "US",
-      "distScore": 107,
+      "distScore": 106,
       "angle": "policy",
       "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
       "slug": "alexandria-ocasio-cortez-says-she-will-run-for-us-senate",
@@ -269,7 +269,7 @@
     {
       "rank": 9,
       "region": "US",
-      "distScore": 105,
+      "distScore": 104,
       "angle": "policy",
       "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
       "slug": "senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree",
@@ -302,7 +302,7 @@
     {
       "rank": 10,
       "region": "US",
-      "distScore": 103,
+      "distScore": 102,
       "angle": "policy",
       "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points",
       "slug": "week-in-politics-jensen-huangs-senate-hearing-sticking-points-on",
