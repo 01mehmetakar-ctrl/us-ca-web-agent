@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T13:22:08.506Z",
-  "totalTopics": 215,
+  "generatedAt": "2026-12-15T19:08:48.072Z",
+  "totalTopics": 220,
   "report": [
     {
       "query": "US housing affordability 2026",
@@ -83,6 +83,17 @@
       ],
       "topMatches": [
         {
+          "id": "ca-canada-wont-sign-a-bad-trade-deal-just-to-help-us-auto-industry",
+          "region": "ca",
+          "slug": "canada-wont-sign-a-bad-trade-deal-just-to-help-us-auto-industry",
+          "title": "Canada won't sign a bad trade deal just to help U.S. auto industry, Carney says",
+          "score": 22,
+          "matched": [
+            "canada",
+            "trade"
+          ]
+        },
+        {
           "id": "ca-canada-india-trade-deal-terms-remain-unclear-for-canadas-biggest",
           "region": "ca",
           "slug": "canada-india-trade-deal-terms-remain-unclear-for-canadas-biggest",
@@ -102,17 +113,6 @@
           "matched": [
             "canada",
             "trade"
-          ]
-        },
-        {
-          "id": "ca-the-united-states-will-not-stand-idly-by-a-brief-history-of-cana",
-          "region": "ca",
-          "slug": "the-united-states-will-not-stand-idly-by-a-brief-history-of-cana",
-          "title": "'The United States will not stand idly by': A brief history of Canada-U.S. military relations",
-          "score": 18,
-          "matched": [
-            "canada",
-            "relations"
           ]
         }
       ],
