@@ -1,279 +1,15 @@
 {
-  "generatedAt": "2026-12-15T07:38:09.675Z",
+  "generatedAt": "2026-12-15T13:21:56.551Z",
   "count": 12,
   "campaigns": [
     {
       "rank": 1,
-      "region": "US",
+      "region": "CA",
       "distScore": 121,
       "angle": "regional",
-      "title": "Is U.S. Housing Affordability a Supply or Rate Problem?",
-      "slug": "housing-affordability-debate",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "us-state-and-metro-boards",
-      "multiPlatformChannels": [
-        "us-state-and-metro-boards",
-        "local-environmental-and-grid-forums",
-        "regional-archive-and-sighting-logs",
-        "community-newsletter-and-social-notes"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Is U.S. Housing Affordability a Supply or Rate Problem?\" (US, regional).",
-        "cycle2_precedentAndEvidence": "Cross-checks current local developments against earlier regional records, historical baselines, and prior project/incident cycles",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across us-state-and-metro-boards and local-environmental-and-grid-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "\"Is U.S. Housing Affordability a Supply or Rate Problem?\" reads differently beside earlier US records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Is U.S. Housing Affordability a Supply or Rate Problem?\" (us-state-and-metro-boards / local-environmental-and-grid-forums): what earlier US cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
-        "shortSocialNote": "[US Regional] \"Is U.S. Housing Affordability a Supply or Rate Problem?\" — precedents & evidence: https://us-ca-agenda.pages.dev/us/housing-affordability-debate/"
-      },
-      "gradualLevel": "level-1-gradual-core"
-    },
-    {
-      "rank": 2,
-      "region": "CA",
-      "distScore": 118,
-      "angle": "regional",
-      "title": "Liberal government will defend Bill C-39 in court, if",
-      "slug": "liberal-government-will-defend-bill-c-39-in-court-if-necessary-s",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "ca-policy-and-economy-threads",
-      "multiPlatformChannels": [
-        "provincial-and-municipal-discussion-boards",
-        "ca-policy-and-economy-threads",
-        "historical-hansard-and-provincial-records",
-        "ca-social-and-digest-channels"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Liberal government will defend Bill C-39 in court, if\" (CA, regional).",
-        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across ca-policy-and-economy-threads and historical-hansard-and-provincial-records with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Liberal government will defend Bill C-39 in court, if\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Liberal government will defend Bill C-39 in court, if\" (ca-policy-and-economy-threads / historical-hansard-and-provincial-records): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
-        "shortSocialNote": "[CA Regional] \"Liberal government will defend Bill C-39 in court, if\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/"
-      },
-      "gradualLevel": "level-1-gradual-core"
-    },
-    {
-      "rank": 3,
-      "region": "US",
-      "distScore": 115,
-      "angle": "policy",
-      "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
-      "slug": "supreme-court-leaves-in-place-laws-requiring-ten-commandments-in",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "public-records-and-hearings-log",
-      "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Supreme Court leaves in place laws requiring Ten Commandments in public schools\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "On \"Supreme Court leaves in place laws requiring Ten Commandments in public schools\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Supreme Court leaves in place laws requiring Ten Commandments in public schools\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/",
-        "shortSocialNote": "[US Policy] \"Supreme Court leaves in place laws requiring Ten Commandments in public schools\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/"
-      },
-      "gradualLevel": "level-1-gradual-core"
-    },
-    {
-      "rank": 4,
-      "region": "US",
-      "distScore": 114,
-      "angle": "policy",
-      "title": "House passes bill that would ban lawmakers from buying stocks",
-      "slug": "house-passes-bill-that-would-ban-lawmakers-from-buying-stocks",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "community-policy-digests",
-      "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"House passes bill that would ban lawmakers from buying stocks\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "We compared \"House passes bill that would ban lawmakers from buying stocks\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"House passes bill that would ban lawmakers from buying stocks\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
-        "shortSocialNote": "[US Policy] \"House passes bill that would ban lawmakers from buying stocks\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/"
-      },
-      "gradualLevel": "level-1-gradual-core"
-    },
-    {
-      "rank": 5,
-      "region": "US",
-      "distScore": 113,
-      "angle": "policy",
-      "title": "Week in Politics: Government spending bill passes; Nvidia CEO testifies to House",
-      "slug": "week-in-politics-government-spending-bill-passes-nvidia-ceo-test",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "us-civic-policy-forums",
-      "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Week in Politics: Government spending bill passes; Nvidia CEO testifies to House\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across us-civic-policy-forums and x-and-policy-news-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "On \"Week in Politics: Government spending bill passes; Nvidia CEO testifies to House\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Week in Politics: Government spending bill passes; Nvidia CEO testifies to House\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/",
-        "shortSocialNote": "[US Policy] \"Week in Politics: Government spending bill passes; Nvidia CEO testifies to House\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 6,
-      "region": "US",
-      "distScore": 112,
-      "angle": "policy",
-      "title": "Senate passes stopgap bill, narrowly averting government shutdown",
-      "slug": "senate-passes-stopgap-bill-narrowly-averting-government-shutdown",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "x-and-policy-news-threads",
-      "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Senate passes stopgap bill, narrowly averting government shutdown\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across x-and-policy-news-threads and public-records-and-hearings-log with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "We compared \"Senate passes stopgap bill, narrowly averting government shutdown\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Senate passes stopgap bill, narrowly averting government shutdown\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/",
-        "shortSocialNote": "[US Policy] \"Senate passes stopgap bill, narrowly averting government shutdown\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 7,
-      "region": "US",
-      "distScore": 111,
-      "angle": "policy",
-      "title": "With a potential shutdown looming, Senate will vote on government funding bill",
-      "slug": "with-a-potential-shutdown-looming-senate-will-vote-on-government",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/with-a-potential-shutdown-looming-senate-will-vote-on-government/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "public-records-and-hearings-log",
-      "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"With a potential shutdown looming, Senate will vote on government funding bill\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/with-a-potential-shutdown-looming-senate-will-vote-on-government/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "On \"With a potential shutdown looming, Senate will vote on government funding bill\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/with-a-potential-shutdown-looming-senate-will-vote-on-government/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"With a potential shutdown looming, Senate will vote on government funding bill\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/with-a-potential-shutdown-looming-senate-will-vote-on-government/",
-        "shortSocialNote": "[US Policy] \"With a potential shutdown looming, Senate will vote on government funding bill\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/with-a-potential-shutdown-looming-senate-will-vote-on-government/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 8,
-      "region": "US",
-      "distScore": 110,
-      "angle": "policy",
-      "title": "US chips bill draws backlash",
-      "slug": "us-chips-bill-draws-backlash",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "community-policy-digests",
-      "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"US chips bill draws backlash\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "We compared \"US chips bill draws backlash\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"US chips bill draws backlash\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
-        "shortSocialNote": "[US Policy] \"US chips bill draws backlash\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 9,
-      "region": "CA",
-      "distScore": 109,
-      "angle": "regional",
-      "title": "Defence minister appoints former Supreme Court justice to lead public inquiry into CFB...",
-      "slug": "defence-minister-appoints-former-supreme-court-justice-to-lead-p",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/defence-minister-appoints-former-supreme-court-justice-to-lead-p/",
+      "title": "Which Canadian sectors stand to benefit from the trade deal with India?",
+      "slug": "which-canadian-sectors-stand-to-benefit-from-the-trade-deal-with",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/which-canadian-sectors-stand-to-benefit-from-the-trade-deal-with/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "provincial-and-municipal-discussion-boards",
       "multiPlatformChannels": [
@@ -283,63 +19,63 @@
         "ca-social-and-digest-channels"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Defence minister appoints former Supreme Court justice to lead public inquiry into CFB...\" (CA, regional).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Which Canadian sectors stand to benefit from the trade deal with India?\" (CA, regional).",
         "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across provincial-and-municipal-discussion-boards and ca-policy-and-economy-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/defence-minister-appoints-former-supreme-court-justice-to-lead-p/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/which-canadian-sectors-stand-to-benefit-from-the-trade-deal-with/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "\"Defence minister appoints former Supreme Court justice to lead public inquiry into CFB...\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/defence-minister-appoints-former-supreme-court-justice-to-lead-p/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Defence minister appoints former Supreme Court justice to lead public inquiry into CFB...\" (provincial-and-municipal-discussion-boards / ca-policy-and-economy-threads): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/defence-minister-appoints-former-supreme-court-justice-to-lead-p/",
-        "shortSocialNote": "[CA Regional] \"Defence minister appoints former Supreme Court justice to lead public inquiry into CFB...\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/defence-minister-appoints-former-supreme-court-justice-to-lead-p/"
+        "threadValueReply": "\"Which Canadian sectors stand to benefit from the trade deal with India?\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/which-canadian-sectors-stand-to-benefit-from-the-trade-deal-with/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Which Canadian sectors stand to benefit from the trade deal with India?\" (provincial-and-municipal-discussion-boards / ca-policy-and-economy-threads): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/which-canadian-sectors-stand-to-benefit-from-the-trade-deal-with/",
+        "shortSocialNote": "[CA Regional] \"Which Canadian sectors stand to benefit from the trade deal with India?\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/which-canadian-sectors-stand-to-benefit-from-the-trade-deal-with/"
       },
-      "gradualLevel": "level-3-gradual-tail"
+      "gradualLevel": "level-1-gradual-core"
     },
     {
-      "rank": 10,
+      "rank": 2,
       "region": "US",
-      "distScore": 108,
-      "angle": "policy",
-      "title": "Supreme Court heads toward possibly dismantling another federal voting law",
-      "slug": "supreme-court-heads-toward-possibly-dismantling-another-federal",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-heads-toward-possibly-dismantling-another-federal/",
+      "distScore": 120,
+      "angle": "regional",
+      "title": "Is U.S. Housing Affordability a Supply or Rate Problem?",
+      "slug": "housing-affordability-debate",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "x-and-policy-news-threads",
+      "nicheSignalSource": "local-environmental-and-grid-forums",
       "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
+        "us-state-and-metro-boards",
+        "local-environmental-and-grid-forums",
+        "regional-archive-and-sighting-logs",
+        "community-newsletter-and-social-notes"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Supreme Court heads toward possibly dismantling another federal voting law\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across x-and-policy-news-threads and public-records-and-hearings-log with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+        "cycle1_initialBrief": "Initial brief & core context for \"Is U.S. Housing Affordability a Supply or Rate Problem?\" (US, regional).",
+        "cycle2_precedentAndEvidence": "Cross-checks current local developments against earlier regional records, historical baselines, and prior project/incident cycles",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across local-environmental-and-grid-forums and regional-archive-and-sighting-logs with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-heads-toward-possibly-dismantling-another-federal/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "We compared \"Supreme Court heads toward possibly dismantling another federal voting law\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/supreme-court-heads-toward-possibly-dismantling-another-federal/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Supreme Court heads toward possibly dismantling another federal voting law\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/supreme-court-heads-toward-possibly-dismantling-another-federal/",
-        "shortSocialNote": "[US Policy] \"Supreme Court heads toward possibly dismantling another federal voting law\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/supreme-court-heads-toward-possibly-dismantling-another-federal/"
+        "threadValueReply": "Placed past US precedents, documented records, and alternative explanations alongside \"Is U.S. Housing Affordability a Supply or Rate Problem?\" to test recurring patterns: https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Is U.S. Housing Affordability a Supply or Rate Problem?\" (local-environmental-and-grid-forums / regional-archive-and-sighting-logs): what earlier US cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
+        "shortSocialNote": "[US Regional] \"Is U.S. Housing Affordability a Supply or Rate Problem?\" — precedents & evidence: https://us-ca-agenda.pages.dev/us/housing-affordability-debate/"
       },
-      "gradualLevel": "level-3-gradual-tail"
+      "gradualLevel": "level-1-gradual-core"
     },
     {
-      "rank": 11,
+      "rank": 3,
       "region": "CA",
-      "distScore": 106,
+      "distScore": 117,
       "angle": "regional",
-      "title": "Student on the hook for $10K after challenging bad grade on ethics exam in court",
-      "slug": "student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/",
+      "title": "Liberal government will defend Bill C-39 in court, if",
+      "slug": "liberal-government-will-defend-bill-c-39-in-court-if-necessary-s",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "historical-hansard-and-provincial-records",
       "multiPlatformChannels": [
@@ -349,30 +85,30 @@
         "ca-social-and-digest-channels"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Student on the hook for $10K after challenging bad grade on ethics exam in court\" (CA, regional).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Liberal government will defend Bill C-39 in court, if\" (CA, regional).",
         "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across historical-hansard-and-provincial-records and ca-social-and-digest-channels with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "\"Student on the hook for $10K after challenging bad grade on ethics exam in court\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Student on the hook for $10K after challenging bad grade on ethics exam in court\" (historical-hansard-and-provincial-records / ca-social-and-digest-channels): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/",
-        "shortSocialNote": "[CA Regional] \"Student on the hook for $10K after challenging bad grade on ethics exam in court\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/"
+        "threadValueReply": "\"Liberal government will defend Bill C-39 in court, if\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Liberal government will defend Bill C-39 in court, if\" (historical-hansard-and-provincial-records / ca-social-and-digest-channels): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
+        "shortSocialNote": "[CA Regional] \"Liberal government will defend Bill C-39 in court, if\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/"
       },
-      "gradualLevel": "level-3-gradual-tail"
+      "gradualLevel": "level-1-gradual-core"
     },
     {
-      "rank": 12,
+      "rank": 4,
       "region": "US",
-      "distScore": 104,
+      "distScore": 114,
       "angle": "policy",
-      "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood",
-      "slug": "supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter/",
+      "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+      "slug": "supreme-court-leaves-in-place-laws-requiring-ten-commandments-in",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "community-policy-digests",
       "multiPlatformChannels": [
@@ -382,19 +118,283 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Supreme Court upholds execution of Nidal Hasan, Fort Hood\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Supreme Court leaves in place laws requiring Ten Commandments in public schools\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "We compared \"Supreme Court upholds execution of Nidal Hasan, Fort Hood\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Supreme Court upholds execution of Nidal Hasan, Fort Hood\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter/",
-        "shortSocialNote": "[US Policy] \"Supreme Court upholds execution of Nidal Hasan, Fort Hood\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter/"
+        "threadValueReply": "We compared \"Supreme Court leaves in place laws requiring Ten Commandments in public schools\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Supreme Court leaves in place laws requiring Ten Commandments in public schools\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/",
+        "shortSocialNote": "[US Policy] \"Supreme Court leaves in place laws requiring Ten Commandments in public schools\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/"
+      },
+      "gradualLevel": "level-1-gradual-core"
+    },
+    {
+      "rank": 5,
+      "region": "US",
+      "distScore": 113,
+      "angle": "policy",
+      "title": "House passes bill that would ban lawmakers from buying stocks",
+      "slug": "house-passes-bill-that-would-ban-lawmakers-from-buying-stocks",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "us-civic-policy-forums",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"House passes bill that would ban lawmakers from buying stocks\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across us-civic-policy-forums and x-and-policy-news-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "On \"House passes bill that would ban lawmakers from buying stocks\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"House passes bill that would ban lawmakers from buying stocks\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
+        "shortSocialNote": "[US Policy] \"House passes bill that would ban lawmakers from buying stocks\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/"
+      },
+      "gradualLevel": "level-2-gradual-expanded"
+    },
+    {
+      "rank": 6,
+      "region": "US",
+      "distScore": 112,
+      "angle": "policy",
+      "title": "Week in Politics: Government spending bill passes; Nvidia CEO testifies to House",
+      "slug": "week-in-politics-government-spending-bill-passes-nvidia-ceo-test",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "x-and-policy-news-threads",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Week in Politics: Government spending bill passes; Nvidia CEO testifies to House\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across x-and-policy-news-threads and public-records-and-hearings-log with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "We compared \"Week in Politics: Government spending bill passes; Nvidia CEO testifies to House\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Week in Politics: Government spending bill passes; Nvidia CEO testifies to House\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/",
+        "shortSocialNote": "[US Policy] \"Week in Politics: Government spending bill passes; Nvidia CEO testifies to House\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/"
+      },
+      "gradualLevel": "level-2-gradual-expanded"
+    },
+    {
+      "rank": 7,
+      "region": "US",
+      "distScore": 111,
+      "angle": "policy",
+      "title": "Senate passes stopgap bill, narrowly averting government shutdown",
+      "slug": "senate-passes-stopgap-bill-narrowly-averting-government-shutdown",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "public-records-and-hearings-log",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Senate passes stopgap bill, narrowly averting government shutdown\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "On \"Senate passes stopgap bill, narrowly averting government shutdown\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Senate passes stopgap bill, narrowly averting government shutdown\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/",
+        "shortSocialNote": "[US Policy] \"Senate passes stopgap bill, narrowly averting government shutdown\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/"
+      },
+      "gradualLevel": "level-2-gradual-expanded"
+    },
+    {
+      "rank": 8,
+      "region": "US",
+      "distScore": 110,
+      "angle": "policy",
+      "title": "With a potential shutdown looming, Senate will vote on government funding bill",
+      "slug": "with-a-potential-shutdown-looming-senate-will-vote-on-government",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/with-a-potential-shutdown-looming-senate-will-vote-on-government/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "community-policy-digests",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"With a potential shutdown looming, Senate will vote on government funding bill\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/with-a-potential-shutdown-looming-senate-will-vote-on-government/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "We compared \"With a potential shutdown looming, Senate will vote on government funding bill\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/with-a-potential-shutdown-looming-senate-will-vote-on-government/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"With a potential shutdown looming, Senate will vote on government funding bill\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/with-a-potential-shutdown-looming-senate-will-vote-on-government/",
+        "shortSocialNote": "[US Policy] \"With a potential shutdown looming, Senate will vote on government funding bill\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/with-a-potential-shutdown-looming-senate-will-vote-on-government/"
+      },
+      "gradualLevel": "level-2-gradual-expanded"
+    },
+    {
+      "rank": 9,
+      "region": "US",
+      "distScore": 109,
+      "angle": "policy",
+      "title": "US chips bill draws backlash",
+      "slug": "us-chips-bill-draws-backlash",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "us-civic-policy-forums",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"US chips bill draws backlash\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across us-civic-policy-forums and x-and-policy-news-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "On \"US chips bill draws backlash\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"US chips bill draws backlash\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
+        "shortSocialNote": "[US Policy] \"US chips bill draws backlash\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/"
+      },
+      "gradualLevel": "level-3-gradual-tail"
+    },
+    {
+      "rank": 10,
+      "region": "CA",
+      "distScore": 108,
+      "angle": "regional",
+      "title": "Defence minister appoints former Supreme Court justice to lead public inquiry into CFB...",
+      "slug": "defence-minister-appoints-former-supreme-court-justice-to-lead-p",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/defence-minister-appoints-former-supreme-court-justice-to-lead-p/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "ca-policy-and-economy-threads",
+      "multiPlatformChannels": [
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Defence minister appoints former Supreme Court justice to lead public inquiry into CFB...\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across ca-policy-and-economy-threads and historical-hansard-and-provincial-records with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/defence-minister-appoints-former-supreme-court-justice-to-lead-p/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Defence minister appoints former Supreme Court justice to lead public inquiry into CFB...\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/defence-minister-appoints-former-supreme-court-justice-to-lead-p/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Defence minister appoints former Supreme Court justice to lead public inquiry into CFB...\" (ca-policy-and-economy-threads / historical-hansard-and-provincial-records): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/defence-minister-appoints-former-supreme-court-justice-to-lead-p/",
+        "shortSocialNote": "[CA Regional] \"Defence minister appoints former Supreme Court justice to lead public inquiry into CFB...\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/defence-minister-appoints-former-supreme-court-justice-to-lead-p/"
+      },
+      "gradualLevel": "level-3-gradual-tail"
+    },
+    {
+      "rank": 11,
+      "region": "US",
+      "distScore": 107,
+      "angle": "policy",
+      "title": "Supreme Court heads toward possibly dismantling another federal voting law",
+      "slug": "supreme-court-heads-toward-possibly-dismantling-another-federal",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-heads-toward-possibly-dismantling-another-federal/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "public-records-and-hearings-log",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Supreme Court heads toward possibly dismantling another federal voting law\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-heads-toward-possibly-dismantling-another-federal/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "On \"Supreme Court heads toward possibly dismantling another federal voting law\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/supreme-court-heads-toward-possibly-dismantling-another-federal/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Supreme Court heads toward possibly dismantling another federal voting law\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/supreme-court-heads-toward-possibly-dismantling-another-federal/",
+        "shortSocialNote": "[US Policy] \"Supreme Court heads toward possibly dismantling another federal voting law\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/supreme-court-heads-toward-possibly-dismantling-another-federal/"
+      },
+      "gradualLevel": "level-3-gradual-tail"
+    },
+    {
+      "rank": 12,
+      "region": "CA",
+      "distScore": 105,
+      "angle": "regional",
+      "title": "Student on the hook for $10K after challenging bad grade on ethics exam in court",
+      "slug": "student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "ca-social-and-digest-channels",
+      "multiPlatformChannels": [
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Student on the hook for $10K after challenging bad grade on ethics exam in court\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across ca-social-and-digest-channels and provincial-and-municipal-discussion-boards with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Student on the hook for $10K after challenging bad grade on ethics exam in court\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Student on the hook for $10K after challenging bad grade on ethics exam in court\" (ca-social-and-digest-channels / provincial-and-municipal-discussion-boards): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/",
+        "shortSocialNote": "[CA Regional] \"Student on the hook for $10K after challenging bad grade on ethics exam in court\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethic/"
       },
       "gradualLevel": "level-3-gradual-tail"
     }

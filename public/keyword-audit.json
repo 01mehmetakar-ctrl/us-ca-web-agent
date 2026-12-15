@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T07:38:14.049Z",
-  "totalTopics": 208,
+  "generatedAt": "2026-12-15T13:22:08.506Z",
+  "totalTopics": 215,
   "report": [
     {
       "query": "US housing affordability 2026",
@@ -83,6 +83,17 @@
       ],
       "topMatches": [
         {
+          "id": "ca-canada-india-trade-deal-terms-remain-unclear-for-canadas-biggest",
+          "region": "ca",
+          "slug": "canada-india-trade-deal-terms-remain-unclear-for-canadas-biggest",
+          "title": "Canada-India trade deal terms remain unclear for Canada's biggest export",
+          "score": 22,
+          "matched": [
+            "canada",
+            "trade"
+          ]
+        },
+        {
           "id": "ca-anand-emphasizes-guardrails-with-canada-india-trade-security-def",
           "region": "ca",
           "slug": "anand-emphasizes-guardrails-with-canada-india-trade-security-def",
@@ -101,17 +112,6 @@
           "score": 18,
           "matched": [
             "canada",
-            "relations"
-          ]
-        },
-        {
-          "id": "us-nvidia-controversy-complicates-us-china-relations",
-          "region": "us",
-          "slug": "nvidia-controversy-complicates-us-china-relations",
-          "title": "Nvidia controversy complicates US-China relations",
-          "score": 15,
-          "matched": [
-            "trade",
             "relations"
           ]
         }
@@ -151,11 +151,11 @@
           ]
         },
         {
-          "id": "ca-is-c-39-a-test-of-the-trust-canadians-have-placed-in-mark-carney",
+          "id": "ca-canadians-have-lost-143b-to-private-online-gambling-sites-mostly",
           "region": "ca",
-          "slug": "is-c-39-a-test-of-the-trust-canadians-have-placed-in-mark-carney",
-          "title": "Is C-39 a test of the trust Canadians have placed in Mark Carney?",
-          "score": 9,
+          "slug": "canadians-have-lost-143b-to-private-online-gambling-sites-mostly",
+          "title": "Canadians have lost $14.3B to private online gambling sites — mostly on casino games",
+          "score": 11,
           "matched": [
             "canadian"
           ]
