@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:41:29.269Z",
+  "generatedAt": "2026-12-16T12:41:35.930Z",
   "count": 12,
   "campaigns": [
     {
@@ -367,34 +367,34 @@
     },
     {
       "rank": 12,
-      "region": "CA",
+      "region": "US",
       "distScore": 106,
-      "angle": "regional",
-      "title": "Defence minister appoints former Supreme Court justice to lead public inquiry into CFB...",
-      "slug": "defence-minister-appoints-former-supreme-court-justice-to-lead-p",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/defence-minister-appoints-former-supreme-court-justice-to-lead-p/",
+      "angle": "policy",
+      "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+      "slug": "supreme-court-denies-washington-teens-request-to-ban-trans-athle",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-denies-washington-teens-request-to-ban-trans-athle/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "ca-social-and-digest-channels",
+      "nicheSignalSource": "community-policy-digests",
       "multiPlatformChannels": [
-        "provincial-and-municipal-discussion-boards",
-        "ca-policy-and-economy-threads",
-        "historical-hansard-and-provincial-records",
-        "ca-social-and-digest-channels"
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Defence minister appoints former Supreme Court justice to lead public inquiry into CFB...\" (CA, regional).",
-        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across ca-social-and-digest-channels and provincial-and-municipal-discussion-boards with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+        "cycle1_initialBrief": "Initial brief & core context for \"Supreme Court denies Washington teen's request to ban trans athletes in school sports\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/defence-minister-appoints-former-supreme-court-justice-to-lead-p/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-denies-washington-teens-request-to-ban-trans-athle/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Defence minister appoints former Supreme Court justice to lead public inquiry into CFB...\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/defence-minister-appoints-former-supreme-court-justice-to-lead-p/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Defence minister appoints former Supreme Court justice to lead public inquiry into CFB...\" (ca-social-and-digest-channels / provincial-and-municipal-discussion-boards): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/defence-minister-appoints-former-supreme-court-justice-to-lead-p/",
-        "shortSocialNote": "[CA Regional] \"Defence minister appoints former Supreme Court justice to lead public inquiry into CFB...\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/defence-minister-appoints-former-supreme-court-justice-to-lead-p/"
+        "threadValueReply": "We compared \"Supreme Court denies Washington teen's request to ban trans athletes in school sports\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/supreme-court-denies-washington-teens-request-to-ban-trans-athle/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Supreme Court denies Washington teen's request to ban trans athletes in school sports\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/supreme-court-denies-washington-teens-request-to-ban-trans-athle/",
+        "shortSocialNote": "[US Policy] \"Supreme Court denies Washington teen's request to ban trans athletes in school sports\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/supreme-court-denies-washington-teens-request-to-ban-trans-athle/"
       },
       "gradualLevel": "level-3-gradual-tail"
     }
