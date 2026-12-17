@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-17T12:36:59.700Z",
+  "updatedAt": "2026-12-17T18:30:17.871Z",
   "items": [
+    {
+      "title": "Field update: Field update: usa.gov (US) updates benefits-relief notices (2026-12-17) — implementation & resident g",
+      "summary": "usa.gov published updated institutional guidance on benefits-relief, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "usa.gov",
+      "category": "benefits-relief",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "",
+      "publishedAt": "2026-12-17T18:30:17.871Z"
+    },
+    {
+      "title": "Field update: ftc.gov (US) updates consumer-financial notices (2026-12-17) — implementation & resident guidance",
+      "summary": "ftc.gov published updated institutional guidance on consumer-financial, outlining eligibility rules, application steps, and direct household budget impacts.",
+      "region": "us",
+      "sourceName": "ftc.gov",
+      "category": "consumer-financial",
+      "impact": "Covers eligibility criteria, fee or bill relief rules, service schedules, and household budget impact.",
+      "url": "",
+      "publishedAt": "2026-12-17T18:30:17.871Z"
+    },
     {
       "title": "Field update: usa.gov (US) updates benefits-relief notices (2026-12-17) — implementation & resident guidance",
       "summary": "usa.gov published updated institutional guidance on benefits-relief, outlining eligibility rules, application steps, and direct household budget impacts.",
