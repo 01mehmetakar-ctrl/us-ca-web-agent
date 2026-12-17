@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:31:23.383Z",
+  "generatedAt": "2026-12-17T00:39:52.752Z",
   "count": 12,
   "campaigns": [
     {
@@ -202,14 +202,47 @@
     },
     {
       "rank": 7,
-      "region": "US",
+      "region": "CA",
       "distScore": 111,
+      "angle": "regional",
+      "title": "Senate passes Carney's major projects bill without amendments",
+      "slug": "senate-passes-carneys-major-projects-bill-without-amendments",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/senate-passes-carneys-major-projects-bill-without-amendments/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "historical-hansard-and-provincial-records",
+      "multiPlatformChannels": [
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Senate passes Carney's major projects bill without amendments\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across historical-hansard-and-provincial-records and ca-social-and-digest-channels with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/senate-passes-carneys-major-projects-bill-without-amendments/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "\"Senate passes Carney's major projects bill without amendments\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/senate-passes-carneys-major-projects-bill-without-amendments/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Senate passes Carney's major projects bill without amendments\" (historical-hansard-and-provincial-records / ca-social-and-digest-channels): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/senate-passes-carneys-major-projects-bill-without-amendments/",
+        "shortSocialNote": "[CA Regional] \"Senate passes Carney's major projects bill without amendments\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/senate-passes-carneys-major-projects-bill-without-amendments/"
+      },
+      "gradualLevel": "level-2-gradual-expanded"
+    },
+    {
+      "rank": 8,
+      "region": "US",
+      "distScore": 110,
       "angle": "policy",
       "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
       "slug": "tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-tha",
       "pageUrl": "https://us-ca-agenda.pages.dev/us/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-tha/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "public-records-and-hearings-log",
+      "nicheSignalSource": "community-policy-digests",
       "multiPlatformChannels": [
         "us-civic-policy-forums",
         "x-and-policy-news-threads",
@@ -219,7 +252,7 @@
       "depthLoops": {
         "cycle1_initialBrief": "Initial brief & core context for \"Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -227,42 +260,9 @@
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-tha/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-tha/",
+        "threadValueReply": "We compared \"Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-tha/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-tha/",
         "shortSocialNote": "[US Policy] \"Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-tha/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 8,
-      "region": "US",
-      "distScore": 110,
-      "angle": "policy",
-      "title": "Week in Politics: Government spending bill passes; Nvidia CEO testifies to House",
-      "slug": "week-in-politics-government-spending-bill-passes-nvidia-ceo-test",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "community-policy-digests",
-      "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Week in Politics: Government spending bill passes; Nvidia CEO testifies to House\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "We compared \"Week in Politics: Government spending bill passes; Nvidia CEO testifies to House\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Week in Politics: Government spending bill passes; Nvidia CEO testifies to House\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/",
-        "shortSocialNote": "[US Policy] \"Week in Politics: Government spending bill passes; Nvidia CEO testifies to House\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/"
       },
       "gradualLevel": "level-2-gradual-expanded"
     },
@@ -271,9 +271,9 @@
       "region": "US",
       "distScore": 109,
       "angle": "policy",
-      "title": "Senate passes stopgap bill, narrowly averting government shutdown",
-      "slug": "senate-passes-stopgap-bill-narrowly-averting-government-shutdown",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/",
+      "title": "Week in Politics: Government spending bill passes; Nvidia CEO testifies to House",
+      "slug": "week-in-politics-government-spending-bill-passes-nvidia-ceo-test",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "us-civic-policy-forums",
       "multiPlatformChannels": [
@@ -283,19 +283,19 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Senate passes stopgap bill, narrowly averting government shutdown\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Week in Politics: Government spending bill passes; Nvidia CEO testifies to House\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across us-civic-policy-forums and x-and-policy-news-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"Senate passes stopgap bill, narrowly averting government shutdown\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Senate passes stopgap bill, narrowly averting government shutdown\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/",
-        "shortSocialNote": "[US Policy] \"Senate passes stopgap bill, narrowly averting government shutdown\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/"
+        "threadValueReply": "On \"Week in Politics: Government spending bill passes; Nvidia CEO testifies to House\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Week in Politics: Government spending bill passes; Nvidia CEO testifies to House\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/",
+        "shortSocialNote": "[US Policy] \"Week in Politics: Government spending bill passes; Nvidia CEO testifies to House\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/"
       },
       "gradualLevel": "level-3-gradual-tail"
     },
@@ -304,9 +304,9 @@
       "region": "US",
       "distScore": 108,
       "angle": "policy",
-      "title": "With a potential shutdown looming, Senate will vote on government funding bill",
-      "slug": "with-a-potential-shutdown-looming-senate-will-vote-on-government",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/with-a-potential-shutdown-looming-senate-will-vote-on-government/",
+      "title": "Senate passes stopgap bill, narrowly averting government shutdown",
+      "slug": "senate-passes-stopgap-bill-narrowly-averting-government-shutdown",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "x-and-policy-news-threads",
       "multiPlatformChannels": [
@@ -316,19 +316,19 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"With a potential shutdown looming, Senate will vote on government funding bill\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Senate passes stopgap bill, narrowly averting government shutdown\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across x-and-policy-news-threads and public-records-and-hearings-log with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/with-a-potential-shutdown-looming-senate-will-vote-on-government/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "We compared \"With a potential shutdown looming, Senate will vote on government funding bill\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/with-a-potential-shutdown-looming-senate-will-vote-on-government/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"With a potential shutdown looming, Senate will vote on government funding bill\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/with-a-potential-shutdown-looming-senate-will-vote-on-government/",
-        "shortSocialNote": "[US Policy] \"With a potential shutdown looming, Senate will vote on government funding bill\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/with-a-potential-shutdown-looming-senate-will-vote-on-government/"
+        "threadValueReply": "We compared \"Senate passes stopgap bill, narrowly averting government shutdown\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Senate passes stopgap bill, narrowly averting government shutdown\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/",
+        "shortSocialNote": "[US Policy] \"Senate passes stopgap bill, narrowly averting government shutdown\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/"
       },
       "gradualLevel": "level-3-gradual-tail"
     },
@@ -337,9 +337,9 @@
       "region": "US",
       "distScore": 107,
       "angle": "policy",
-      "title": "US chips bill draws backlash",
-      "slug": "us-chips-bill-draws-backlash",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
+      "title": "With a potential shutdown looming, Senate will vote on government funding bill",
+      "slug": "with-a-potential-shutdown-looming-senate-will-vote-on-government",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/with-a-potential-shutdown-looming-senate-will-vote-on-government/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "public-records-and-hearings-log",
       "multiPlatformChannels": [
@@ -349,19 +349,19 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"US chips bill draws backlash\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"With a potential shutdown looming, Senate will vote on government funding bill\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/with-a-potential-shutdown-looming-senate-will-vote-on-government/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"US chips bill draws backlash\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"US chips bill draws backlash\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
-        "shortSocialNote": "[US Policy] \"US chips bill draws backlash\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/"
+        "threadValueReply": "On \"With a potential shutdown looming, Senate will vote on government funding bill\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/with-a-potential-shutdown-looming-senate-will-vote-on-government/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"With a potential shutdown looming, Senate will vote on government funding bill\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/with-a-potential-shutdown-looming-senate-will-vote-on-government/",
+        "shortSocialNote": "[US Policy] \"With a potential shutdown looming, Senate will vote on government funding bill\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/with-a-potential-shutdown-looming-senate-will-vote-on-government/"
       },
       "gradualLevel": "level-3-gradual-tail"
     },
@@ -370,9 +370,9 @@
       "region": "US",
       "distScore": 106,
       "angle": "policy",
-      "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
-      "slug": "supreme-court-denies-washington-teens-request-to-ban-trans-athle",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-denies-washington-teens-request-to-ban-trans-athle/",
+      "title": "US chips bill draws backlash",
+      "slug": "us-chips-bill-draws-backlash",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "community-policy-digests",
       "multiPlatformChannels": [
@@ -382,19 +382,19 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Supreme Court denies Washington teen's request to ban trans athletes in school sports\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"US chips bill draws backlash\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-denies-washington-teens-request-to-ban-trans-athle/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "We compared \"Supreme Court denies Washington teen's request to ban trans athletes in school sports\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/supreme-court-denies-washington-teens-request-to-ban-trans-athle/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Supreme Court denies Washington teen's request to ban trans athletes in school sports\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/supreme-court-denies-washington-teens-request-to-ban-trans-athle/",
-        "shortSocialNote": "[US Policy] \"Supreme Court denies Washington teen's request to ban trans athletes in school sports\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/supreme-court-denies-washington-teens-request-to-ban-trans-athle/"
+        "threadValueReply": "We compared \"US chips bill draws backlash\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"US chips bill draws backlash\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/",
+        "shortSocialNote": "[US Policy] \"US chips bill draws backlash\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/us-chips-bill-draws-backlash/"
       },
       "gradualLevel": "level-3-gradual-tail"
     }
