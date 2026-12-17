@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T06:42:23.718Z",
-  "totalTopics": 248,
+  "generatedAt": "2026-12-17T12:37:00.999Z",
+  "totalTopics": 255,
   "report": [
     {
       "query": "US housing affordability 2026",
@@ -183,22 +183,21 @@
           ]
         },
         {
+          "id": "us-how-the-head-of-the-federal-prison-system-is-trying-to-fix-a-sta",
+          "region": "us",
+          "slug": "how-the-head-of-the-federal-prison-system-is-trying-to-fix-a-sta",
+          "title": "How the head of the federal prison system is trying to fix a staffing crisis",
+          "score": 15,
+          "matched": [
+            "federal",
+            "policy"
+          ]
+        },
+        {
           "id": "us-supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter",
           "region": "us",
           "slug": "supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter",
           "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood",
-          "score": 12,
-          "matched": [
-            "federal",
-            "policy",
-            "changes"
-          ]
-        },
-        {
-          "id": "us-week-in-politics-jensen-huangs-senate-hearing-sticking-points-on",
-          "region": "us",
-          "slug": "week-in-politics-jensen-huangs-senate-hearing-sticking-points-on",
-          "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points",
           "score": 12,
           "matched": [
             "federal",
