@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T06:41:37.691Z",
-  "totalTopics": 270,
+  "generatedAt": "2026-12-18T12:37:54.739Z",
+  "totalTopics": 277,
   "report": [
     {
       "query": "US housing affordability 2026",
@@ -194,15 +194,14 @@
           ]
         },
         {
-          "id": "us-supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter",
+          "id": "us-large-states-say-they-wont-enforce-the-federal-hemp-thc-ban-how",
           "region": "us",
-          "slug": "supreme-court-upholds-execution-of-nidal-hasan-fort-hood-shooter",
-          "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood",
-          "score": 12,
+          "slug": "large-states-say-they-wont-enforce-the-federal-hemp-thc-ban-how",
+          "title": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
+          "score": 13,
           "matched": [
             "federal",
-            "policy",
-            "changes"
+            "policy"
           ]
         }
       ],
