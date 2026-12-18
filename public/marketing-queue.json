@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:38:08.024Z",
+  "generatedAt": "2026-12-18T06:41:25.704Z",
   "count": 12,
   "campaigns": [
     {
@@ -202,14 +202,80 @@
     },
     {
       "rank": 7,
-      "region": "US",
+      "region": "CA",
       "distScore": 111,
+      "angle": "regional",
+      "title": "Liberals' lawful access bill receives royal assent, but its troubles aren't over",
+      "slug": "liberals-lawful-access-bill-receives-royal-assent-but-its-troubl",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/liberals-lawful-access-bill-receives-royal-assent-but-its-troubl/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "historical-hansard-and-provincial-records",
+      "multiPlatformChannels": [
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Liberals' lawful access bill receives royal assent, but its troubles aren't over\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across historical-hansard-and-provincial-records and ca-social-and-digest-channels with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/liberals-lawful-access-bill-receives-royal-assent-but-its-troubl/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "\"Liberals' lawful access bill receives royal assent, but its troubles aren't over\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/liberals-lawful-access-bill-receives-royal-assent-but-its-troubl/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Liberals' lawful access bill receives royal assent, but its troubles aren't over\" (historical-hansard-and-provincial-records / ca-social-and-digest-channels): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/liberals-lawful-access-bill-receives-royal-assent-but-its-troubl/",
+        "shortSocialNote": "[CA Regional] \"Liberals' lawful access bill receives royal assent, but its troubles aren't over\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/liberals-lawful-access-bill-receives-royal-assent-but-its-troubl/"
+      },
+      "gradualLevel": "level-2-gradual-expanded"
+    },
+    {
+      "rank": 8,
+      "region": "US",
+      "distScore": 110,
+      "angle": "policy",
+      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+      "slug": "congress-overwhelmingly-overrides-trump-veto-and-passes-second-e",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/congress-overwhelmingly-overrides-trump-veto-and-passes-second-e/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "community-policy-digests",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/congress-overwhelmingly-overrides-trump-veto-and-passes-second-e/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "We compared \"Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/congress-overwhelmingly-overrides-trump-veto-and-passes-second-e/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/congress-overwhelmingly-overrides-trump-veto-and-passes-second-e/",
+        "shortSocialNote": "[US Policy] \"Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/congress-overwhelmingly-overrides-trump-veto-and-passes-second-e/"
+      },
+      "gradualLevel": "level-2-gradual-expanded"
+    },
+    {
+      "rank": 9,
+      "region": "US",
+      "distScore": 109,
       "angle": "policy",
       "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
       "slug": "trump-vetoes-epstein-bill-and-scotus-to-hear-dojs-appeal-of-e-je",
       "pageUrl": "https://us-ca-agenda.pages.dev/us/trump-vetoes-epstein-bill-and-scotus-to-hear-dojs-appeal-of-e-je/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "public-records-and-hearings-log",
+      "nicheSignalSource": "us-civic-policy-forums",
       "multiPlatformChannels": [
         "us-civic-policy-forums",
         "x-and-policy-news-threads",
@@ -219,7 +285,7 @@
       "depthLoops": {
         "cycle1_initialBrief": "Initial brief & core context for \"Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across us-civic-policy-forums and x-and-policy-news-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -228,74 +294,8 @@
       },
       "returnDrafts": {
         "threadValueReply": "On \"Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/trump-vetoes-epstein-bill-and-scotus-to-hear-dojs-appeal-of-e-je/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/trump-vetoes-epstein-bill-and-scotus-to-hear-dojs-appeal-of-e-je/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/trump-vetoes-epstein-bill-and-scotus-to-hear-dojs-appeal-of-e-je/",
         "shortSocialNote": "[US Policy] \"Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/trump-vetoes-epstein-bill-and-scotus-to-hear-dojs-appeal-of-e-je/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 8,
-      "region": "US",
-      "distScore": 110,
-      "angle": "policy",
-      "title": "Trump vetoes second Epstein transparency bill",
-      "slug": "trump-vetoes-second-epstein-transparency-bill",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/trump-vetoes-second-epstein-transparency-bill/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "community-policy-digests",
-      "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Trump vetoes second Epstein transparency bill\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/trump-vetoes-second-epstein-transparency-bill/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "We compared \"Trump vetoes second Epstein transparency bill\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/trump-vetoes-second-epstein-transparency-bill/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Trump vetoes second Epstein transparency bill\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/trump-vetoes-second-epstein-transparency-bill/",
-        "shortSocialNote": "[US Policy] \"Trump vetoes second Epstein transparency bill\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/trump-vetoes-second-epstein-transparency-bill/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 9,
-      "region": "CA",
-      "distScore": 109,
-      "angle": "regional",
-      "title": "Senate passes Carney's major projects bill without amendments",
-      "slug": "senate-passes-carneys-major-projects-bill-without-amendments",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/senate-passes-carneys-major-projects-bill-without-amendments/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "provincial-and-municipal-discussion-boards",
-      "multiPlatformChannels": [
-        "provincial-and-municipal-discussion-boards",
-        "ca-policy-and-economy-threads",
-        "historical-hansard-and-provincial-records",
-        "ca-social-and-digest-channels"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Senate passes Carney's major projects bill without amendments\" (CA, regional).",
-        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across provincial-and-municipal-discussion-boards and ca-policy-and-economy-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/senate-passes-carneys-major-projects-bill-without-amendments/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "\"Senate passes Carney's major projects bill without amendments\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/senate-passes-carneys-major-projects-bill-without-amendments/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Senate passes Carney's major projects bill without amendments\" (provincial-and-municipal-discussion-boards / ca-policy-and-economy-threads): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/senate-passes-carneys-major-projects-bill-without-amendments/",
-        "shortSocialNote": "[CA Regional] \"Senate passes Carney's major projects bill without amendments\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/senate-passes-carneys-major-projects-bill-without-amendments/"
       },
       "gradualLevel": "level-3-gradual-tail"
     },
@@ -304,9 +304,9 @@
       "region": "US",
       "distScore": 108,
       "angle": "policy",
-      "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
-      "slug": "tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-tha",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-tha/",
+      "title": "Trump vetoes second Epstein transparency bill",
+      "slug": "trump-vetoes-second-epstein-transparency-bill",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/trump-vetoes-second-epstein-transparency-bill/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "x-and-policy-news-threads",
       "multiPlatformChannels": [
@@ -316,52 +316,52 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Trump vetoes second Epstein transparency bill\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across x-and-policy-news-threads and public-records-and-hearings-log with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-tha/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/trump-vetoes-second-epstein-transparency-bill/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "We compared \"Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-tha/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-tha/",
-        "shortSocialNote": "[US Policy] \"Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-tha/"
+        "threadValueReply": "We compared \"Trump vetoes second Epstein transparency bill\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/trump-vetoes-second-epstein-transparency-bill/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Trump vetoes second Epstein transparency bill\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/trump-vetoes-second-epstein-transparency-bill/",
+        "shortSocialNote": "[US Policy] \"Trump vetoes second Epstein transparency bill\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/trump-vetoes-second-epstein-transparency-bill/"
       },
       "gradualLevel": "level-3-gradual-tail"
     },
     {
       "rank": 11,
-      "region": "US",
+      "region": "CA",
       "distScore": 107,
-      "angle": "policy",
-      "title": "Week in Politics: Government spending bill passes; Nvidia CEO testifies to House",
-      "slug": "week-in-politics-government-spending-bill-passes-nvidia-ceo-test",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/",
+      "angle": "regional",
+      "title": "Senate passes Carney's major projects bill without amendments",
+      "slug": "senate-passes-carneys-major-projects-bill-without-amendments",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/senate-passes-carneys-major-projects-bill-without-amendments/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "public-records-and-hearings-log",
+      "nicheSignalSource": "historical-hansard-and-provincial-records",
       "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Week in Politics: Government spending bill passes; Nvidia CEO testifies to House\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+        "cycle1_initialBrief": "Initial brief & core context for \"Senate passes Carney's major projects bill without amendments\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across historical-hansard-and-provincial-records and ca-social-and-digest-channels with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/senate-passes-carneys-major-projects-bill-without-amendments/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"Week in Politics: Government spending bill passes; Nvidia CEO testifies to House\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Week in Politics: Government spending bill passes; Nvidia CEO testifies to House\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/",
-        "shortSocialNote": "[US Policy] \"Week in Politics: Government spending bill passes; Nvidia CEO testifies to House\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/week-in-politics-government-spending-bill-passes-nvidia-ceo-test/"
+        "threadValueReply": "\"Senate passes Carney's major projects bill without amendments\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/senate-passes-carneys-major-projects-bill-without-amendments/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Senate passes Carney's major projects bill without amendments\" (historical-hansard-and-provincial-records / ca-social-and-digest-channels): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/senate-passes-carneys-major-projects-bill-without-amendments/",
+        "shortSocialNote": "[CA Regional] \"Senate passes Carney's major projects bill without amendments\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/senate-passes-carneys-major-projects-bill-without-amendments/"
       },
       "gradualLevel": "level-3-gradual-tail"
     },
@@ -370,9 +370,9 @@
       "region": "US",
       "distScore": 106,
       "angle": "policy",
-      "title": "Senate passes stopgap bill, narrowly averting government shutdown",
-      "slug": "senate-passes-stopgap-bill-narrowly-averting-government-shutdown",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/",
+      "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
+      "slug": "tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-tha",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-tha/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "community-policy-digests",
       "multiPlatformChannels": [
@@ -382,19 +382,19 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Senate passes stopgap bill, narrowly averting government shutdown\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-tha/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "We compared \"Senate passes stopgap bill, narrowly averting government shutdown\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Senate passes stopgap bill, narrowly averting government shutdown\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/",
-        "shortSocialNote": "[US Policy] \"Senate passes stopgap bill, narrowly averting government shutdown\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/senate-passes-stopgap-bill-narrowly-averting-government-shutdown/"
+        "threadValueReply": "We compared \"Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-tha/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-tha/",
+        "shortSocialNote": "[US Policy] \"Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-tha/"
       },
       "gradualLevel": "level-3-gradual-tail"
     }
