@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:34:04.229Z",
+  "generatedAt": "2026-12-19T00:37:20.172Z",
   "count": 12,
   "campaigns": [
     {
@@ -104,7 +104,7 @@
     {
       "rank": 4,
       "region": "CA",
-      "distScore": 116,
+      "distScore": 115,
       "angle": "regional",
       "title": "Liberal government will defend Bill C-39 in court, if",
       "slug": "liberal-government-will-defend-bill-c-39-in-court-if-necessary-s",
@@ -137,7 +137,7 @@
     {
       "rank": 5,
       "region": "US",
-      "distScore": 112,
+      "distScore": 111,
       "angle": "policy",
       "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
       "slug": "supreme-court-leaves-in-place-laws-requiring-ten-commandments-in",
@@ -170,7 +170,7 @@
     {
       "rank": 6,
       "region": "US",
-      "distScore": 111,
+      "distScore": 110,
       "angle": "policy",
       "title": "House passes bill that would ban lawmakers from buying stocks",
       "slug": "house-passes-bill-that-would-ban-lawmakers-from-buying-stocks",
@@ -203,13 +203,46 @@
     {
       "rank": 7,
       "region": "US",
-      "distScore": 110,
+      "distScore": 109,
+      "angle": "policy",
+      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+      "slug": "congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "public-records-and-hearings-log",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "On \"Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede/",
+        "shortSocialNote": "[US Policy] \"Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede/"
+      },
+      "gradualLevel": "level-2-gradual-expanded"
+    },
+    {
+      "rank": 8,
+      "region": "US",
+      "distScore": 108,
       "angle": "policy",
       "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
       "slug": "congress-overrides-trumps-epstein-bill-veto-and-luigi-mangione-f",
       "pageUrl": "https://us-ca-agenda.pages.dev/us/congress-overrides-trumps-epstein-bill-veto-and-luigi-mangione-f/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "public-records-and-hearings-log",
+      "nicheSignalSource": "community-policy-digests",
       "multiPlatformChannels": [
         "us-civic-policy-forums",
         "x-and-policy-news-threads",
@@ -219,7 +252,7 @@
       "depthLoops": {
         "cycle1_initialBrief": "Initial brief & core context for \"Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -227,22 +260,22 @@
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/congress-overrides-trumps-epstein-bill-veto-and-luigi-mangione-f/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/congress-overrides-trumps-epstein-bill-veto-and-luigi-mangione-f/",
+        "threadValueReply": "We compared \"Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/congress-overrides-trumps-epstein-bill-veto-and-luigi-mangione-f/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/congress-overrides-trumps-epstein-bill-veto-and-luigi-mangione-f/",
         "shortSocialNote": "[US Policy] \"Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/congress-overrides-trumps-epstein-bill-veto-and-luigi-mangione-f/"
       },
       "gradualLevel": "level-2-gradual-expanded"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "region": "CA",
-      "distScore": 109,
+      "distScore": 107,
       "angle": "regional",
       "title": "Liberals' lawful access bill receives royal assent, but its troubles aren't over",
       "slug": "liberals-lawful-access-bill-receives-royal-assent-but-its-troubl",
       "pageUrl": "https://us-ca-agenda.pages.dev/ca/liberals-lawful-access-bill-receives-royal-assent-but-its-troubl/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "ca-social-and-digest-channels",
+      "nicheSignalSource": "provincial-and-municipal-discussion-boards",
       "multiPlatformChannels": [
         "provincial-and-municipal-discussion-boards",
         "ca-policy-and-economy-threads",
@@ -252,7 +285,7 @@
       "depthLoops": {
         "cycle1_initialBrief": "Initial brief & core context for \"Liberals' lawful access bill receives royal assent, but its troubles aren't over\" (CA, regional).",
         "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across ca-social-and-digest-channels and provincial-and-municipal-discussion-boards with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across provincial-and-municipal-discussion-boards and ca-policy-and-economy-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -260,53 +293,20 @@
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Liberals' lawful access bill receives royal assent, but its troubles aren't over\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/liberals-lawful-access-bill-receives-royal-assent-but-its-troubl/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Liberals' lawful access bill receives royal assent, but its troubles aren't over\" (ca-social-and-digest-channels / provincial-and-municipal-discussion-boards): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/liberals-lawful-access-bill-receives-royal-assent-but-its-troubl/",
+        "threadValueReply": "\"Liberals' lawful access bill receives royal assent, but its troubles aren't over\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/liberals-lawful-access-bill-receives-royal-assent-but-its-troubl/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Liberals' lawful access bill receives royal assent, but its troubles aren't over\" (provincial-and-municipal-discussion-boards / ca-policy-and-economy-threads): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/liberals-lawful-access-bill-receives-royal-assent-but-its-troubl/",
         "shortSocialNote": "[CA Regional] \"Liberals' lawful access bill receives royal assent, but its troubles aren't over\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/liberals-lawful-access-bill-receives-royal-assent-but-its-troubl/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 9,
-      "region": "US",
-      "distScore": 108,
-      "angle": "policy",
-      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
-      "slug": "congress-overwhelmingly-overrides-trump-veto-and-passes-second-e",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/congress-overwhelmingly-overrides-trump-veto-and-passes-second-e/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "us-civic-policy-forums",
-      "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across us-civic-policy-forums and x-and-policy-news-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/congress-overwhelmingly-overrides-trump-veto-and-passes-second-e/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "On \"Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/congress-overwhelmingly-overrides-trump-veto-and-passes-second-e/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/congress-overwhelmingly-overrides-trump-veto-and-passes-second-e/",
-        "shortSocialNote": "[US Policy] \"Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/congress-overwhelmingly-overrides-trump-veto-and-passes-second-e/"
       },
       "gradualLevel": "level-3-gradual-tail"
     },
     {
       "rank": 10,
       "region": "US",
-      "distScore": 107,
+      "distScore": 106,
       "angle": "policy",
-      "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
-      "slug": "trump-vetoes-epstein-bill-and-scotus-to-hear-dojs-appeal-of-e-je",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/trump-vetoes-epstein-bill-and-scotus-to-hear-dojs-appeal-of-e-je/",
+      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+      "slug": "congress-overwhelmingly-overrides-trump-veto-and-passes-second-e",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/congress-overwhelmingly-overrides-trump-veto-and-passes-second-e/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "x-and-policy-news-threads",
       "multiPlatformChannels": [
@@ -316,30 +316,30 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across x-and-policy-news-threads and public-records-and-hearings-log with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/trump-vetoes-epstein-bill-and-scotus-to-hear-dojs-appeal-of-e-je/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/congress-overwhelmingly-overrides-trump-veto-and-passes-second-e/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "We compared \"Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/trump-vetoes-epstein-bill-and-scotus-to-hear-dojs-appeal-of-e-je/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/trump-vetoes-epstein-bill-and-scotus-to-hear-dojs-appeal-of-e-je/",
-        "shortSocialNote": "[US Policy] \"Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/trump-vetoes-epstein-bill-and-scotus-to-hear-dojs-appeal-of-e-je/"
+        "threadValueReply": "We compared \"Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/congress-overwhelmingly-overrides-trump-veto-and-passes-second-e/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/congress-overwhelmingly-overrides-trump-veto-and-passes-second-e/",
+        "shortSocialNote": "[US Policy] \"Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/congress-overwhelmingly-overrides-trump-veto-and-passes-second-e/"
       },
       "gradualLevel": "level-3-gradual-tail"
     },
     {
       "rank": 11,
       "region": "US",
-      "distScore": 106,
+      "distScore": 105,
       "angle": "policy",
-      "title": "Trump vetoes second Epstein transparency bill",
-      "slug": "trump-vetoes-second-epstein-transparency-bill",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/trump-vetoes-second-epstein-transparency-bill/",
+      "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+      "slug": "trump-vetoes-epstein-bill-and-scotus-to-hear-dojs-appeal-of-e-je",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/trump-vetoes-epstein-bill-and-scotus-to-hear-dojs-appeal-of-e-je/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "public-records-and-hearings-log",
       "multiPlatformChannels": [
@@ -349,9 +349,42 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Trump vetoes second Epstein transparency bill\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/trump-vetoes-epstein-bill-and-scotus-to-hear-dojs-appeal-of-e-je/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "On \"Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/trump-vetoes-epstein-bill-and-scotus-to-hear-dojs-appeal-of-e-je/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/trump-vetoes-epstein-bill-and-scotus-to-hear-dojs-appeal-of-e-je/",
+        "shortSocialNote": "[US Policy] \"Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/trump-vetoes-epstein-bill-and-scotus-to-hear-dojs-appeal-of-e-je/"
+      },
+      "gradualLevel": "level-3-gradual-tail"
+    },
+    {
+      "rank": 12,
+      "region": "US",
+      "distScore": 104,
+      "angle": "policy",
+      "title": "Trump vetoes second Epstein transparency bill",
+      "slug": "trump-vetoes-second-epstein-transparency-bill",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/trump-vetoes-second-epstein-transparency-bill/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "community-policy-digests",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Trump vetoes second Epstein transparency bill\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -359,42 +392,9 @@
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"Trump vetoes second Epstein transparency bill\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/trump-vetoes-second-epstein-transparency-bill/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Trump vetoes second Epstein transparency bill\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/trump-vetoes-second-epstein-transparency-bill/",
+        "threadValueReply": "We compared \"Trump vetoes second Epstein transparency bill\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/trump-vetoes-second-epstein-transparency-bill/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Trump vetoes second Epstein transparency bill\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/trump-vetoes-second-epstein-transparency-bill/",
         "shortSocialNote": "[US Policy] \"Trump vetoes second Epstein transparency bill\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/trump-vetoes-second-epstein-transparency-bill/"
-      },
-      "gradualLevel": "level-3-gradual-tail"
-    },
-    {
-      "rank": 12,
-      "region": "CA",
-      "distScore": 105,
-      "angle": "regional",
-      "title": "Senate passes Carney's major projects bill without amendments",
-      "slug": "senate-passes-carneys-major-projects-bill-without-amendments",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/senate-passes-carneys-major-projects-bill-without-amendments/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "ca-social-and-digest-channels",
-      "multiPlatformChannels": [
-        "provincial-and-municipal-discussion-boards",
-        "ca-policy-and-economy-threads",
-        "historical-hansard-and-provincial-records",
-        "ca-social-and-digest-channels"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Senate passes Carney's major projects bill without amendments\" (CA, regional).",
-        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across ca-social-and-digest-channels and provincial-and-municipal-discussion-boards with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/senate-passes-carneys-major-projects-bill-without-amendments/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Senate passes Carney's major projects bill without amendments\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/senate-passes-carneys-major-projects-bill-without-amendments/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Senate passes Carney's major projects bill without amendments\" (ca-social-and-digest-channels / provincial-and-municipal-discussion-boards): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/senate-passes-carneys-major-projects-bill-without-amendments/",
-        "shortSocialNote": "[CA Regional] \"Senate passes Carney's major projects bill without amendments\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/senate-passes-carneys-major-projects-bill-without-amendments/"
       },
       "gradualLevel": "level-3-gradual-tail"
     }

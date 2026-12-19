@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T18:34:16.111Z",
-  "totalTopics": 282,
+  "generatedAt": "2026-12-19T00:37:32.118Z",
+  "totalTopics": 289,
   "report": [
     {
       "query": "US housing affordability 2026",
@@ -183,10 +183,10 @@
           ]
         },
         {
-          "id": "us-how-the-head-of-the-federal-prison-system-is-trying-to-fix-a-sta",
-          "region": "us",
-          "slug": "how-the-head-of-the-federal-prison-system-is-trying-to-fix-a-sta",
-          "title": "How the head of the federal prison system is trying to fix a staffing crisis",
+          "id": "ca-federal-government-launches-first-national-strategy-for-the-elim",
+          "region": "ca",
+          "slug": "federal-government-launches-first-national-strategy-for-the-elim",
+          "title": "Federal government launches first national strategy for the elimination of tuberculosis",
           "score": 15,
           "matched": [
             "federal",
@@ -194,11 +194,11 @@
           ]
         },
         {
-          "id": "us-large-states-say-they-wont-enforce-the-federal-hemp-thc-ban-how",
+          "id": "us-how-the-head-of-the-federal-prison-system-is-trying-to-fix-a-sta",
           "region": "us",
-          "slug": "large-states-say-they-wont-enforce-the-federal-hemp-thc-ban-how",
-          "title": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
-          "score": 13,
+          "slug": "how-the-head-of-the-federal-prison-system-is-trying-to-fix-a-sta",
+          "title": "How the head of the federal prison system is trying to fix a staffing crisis",
+          "score": 15,
           "matched": [
             "federal",
             "policy"
