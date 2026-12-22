@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T00:39:28.780Z",
-  "totalTopics": 341,
+  "generatedAt": "2026-12-22T06:48:30.781Z",
+  "totalTopics": 344,
   "report": [
     {
       "query": "US housing affordability 2026",
@@ -151,13 +151,13 @@
           ]
         },
         {
-          "id": "ca-canadians-have-lost-143b-to-private-online-gambling-sites-mostly",
+          "id": "ca-costa-rican-swim-coach-of-3-time-olympic-medallist-claudia-poll",
           "region": "ca",
-          "slug": "canadians-have-lost-143b-to-private-online-gambling-sites-mostly",
-          "title": "Canadians have lost $14.3B to private online gambling sites — mostly on casino games",
+          "slug": "costa-rican-swim-coach-of-3-time-olympic-medallist-claudia-poll",
+          "title": "Costa Rican swim coach of 3-time Olympic medallist Claudia Poll barred for life",
           "score": 11,
           "matched": [
-            "canadian"
+            "cost"
           ]
         }
       ],
