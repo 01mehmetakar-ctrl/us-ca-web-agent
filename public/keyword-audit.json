@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T12:43:28.293Z",
-  "totalTopics": 372,
+  "generatedAt": "2026-12-23T18:37:44.642Z",
+  "totalTopics": 375,
   "report": [
     {
       "query": "US housing affordability 2026",
@@ -18,6 +18,16 @@
           "matched": [
             "housing",
             "affordability"
+          ]
+        },
+        {
+          "id": "ca-russian-drone-strike-hit-canadian-diplomatic-housing-in-kyiv-ana",
+          "region": "ca",
+          "slug": "russian-drone-strike-hit-canadian-diplomatic-housing-in-kyiv-ana",
+          "title": "Russian drone strike hit Canadian diplomatic housing in Kyiv, Anand confirms",
+          "score": 7,
+          "matched": [
+            "housing"
           ]
         }
       ],
