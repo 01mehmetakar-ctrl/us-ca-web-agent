@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T12:43:25.214Z",
-  "totalTopics": 388,
+  "generatedAt": "2026-12-24T18:32:40.060Z",
+  "totalTopics": 391,
   "report": [
     {
       "query": "US housing affordability 2026",
@@ -160,13 +160,13 @@
           ]
         },
         {
-          "id": "ca-costa-rican-swim-coach-of-3-time-olympic-medallist-claudia-poll",
+          "id": "ca-the-federal-government-told-canadians-to-keep-cash-on-hand-now-s",
           "region": "ca",
-          "slug": "costa-rican-swim-coach-of-3-time-olympic-medallist-claudia-poll",
-          "title": "Costa Rican swim coach of 3-time Olympic medallist Claudia Poll barred for life",
+          "slug": "the-federal-government-told-canadians-to-keep-cash-on-hand-now-s",
+          "title": "The federal government told Canadians to keep cash on hand. Now some are having trouble getting it",
           "score": 11,
           "matched": [
-            "cost"
+            "canadian"
           ]
         }
       ],
@@ -192,10 +192,10 @@
           ]
         },
         {
-          "id": "ca-federal-government-launches-first-national-strategy-for-the-elim",
+          "id": "ca-the-federal-government-told-canadians-to-keep-cash-on-hand-now-s",
           "region": "ca",
-          "slug": "federal-government-launches-first-national-strategy-for-the-elim",
-          "title": "Federal government launches first national strategy for the elimination of tuberculosis",
+          "slug": "the-federal-government-told-canadians-to-keep-cash-on-hand-now-s",
+          "title": "The federal government told Canadians to keep cash on hand. Now some are having trouble getting it",
           "score": 15,
           "matched": [
             "federal",
@@ -203,10 +203,10 @@
           ]
         },
         {
-          "id": "us-how-the-head-of-the-federal-prison-system-is-trying-to-fix-a-sta",
-          "region": "us",
-          "slug": "how-the-head-of-the-federal-prison-system-is-trying-to-fix-a-sta",
-          "title": "How the head of the federal prison system is trying to fix a staffing crisis",
+          "id": "ca-federal-government-launches-first-national-strategy-for-the-elim",
+          "region": "ca",
+          "slug": "federal-government-launches-first-national-strategy-for-the-elim",
+          "title": "Federal government launches first national strategy for the elimination of tuberculosis",
           "score": 15,
           "matched": [
             "federal",

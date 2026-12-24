@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:43:13.415Z",
+  "generatedAt": "2026-12-24T18:32:28.324Z",
   "count": 12,
   "campaigns": [
     {
@@ -205,9 +205,9 @@
       "region": "US",
       "distScore": 109,
       "angle": "policy",
-      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-      "slug": "congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/",
+      "title": "U.S. chip control bill sparks global backlash, semiconductor sell-off",
+      "slug": "us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "public-records-and-hearings-log",
       "multiPlatformChannels": [
@@ -217,19 +217,19 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"U.S. chip control bill sparks global backlash, semiconductor sell-off\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/",
-        "shortSocialNote": "[US Policy] \"Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/"
+        "threadValueReply": "On \"U.S. chip control bill sparks global backlash, semiconductor sell-off\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"U.S. chip control bill sparks global backlash, semiconductor sell-off\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/",
+        "shortSocialNote": "[US Policy] \"U.S. chip control bill sparks global backlash, semiconductor sell-off\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/"
       },
       "gradualLevel": "level-2-gradual-expanded"
     },
@@ -238,9 +238,9 @@
       "region": "US",
       "distScore": 108,
       "angle": "policy",
-      "title": "US Farm Bill sparks Italian backlash over parmesan and other food naming rights",
-      "slug": "us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo/",
+      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+      "slug": "congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "community-policy-digests",
       "multiPlatformChannels": [
@@ -250,19 +250,19 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"US Farm Bill sparks Italian backlash over parmesan and other food naming rights\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "We compared \"US Farm Bill sparks Italian backlash over parmesan and other food naming rights\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"US Farm Bill sparks Italian backlash over parmesan and other food naming rights\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo/",
-        "shortSocialNote": "[US Policy] \"US Farm Bill sparks Italian backlash over parmesan and other food naming rights\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo/"
+        "threadValueReply": "We compared \"Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/",
+        "shortSocialNote": "[US Policy] \"Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/"
       },
       "gradualLevel": "level-2-gradual-expanded"
     },
@@ -271,9 +271,9 @@
       "region": "US",
       "distScore": 107,
       "angle": "policy",
-      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-      "slug": "congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede/",
+      "title": "US Farm Bill sparks Italian backlash over parmesan and other food naming rights",
+      "slug": "us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "us-civic-policy-forums",
       "multiPlatformChannels": [
@@ -283,19 +283,19 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"US Farm Bill sparks Italian backlash over parmesan and other food naming rights\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across us-civic-policy-forums and x-and-policy-news-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede/",
-        "shortSocialNote": "[US Policy] \"Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede/"
+        "threadValueReply": "On \"US Farm Bill sparks Italian backlash over parmesan and other food naming rights\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"US Farm Bill sparks Italian backlash over parmesan and other food naming rights\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo/",
+        "shortSocialNote": "[US Policy] \"US Farm Bill sparks Italian backlash over parmesan and other food naming rights\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo/"
       },
       "gradualLevel": "level-3-gradual-tail"
     },
@@ -304,9 +304,9 @@
       "region": "US",
       "distScore": 106,
       "angle": "policy",
-      "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
-      "slug": "congress-overrides-trumps-epstein-bill-veto-and-luigi-mangione-f",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/congress-overrides-trumps-epstein-bill-veto-and-luigi-mangione-f/",
+      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+      "slug": "congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "x-and-policy-news-threads",
       "multiPlatformChannels": [
@@ -316,9 +316,42 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across x-and-policy-news-threads and public-records-and-hearings-log with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "We compared \"Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede/",
+        "shortSocialNote": "[US Policy] \"Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede/"
+      },
+      "gradualLevel": "level-3-gradual-tail"
+    },
+    {
+      "rank": 11,
+      "region": "US",
+      "distScore": 105,
+      "angle": "policy",
+      "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+      "slug": "congress-overrides-trumps-epstein-bill-veto-and-luigi-mangione-f",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/congress-overrides-trumps-epstein-bill-veto-and-luigi-mangione-f/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "public-records-and-hearings-log",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -326,22 +359,22 @@
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "We compared \"Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/congress-overrides-trumps-epstein-bill-veto-and-luigi-mangione-f/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/congress-overrides-trumps-epstein-bill-veto-and-luigi-mangione-f/",
+        "threadValueReply": "On \"Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/congress-overrides-trumps-epstein-bill-veto-and-luigi-mangione-f/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/congress-overrides-trumps-epstein-bill-veto-and-luigi-mangione-f/",
         "shortSocialNote": "[US Policy] \"Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/congress-overrides-trumps-epstein-bill-veto-and-luigi-mangione-f/"
       },
       "gradualLevel": "level-3-gradual-tail"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "region": "CA",
-      "distScore": 105,
+      "distScore": 104,
       "angle": "regional",
       "title": "Liberals' lawful access bill receives royal assent, but its troubles aren't over",
       "slug": "liberals-lawful-access-bill-receives-royal-assent-but-its-troubl",
       "pageUrl": "https://us-ca-agenda.pages.dev/ca/liberals-lawful-access-bill-receives-royal-assent-but-its-troubl/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "historical-hansard-and-provincial-records",
+      "nicheSignalSource": "ca-social-and-digest-channels",
       "multiPlatformChannels": [
         "provincial-and-municipal-discussion-boards",
         "ca-policy-and-economy-threads",
@@ -351,7 +384,7 @@
       "depthLoops": {
         "cycle1_initialBrief": "Initial brief & core context for \"Liberals' lawful access bill receives royal assent, but its troubles aren't over\" (CA, regional).",
         "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across historical-hansard-and-provincial-records and ca-social-and-digest-channels with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across ca-social-and-digest-channels and provincial-and-municipal-discussion-boards with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -359,42 +392,9 @@
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "\"Liberals' lawful access bill receives royal assent, but its troubles aren't over\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/liberals-lawful-access-bill-receives-royal-assent-but-its-troubl/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Liberals' lawful access bill receives royal assent, but its troubles aren't over\" (historical-hansard-and-provincial-records / ca-social-and-digest-channels): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/liberals-lawful-access-bill-receives-royal-assent-but-its-troubl/",
+        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Liberals' lawful access bill receives royal assent, but its troubles aren't over\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/liberals-lawful-access-bill-receives-royal-assent-but-its-troubl/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Liberals' lawful access bill receives royal assent, but its troubles aren't over\" (ca-social-and-digest-channels / provincial-and-municipal-discussion-boards): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/liberals-lawful-access-bill-receives-royal-assent-but-its-troubl/",
         "shortSocialNote": "[CA Regional] \"Liberals' lawful access bill receives royal assent, but its troubles aren't over\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/liberals-lawful-access-bill-receives-royal-assent-but-its-troubl/"
-      },
-      "gradualLevel": "level-3-gradual-tail"
-    },
-    {
-      "rank": 12,
-      "region": "US",
-      "distScore": 104,
-      "angle": "policy",
-      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
-      "slug": "congress-overwhelmingly-overrides-trump-veto-and-passes-second-e",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/congress-overwhelmingly-overrides-trump-veto-and-passes-second-e/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "community-policy-digests",
-      "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/congress-overwhelmingly-overrides-trump-veto-and-passes-second-e/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "We compared \"Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/congress-overwhelmingly-overrides-trump-veto-and-passes-second-e/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/congress-overwhelmingly-overrides-trump-veto-and-passes-second-e/",
-        "shortSocialNote": "[US Policy] \"Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/congress-overwhelmingly-overrides-trump-veto-and-passes-second-e/"
       },
       "gradualLevel": "level-3-gradual-tail"
     }
