@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T12:34:21.570Z",
-  "totalTopics": 409,
+  "generatedAt": "2026-12-26T21:23:17.704Z",
+  "totalTopics": 415,
   "report": [
     {
       "query": "US housing affordability 2026",
@@ -160,10 +160,10 @@
           ]
         },
         {
-          "id": "ca-the-federal-government-told-canadians-to-keep-cash-on-hand-now-s",
+          "id": "ca-canadians-claimed-460m-in-ev-rebates-through-november-but-ev-sal",
           "region": "ca",
-          "slug": "the-federal-government-told-canadians-to-keep-cash-on-hand-now-s",
-          "title": "The federal government told Canadians to keep cash on hand. Now some are having trouble getting it",
+          "slug": "canadians-claimed-460m-in-ev-rebates-through-november-but-ev-sal",
+          "title": "Canadians claimed $460M in EV rebates through November, but EV sales still lag",
           "score": 11,
           "matched": [
             "canadian"
