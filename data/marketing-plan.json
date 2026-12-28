@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T04:45:43.989Z",
+  "generatedAt": "2026-12-28T15:34:01.952Z",
   "agent": "marketing-growth-agent",
   "costPolicy": "zero-spend-free-okx-only",
   "loopModel": "find-bring-enrich-send-watch-read",
@@ -119,11 +119,11 @@
     {
       "rank": 4,
       "region": "CA",
-      "distScore": 115,
+      "distScore": 116,
       "angle": "regional",
-      "title": "Liberal government will defend Bill C-39 in court, if",
-      "slug": "liberal-government-will-defend-bill-c-39-in-court-if-necessary-s",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
+      "title": "Trump says chips export control bill can become law, but he won't sign it",
+      "slug": "trump-says-chips-export-control-bill-can-become-law-but-he-wont",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/trump-says-chips-export-control-bill-can-become-law-but-he-wont/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "ca-social-and-digest-channels",
       "multiPlatformChannels": [
@@ -133,9 +133,42 @@
         "ca-social-and-digest-channels"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Liberal government will defend Bill C-39 in court, if\" (CA, regional).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Trump says chips export control bill can become law, but he won't sign it\" (CA, regional).",
         "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across ca-social-and-digest-channels and provincial-and-municipal-discussion-boards with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/trump-says-chips-export-control-bill-can-become-law-but-he-wont/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Trump says chips export control bill can become law, but he won't sign it\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/trump-says-chips-export-control-bill-can-become-law-but-he-wont/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Trump says chips export control bill can become law, but he won't sign it\" (ca-social-and-digest-channels / provincial-and-municipal-discussion-boards): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/trump-says-chips-export-control-bill-can-become-law-but-he-wont/",
+        "shortSocialNote": "[CA Regional] \"Trump says chips export control bill can become law, but he won't sign it\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/trump-says-chips-export-control-bill-can-become-law-but-he-wont/"
+      },
+      "gradualLevel": "level-1-gradual-core"
+    },
+    {
+      "rank": 5,
+      "region": "CA",
+      "distScore": 114,
+      "angle": "regional",
+      "title": "Liberal government will defend Bill C-39 in court, if",
+      "slug": "liberal-government-will-defend-bill-c-39-in-court-if-necessary-s",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "provincial-and-municipal-discussion-boards",
+      "multiPlatformChannels": [
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Liberal government will defend Bill C-39 in court, if\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across provincial-and-municipal-discussion-boards and ca-policy-and-economy-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -143,22 +176,22 @@
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Liberal government will defend Bill C-39 in court, if\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Liberal government will defend Bill C-39 in court, if\" (ca-social-and-digest-channels / provincial-and-municipal-discussion-boards): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
+        "threadValueReply": "\"Liberal government will defend Bill C-39 in court, if\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Liberal government will defend Bill C-39 in court, if\" (provincial-and-municipal-discussion-boards / ca-policy-and-economy-threads): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
         "shortSocialNote": "[CA Regional] \"Liberal government will defend Bill C-39 in court, if\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/"
       },
-      "gradualLevel": "level-1-gradual-core"
+      "gradualLevel": "level-2-gradual-expanded"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "region": "US",
-      "distScore": 111,
+      "distScore": 110,
       "angle": "policy",
       "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
       "slug": "supreme-court-leaves-in-place-laws-requiring-ten-commandments-in",
       "pageUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "us-civic-policy-forums",
+      "nicheSignalSource": "x-and-policy-news-threads",
       "multiPlatformChannels": [
         "us-civic-policy-forums",
         "x-and-policy-news-threads",
@@ -168,7 +201,7 @@
       "depthLoops": {
         "cycle1_initialBrief": "Initial brief & core context for \"Supreme Court leaves in place laws requiring Ten Commandments in public schools\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across us-civic-policy-forums and x-and-policy-news-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across x-and-policy-news-threads and public-records-and-hearings-log with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -176,22 +209,22 @@
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"Supreme Court leaves in place laws requiring Ten Commandments in public schools\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Supreme Court leaves in place laws requiring Ten Commandments in public schools\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/",
+        "threadValueReply": "We compared \"Supreme Court leaves in place laws requiring Ten Commandments in public schools\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Supreme Court leaves in place laws requiring Ten Commandments in public schools\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/",
         "shortSocialNote": "[US Policy] \"Supreme Court leaves in place laws requiring Ten Commandments in public schools\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/"
       },
       "gradualLevel": "level-2-gradual-expanded"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "region": "US",
-      "distScore": 110,
+      "distScore": 109,
       "angle": "policy",
       "title": "House passes bill that would ban lawmakers from buying stocks",
       "slug": "house-passes-bill-that-would-ban-lawmakers-from-buying-stocks",
       "pageUrl": "https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "x-and-policy-news-threads",
+      "nicheSignalSource": "public-records-and-hearings-log",
       "multiPlatformChannels": [
         "us-civic-policy-forums",
         "x-and-policy-news-threads",
@@ -201,7 +234,7 @@
       "depthLoops": {
         "cycle1_initialBrief": "Initial brief & core context for \"House passes bill that would ban lawmakers from buying stocks\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across x-and-policy-news-threads and public-records-and-hearings-log with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -209,22 +242,22 @@
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "We compared \"House passes bill that would ban lawmakers from buying stocks\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"House passes bill that would ban lawmakers from buying stocks\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
+        "threadValueReply": "On \"House passes bill that would ban lawmakers from buying stocks\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"House passes bill that would ban lawmakers from buying stocks\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
         "shortSocialNote": "[US Policy] \"House passes bill that would ban lawmakers from buying stocks\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/"
       },
       "gradualLevel": "level-2-gradual-expanded"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "region": "US",
-      "distScore": 109,
+      "distScore": 108,
       "angle": "policy",
       "title": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
       "slug": "week-in-politicscongress-passes-chips-export-bill-pelosi-and-mcc",
       "pageUrl": "https://us-ca-agenda.pages.dev/us/week-in-politicscongress-passes-chips-export-bill-pelosi-and-mcc/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "public-records-and-hearings-log",
+      "nicheSignalSource": "community-policy-digests",
       "multiPlatformChannels": [
         "us-civic-policy-forums",
         "x-and-policy-news-threads",
@@ -234,7 +267,7 @@
       "depthLoops": {
         "cycle1_initialBrief": "Initial brief & core context for \"Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
@@ -242,42 +275,9 @@
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/week-in-politicscongress-passes-chips-export-bill-pelosi-and-mcc/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/week-in-politicscongress-passes-chips-export-bill-pelosi-and-mcc/",
+        "threadValueReply": "We compared \"Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/week-in-politicscongress-passes-chips-export-bill-pelosi-and-mcc/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/week-in-politicscongress-passes-chips-export-bill-pelosi-and-mcc/",
         "shortSocialNote": "[US Policy] \"Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/week-in-politicscongress-passes-chips-export-bill-pelosi-and-mcc/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 8,
-      "region": "US",
-      "distScore": 108,
-      "angle": "policy",
-      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-      "slug": "trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "community-policy-digests",
-      "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Trump says he will sign a bill curbing China's access to advanced U.S. computing chips\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "We compared \"Trump says he will sign a bill curbing China's access to advanced U.S. computing chips\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Trump says he will sign a bill curbing China's access to advanced U.S. computing chips\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced/",
-        "shortSocialNote": "[US Policy] \"Trump says he will sign a bill curbing China's access to advanced U.S. computing chips\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced/"
       },
       "gradualLevel": "level-2-gradual-expanded"
     },
@@ -286,9 +286,9 @@
       "region": "US",
       "distScore": 107,
       "angle": "policy",
-      "title": "U.S. chip control bill sparks global backlash, semiconductor sell-off",
-      "slug": "us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/",
+      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+      "slug": "trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "us-civic-policy-forums",
       "multiPlatformChannels": [
@@ -298,19 +298,19 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"U.S. chip control bill sparks global backlash, semiconductor sell-off\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Trump says he will sign a bill curbing China's access to advanced U.S. computing chips\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across us-civic-policy-forums and x-and-policy-news-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"U.S. chip control bill sparks global backlash, semiconductor sell-off\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"U.S. chip control bill sparks global backlash, semiconductor sell-off\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/",
-        "shortSocialNote": "[US Policy] \"U.S. chip control bill sparks global backlash, semiconductor sell-off\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/"
+        "threadValueReply": "On \"Trump says he will sign a bill curbing China's access to advanced U.S. computing chips\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Trump says he will sign a bill curbing China's access to advanced U.S. computing chips\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced/",
+        "shortSocialNote": "[US Policy] \"Trump says he will sign a bill curbing China's access to advanced U.S. computing chips\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced/"
       },
       "gradualLevel": "level-3-gradual-tail"
     },
@@ -319,9 +319,9 @@
       "region": "US",
       "distScore": 106,
       "angle": "policy",
-      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-      "slug": "congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/",
+      "title": "U.S. chip control bill sparks global backlash, semiconductor sell-off",
+      "slug": "us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "x-and-policy-news-threads",
       "multiPlatformChannels": [
@@ -331,19 +331,19 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"U.S. chip control bill sparks global backlash, semiconductor sell-off\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across x-and-policy-news-threads and public-records-and-hearings-log with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "We compared \"Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/",
-        "shortSocialNote": "[US Policy] \"Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/"
+        "threadValueReply": "We compared \"U.S. chip control bill sparks global backlash, semiconductor sell-off\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"U.S. chip control bill sparks global backlash, semiconductor sell-off\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/",
+        "shortSocialNote": "[US Policy] \"U.S. chip control bill sparks global backlash, semiconductor sell-off\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/"
       },
       "gradualLevel": "level-3-gradual-tail"
     },
@@ -352,9 +352,9 @@
       "region": "US",
       "distScore": 105,
       "angle": "policy",
-      "title": "US Farm Bill sparks Italian backlash over parmesan and other food naming rights",
-      "slug": "us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo/",
+      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+      "slug": "congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "public-records-and-hearings-log",
       "multiPlatformChannels": [
@@ -364,19 +364,19 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"US Farm Bill sparks Italian backlash over parmesan and other food naming rights\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"US Farm Bill sparks Italian backlash over parmesan and other food naming rights\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"US Farm Bill sparks Italian backlash over parmesan and other food naming rights\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo/",
-        "shortSocialNote": "[US Policy] \"US Farm Bill sparks Italian backlash over parmesan and other food naming rights\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo/"
+        "threadValueReply": "On \"Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/",
+        "shortSocialNote": "[US Policy] \"Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/"
       },
       "gradualLevel": "level-3-gradual-tail"
     },
@@ -385,9 +385,9 @@
       "region": "US",
       "distScore": 104,
       "angle": "policy",
-      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-      "slug": "congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede/",
+      "title": "US Farm Bill sparks Italian backlash over parmesan and other food naming rights",
+      "slug": "us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "community-policy-digests",
       "multiPlatformChannels": [
@@ -397,19 +397,19 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"US Farm Bill sparks Italian backlash over parmesan and other food naming rights\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "We compared \"Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede/",
-        "shortSocialNote": "[US Policy] \"Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/congress-passes-long-awaited-farm-bill-with-2-year-delay-to-fede/"
+        "threadValueReply": "We compared \"US Farm Bill sparks Italian backlash over parmesan and other food naming rights\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"US Farm Bill sparks Italian backlash over parmesan and other food naming rights\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo/",
+        "shortSocialNote": "[US Policy] \"US Farm Bill sparks Italian backlash over parmesan and other food naming rights\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/us-farm-bill-sparks-italian-backlash-over-parmesan-and-other-foo/"
       },
       "gradualLevel": "level-3-gradual-tail"
     }
