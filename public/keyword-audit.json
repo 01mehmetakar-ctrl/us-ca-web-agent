@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T15:34:13.876Z",
-  "totalTopics": 441,
+  "generatedAt": "2026-12-29T01:28:55.718Z",
+  "totalTopics": 448,
   "report": [
     {
       "query": "US housing affordability 2026",
@@ -160,10 +160,10 @@
           ]
         },
         {
-          "id": "ca-canadians-claimed-460m-in-ev-rebates-through-november-but-ev-sal",
+          "id": "ca-canadian-tourist-found-dead-3-canadians-arrested-in-mexico",
           "region": "ca",
-          "slug": "canadians-claimed-460m-in-ev-rebates-through-november-but-ev-sal",
-          "title": "Canadians claimed $460M in EV rebates through November, but EV sales still lag",
+          "slug": "canadian-tourist-found-dead-3-canadians-arrested-in-mexico",
+          "title": "Canadian tourist found dead, 3 Canadians arrested in Mexico",
           "score": 11,
           "matched": [
             "canadian"
