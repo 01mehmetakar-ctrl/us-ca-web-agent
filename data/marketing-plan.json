@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:29:24.388Z",
+  "generatedAt": "2027-01-01T23:15:00.273Z",
   "agent": "marketing-growth-agent",
   "costPolicy": "zero-spend-free-okx-only",
   "loopModel": "find-bring-enrich-send-watch-read",
@@ -19,276 +19,12 @@
   "campaigns": [
     {
       "rank": 1,
-      "region": "CA",
-      "distScore": 121,
-      "angle": "regional",
-      "title": "Which Canadian sectors stand to benefit from the trade deal with India?",
-      "slug": "which-canadian-sectors-stand-to-benefit-from-the-trade-deal-with",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/which-canadian-sectors-stand-to-benefit-from-the-trade-deal-with/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "provincial-and-municipal-discussion-boards",
-      "multiPlatformChannels": [
-        "provincial-and-municipal-discussion-boards",
-        "ca-policy-and-economy-threads",
-        "historical-hansard-and-provincial-records",
-        "ca-social-and-digest-channels"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Which Canadian sectors stand to benefit from the trade deal with India?\" (CA, regional).",
-        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across provincial-and-municipal-discussion-boards and ca-policy-and-economy-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/which-canadian-sectors-stand-to-benefit-from-the-trade-deal-with/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "\"Which Canadian sectors stand to benefit from the trade deal with India?\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/which-canadian-sectors-stand-to-benefit-from-the-trade-deal-with/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Which Canadian sectors stand to benefit from the trade deal with India?\" (provincial-and-municipal-discussion-boards / ca-policy-and-economy-threads): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/which-canadian-sectors-stand-to-benefit-from-the-trade-deal-with/",
-        "shortSocialNote": "[CA Regional] \"Which Canadian sectors stand to benefit from the trade deal with India?\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/which-canadian-sectors-stand-to-benefit-from-the-trade-deal-with/"
-      },
-      "gradualLevel": "level-1-gradual-core"
-    },
-    {
-      "rank": 2,
       "region": "US",
       "distScore": 120,
-      "angle": "regional",
-      "title": "Is U.S. Housing Affordability a Supply or Rate Problem?",
-      "slug": "housing-affordability-debate",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "local-environmental-and-grid-forums",
-      "multiPlatformChannels": [
-        "us-state-and-metro-boards",
-        "local-environmental-and-grid-forums",
-        "regional-archive-and-sighting-logs",
-        "community-newsletter-and-social-notes"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Is U.S. Housing Affordability a Supply or Rate Problem?\" (US, regional).",
-        "cycle2_precedentAndEvidence": "Cross-checks current local developments against earlier regional records, historical baselines, and prior project/incident cycles",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across local-environmental-and-grid-forums and regional-archive-and-sighting-logs with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "Placed past US precedents, documented records, and alternative explanations alongside \"Is U.S. Housing Affordability a Supply or Rate Problem?\" to test recurring patterns: https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Is U.S. Housing Affordability a Supply or Rate Problem?\" (local-environmental-and-grid-forums / regional-archive-and-sighting-logs): what earlier US cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
-        "shortSocialNote": "[US Regional] \"Is U.S. Housing Affordability a Supply or Rate Problem?\" — precedents & evidence: https://us-ca-agenda.pages.dev/us/housing-affordability-debate/"
-      },
-      "gradualLevel": "level-1-gradual-core"
-    },
-    {
-      "rank": 3,
-      "region": "CA",
-      "distScore": 119,
-      "angle": "regional",
-      "title": "Rogers customer takes telecom giant to court over cellphone protection plan",
-      "slug": "rogers-customer-takes-telecom-giant-to-court-over-cellphone-prot",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/rogers-customer-takes-telecom-giant-to-court-over-cellphone-prot/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "historical-hansard-and-provincial-records",
-      "multiPlatformChannels": [
-        "provincial-and-municipal-discussion-boards",
-        "ca-policy-and-economy-threads",
-        "historical-hansard-and-provincial-records",
-        "ca-social-and-digest-channels"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Rogers customer takes telecom giant to court over cellphone protection plan\" (CA, regional).",
-        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across historical-hansard-and-provincial-records and ca-social-and-digest-channels with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/rogers-customer-takes-telecom-giant-to-court-over-cellphone-prot/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "\"Rogers customer takes telecom giant to court over cellphone protection plan\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/rogers-customer-takes-telecom-giant-to-court-over-cellphone-prot/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Rogers customer takes telecom giant to court over cellphone protection plan\" (historical-hansard-and-provincial-records / ca-social-and-digest-channels): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/rogers-customer-takes-telecom-giant-to-court-over-cellphone-prot/",
-        "shortSocialNote": "[CA Regional] \"Rogers customer takes telecom giant to court over cellphone protection plan\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/rogers-customer-takes-telecom-giant-to-court-over-cellphone-prot/"
-      },
-      "gradualLevel": "level-1-gradual-core"
-    },
-    {
-      "rank": 4,
-      "region": "CA",
-      "distScore": 116,
-      "angle": "regional",
-      "title": "Trump says chips export control bill can become law, but he won't sign it",
-      "slug": "trump-says-chips-export-control-bill-can-become-law-but-he-wont",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/trump-says-chips-export-control-bill-can-become-law-but-he-wont/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "ca-social-and-digest-channels",
-      "multiPlatformChannels": [
-        "provincial-and-municipal-discussion-boards",
-        "ca-policy-and-economy-threads",
-        "historical-hansard-and-provincial-records",
-        "ca-social-and-digest-channels"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Trump says chips export control bill can become law, but he won't sign it\" (CA, regional).",
-        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across ca-social-and-digest-channels and provincial-and-municipal-discussion-boards with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/trump-says-chips-export-control-bill-can-become-law-but-he-wont/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Trump says chips export control bill can become law, but he won't sign it\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/trump-says-chips-export-control-bill-can-become-law-but-he-wont/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Trump says chips export control bill can become law, but he won't sign it\" (ca-social-and-digest-channels / provincial-and-municipal-discussion-boards): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/trump-says-chips-export-control-bill-can-become-law-but-he-wont/",
-        "shortSocialNote": "[CA Regional] \"Trump says chips export control bill can become law, but he won't sign it\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/trump-says-chips-export-control-bill-can-become-law-but-he-wont/"
-      },
-      "gradualLevel": "level-1-gradual-core"
-    },
-    {
-      "rank": 5,
-      "region": "CA",
-      "distScore": 114,
-      "angle": "regional",
-      "title": "Liberal government will defend Bill C-39 in court, if",
-      "slug": "liberal-government-will-defend-bill-c-39-in-court-if-necessary-s",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "provincial-and-municipal-discussion-boards",
-      "multiPlatformChannels": [
-        "provincial-and-municipal-discussion-boards",
-        "ca-policy-and-economy-threads",
-        "historical-hansard-and-provincial-records",
-        "ca-social-and-digest-channels"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Liberal government will defend Bill C-39 in court, if\" (CA, regional).",
-        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across provincial-and-municipal-discussion-boards and ca-policy-and-economy-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "\"Liberal government will defend Bill C-39 in court, if\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Liberal government will defend Bill C-39 in court, if\" (provincial-and-municipal-discussion-boards / ca-policy-and-economy-threads): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
-        "shortSocialNote": "[CA Regional] \"Liberal government will defend Bill C-39 in court, if\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 6,
-      "region": "CA",
-      "distScore": 110,
-      "angle": "regional",
-      "title": "Court order compels IRCC decision on Palestinian migrants' case, prompting questions about...",
-      "slug": "court-order-compels-ircc-decision-on-palestinian-migrants-case-p",
-      "pageUrl": "https://us-ca-agenda.pages.dev/ca/court-order-compels-ircc-decision-on-palestinian-migrants-case-p/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "ca-policy-and-economy-threads",
-      "multiPlatformChannels": [
-        "provincial-and-municipal-discussion-boards",
-        "ca-policy-and-economy-threads",
-        "historical-hansard-and-provincial-records",
-        "ca-social-and-digest-channels"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Court order compels IRCC decision on Palestinian migrants' case, prompting questions about...\" (CA, regional).",
-        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across ca-policy-and-economy-threads and historical-hansard-and-provincial-records with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/ca/court-order-compels-ircc-decision-on-palestinian-migrants-case-p/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Court order compels IRCC decision on Palestinian migrants' case, prompting questions about...\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/court-order-compels-ircc-decision-on-palestinian-migrants-case-p/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Court order compels IRCC decision on Palestinian migrants' case, prompting questions about...\" (ca-policy-and-economy-threads / historical-hansard-and-provincial-records): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/court-order-compels-ircc-decision-on-palestinian-migrants-case-p/",
-        "shortSocialNote": "[CA Regional] \"Court order compels IRCC decision on Palestinian migrants' case, prompting questions about...\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/court-order-compels-ircc-decision-on-palestinian-migrants-case-p/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 7,
-      "region": "US",
-      "distScore": 109,
       "angle": "policy",
-      "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
-      "slug": "supreme-court-leaves-in-place-laws-requiring-ten-commandments-in",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "public-records-and-hearings-log",
-      "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Supreme Court leaves in place laws requiring Ten Commandments in public schools\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "On \"Supreme Court leaves in place laws requiring Ten Commandments in public schools\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Supreme Court leaves in place laws requiring Ten Commandments in public schools\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/",
-        "shortSocialNote": "[US Policy] \"Supreme Court leaves in place laws requiring Ten Commandments in public schools\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 8,
-      "region": "US",
-      "distScore": 108,
-      "angle": "policy",
-      "title": "House passes bill that would ban lawmakers from buying stocks",
-      "slug": "house-passes-bill-that-would-ban-lawmakers-from-buying-stocks",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
-      "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "community-policy-digests",
-      "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
-      ],
-      "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"House passes bill that would ban lawmakers from buying stocks\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
-      },
-      "okxFreeAgentTask": {
-        "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
-        "taskType": "free-discovery-and-brief-indexing"
-      },
-      "returnDrafts": {
-        "threadValueReply": "We compared \"House passes bill that would ban lawmakers from buying stocks\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"House passes bill that would ban lawmakers from buying stocks\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
-        "shortSocialNote": "[US Policy] \"House passes bill that would ban lawmakers from buying stocks\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/"
-      },
-      "gradualLevel": "level-2-gradual-expanded"
-    },
-    {
-      "rank": 9,
-      "region": "US",
-      "distScore": 107,
-      "angle": "policy",
-      "title": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
-      "slug": "week-in-politicscongress-passes-chips-export-bill-pelosi-and-mcc",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/week-in-politicscongress-passes-chips-export-bill-pelosi-and-mcc/",
+      "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+      "slug": "california-high-court-rejects-governors-request-to-commute-hundr",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/california-high-court-rejects-governors-request-to-commute-hundr/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "us-civic-policy-forums",
       "multiPlatformChannels": [
@@ -298,96 +34,228 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"California high court rejects governor's request to commute hundreds of death row sentences\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across us-civic-policy-forums and x-and-policy-news-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/week-in-politicscongress-passes-chips-export-bill-pelosi-and-mcc/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/california-high-court-rejects-governors-request-to-commute-hundr/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/week-in-politicscongress-passes-chips-export-bill-pelosi-and-mcc/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/week-in-politicscongress-passes-chips-export-bill-pelosi-and-mcc/",
-        "shortSocialNote": "[US Policy] \"Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/week-in-politicscongress-passes-chips-export-bill-pelosi-and-mcc/"
+        "threadValueReply": "On \"California high court rejects governor's request to commute hundreds of death row sentences\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/california-high-court-rejects-governors-request-to-commute-hundr/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"California high court rejects governor's request to commute hundreds of death row sentences\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/california-high-court-rejects-governors-request-to-commute-hundr/",
+        "shortSocialNote": "[US Policy] \"California high court rejects governor's request to commute hundreds of death row sentences\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/california-high-court-rejects-governors-request-to-commute-hundr/"
       },
-      "gradualLevel": "level-3-gradual-tail"
+      "gradualLevel": "level-1-gradual-core"
     },
     {
-      "rank": 10,
-      "region": "US",
-      "distScore": 106,
-      "angle": "policy",
-      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-      "slug": "trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced/",
+      "rank": 2,
+      "region": "CA",
+      "distScore": 119,
+      "angle": "regional",
+      "title": "Which Canadian sectors stand to benefit from the trade deal with India?",
+      "slug": "which-canadian-sectors-stand-to-benefit-from-the-trade-deal-with",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/which-canadian-sectors-stand-to-benefit-from-the-trade-deal-with/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "x-and-policy-news-threads",
+      "nicheSignalSource": "ca-policy-and-economy-threads",
       "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Trump says he will sign a bill curbing China's access to advanced U.S. computing chips\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across x-and-policy-news-threads and public-records-and-hearings-log with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+        "cycle1_initialBrief": "Initial brief & core context for \"Which Canadian sectors stand to benefit from the trade deal with India?\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across ca-policy-and-economy-threads and historical-hansard-and-provincial-records with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/which-canadian-sectors-stand-to-benefit-from-the-trade-deal-with/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "We compared \"Trump says he will sign a bill curbing China's access to advanced U.S. computing chips\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Trump says he will sign a bill curbing China's access to advanced U.S. computing chips\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced/",
-        "shortSocialNote": "[US Policy] \"Trump says he will sign a bill curbing China's access to advanced U.S. computing chips\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced/"
+        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Which Canadian sectors stand to benefit from the trade deal with India?\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/which-canadian-sectors-stand-to-benefit-from-the-trade-deal-with/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Which Canadian sectors stand to benefit from the trade deal with India?\" (ca-policy-and-economy-threads / historical-hansard-and-provincial-records): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/which-canadian-sectors-stand-to-benefit-from-the-trade-deal-with/",
+        "shortSocialNote": "[CA Regional] \"Which Canadian sectors stand to benefit from the trade deal with India?\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/which-canadian-sectors-stand-to-benefit-from-the-trade-deal-with/"
       },
-      "gradualLevel": "level-3-gradual-tail"
+      "gradualLevel": "level-1-gradual-core"
     },
     {
-      "rank": 11,
+      "rank": 3,
       "region": "US",
-      "distScore": 105,
-      "angle": "policy",
-      "title": "U.S. chip control bill sparks global backlash, semiconductor sell-off",
-      "slug": "us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/",
+      "distScore": 118,
+      "angle": "regional",
+      "title": "Is U.S. Housing Affordability a Supply or Rate Problem?",
+      "slug": "housing-affordability-debate",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
       "loopStage": "find-bring-enrich-send-watch-read",
-      "nicheSignalSource": "public-records-and-hearings-log",
+      "nicheSignalSource": "regional-archive-and-sighting-logs",
       "multiPlatformChannels": [
-        "us-civic-policy-forums",
-        "x-and-policy-news-threads",
-        "public-records-and-hearings-log",
-        "community-policy-digests"
+        "us-state-and-metro-boards",
+        "local-environmental-and-grid-forums",
+        "regional-archive-and-sighting-logs",
+        "community-newsletter-and-social-notes"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"U.S. chip control bill sparks global backlash, semiconductor sell-off\" (US, policy).",
-        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
-        "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+        "cycle1_initialBrief": "Initial brief & core context for \"Is U.S. Housing Affordability a Supply or Rate Problem?\" (US, regional).",
+        "cycle2_precedentAndEvidence": "Cross-checks current local developments against earlier regional records, historical baselines, and prior project/incident cycles",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across regional-archive-and-sighting-logs and community-newsletter-and-social-notes with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "On \"U.S. chip control bill sparks global backlash, semiconductor sell-off\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"U.S. chip control bill sparks global backlash, semiconductor sell-off\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/",
-        "shortSocialNote": "[US Policy] \"U.S. chip control bill sparks global backlash, semiconductor sell-off\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/"
+        "threadValueReply": "\"Is U.S. Housing Affordability a Supply or Rate Problem?\" reads differently beside earlier US records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Is U.S. Housing Affordability a Supply or Rate Problem?\" (regional-archive-and-sighting-logs / community-newsletter-and-social-notes): what earlier US cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/us/housing-affordability-debate/",
+        "shortSocialNote": "[US Regional] \"Is U.S. Housing Affordability a Supply or Rate Problem?\" — precedents & evidence: https://us-ca-agenda.pages.dev/us/housing-affordability-debate/"
       },
-      "gradualLevel": "level-3-gradual-tail"
+      "gradualLevel": "level-1-gradual-core"
     },
     {
-      "rank": 12,
+      "rank": 4,
+      "region": "CA",
+      "distScore": 117,
+      "angle": "regional",
+      "title": "Rogers customer takes telecom giant to court over cellphone protection plan",
+      "slug": "rogers-customer-takes-telecom-giant-to-court-over-cellphone-prot",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/rogers-customer-takes-telecom-giant-to-court-over-cellphone-prot/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "ca-social-and-digest-channels",
+      "multiPlatformChannels": [
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Rogers customer takes telecom giant to court over cellphone protection plan\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across ca-social-and-digest-channels and provincial-and-municipal-discussion-boards with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/rogers-customer-takes-telecom-giant-to-court-over-cellphone-prot/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Rogers customer takes telecom giant to court over cellphone protection plan\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/rogers-customer-takes-telecom-giant-to-court-over-cellphone-prot/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Rogers customer takes telecom giant to court over cellphone protection plan\" (ca-social-and-digest-channels / provincial-and-municipal-discussion-boards): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/rogers-customer-takes-telecom-giant-to-court-over-cellphone-prot/",
+        "shortSocialNote": "[CA Regional] \"Rogers customer takes telecom giant to court over cellphone protection plan\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/rogers-customer-takes-telecom-giant-to-court-over-cellphone-prot/"
+      },
+      "gradualLevel": "level-1-gradual-core"
+    },
+    {
+      "rank": 5,
+      "region": "CA",
+      "distScore": 114,
+      "angle": "regional",
+      "title": "Trump says chips export control bill can become law, but he won't sign it",
+      "slug": "trump-says-chips-export-control-bill-can-become-law-but-he-wont",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/trump-says-chips-export-control-bill-can-become-law-but-he-wont/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "provincial-and-municipal-discussion-boards",
+      "multiPlatformChannels": [
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Trump says chips export control bill can become law, but he won't sign it\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across provincial-and-municipal-discussion-boards and ca-policy-and-economy-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/trump-says-chips-export-control-bill-can-become-law-but-he-wont/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "\"Trump says chips export control bill can become law, but he won't sign it\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/trump-says-chips-export-control-bill-can-become-law-but-he-wont/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Trump says chips export control bill can become law, but he won't sign it\" (provincial-and-municipal-discussion-boards / ca-policy-and-economy-threads): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/trump-says-chips-export-control-bill-can-become-law-but-he-wont/",
+        "shortSocialNote": "[CA Regional] \"Trump says chips export control bill can become law, but he won't sign it\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/trump-says-chips-export-control-bill-can-become-law-but-he-wont/"
+      },
+      "gradualLevel": "level-2-gradual-expanded"
+    },
+    {
+      "rank": 6,
+      "region": "CA",
+      "distScore": 112,
+      "angle": "regional",
+      "title": "Liberal government will defend Bill C-39 in court, if",
+      "slug": "liberal-government-will-defend-bill-c-39-in-court-if-necessary-s",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "ca-policy-and-economy-threads",
+      "multiPlatformChannels": [
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Liberal government will defend Bill C-39 in court, if\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across ca-policy-and-economy-threads and historical-hansard-and-provincial-records with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "Placed past CA precedents, documented records, and alternative explanations alongside \"Liberal government will defend Bill C-39 in court, if\" to test recurring patterns: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Liberal government will defend Bill C-39 in court, if\" (ca-policy-and-economy-threads / historical-hansard-and-provincial-records): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/",
+        "shortSocialNote": "[CA Regional] \"Liberal government will defend Bill C-39 in court, if\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/liberal-government-will-defend-bill-c-39-in-court-if-necessary-s/"
+      },
+      "gradualLevel": "level-2-gradual-expanded"
+    },
+    {
+      "rank": 7,
+      "region": "CA",
+      "distScore": 108,
+      "angle": "regional",
+      "title": "Court order compels IRCC decision on Palestinian migrants' case, prompting questions about...",
+      "slug": "court-order-compels-ircc-decision-on-palestinian-migrants-case-p",
+      "pageUrl": "https://us-ca-agenda.pages.dev/ca/court-order-compels-ircc-decision-on-palestinian-migrants-case-p/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "historical-hansard-and-provincial-records",
+      "multiPlatformChannels": [
+        "provincial-and-municipal-discussion-boards",
+        "ca-policy-and-economy-threads",
+        "historical-hansard-and-provincial-records",
+        "ca-social-and-digest-channels"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Court order compels IRCC decision on Palestinian migrants' case, prompting questions about...\" (CA, regional).",
+        "cycle2_precedentAndEvidence": "Evaluates current provincial initiatives against earlier regional rollouts, documented gaps, and follow-up indicators",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across historical-hansard-and-provincial-records and ca-social-and-digest-channels with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/ca/court-order-compels-ircc-decision-on-palestinian-migrants-case-p/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "\"Court order compels IRCC decision on Palestinian migrants' case, prompting questions about...\" reads differently beside earlier CA records and prior local cycles—comparison & evidence notes here: https://us-ca-agenda.pages.dev/ca/court-order-compels-ircc-decision-on-palestinian-migrants-case-p/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Court order compels IRCC decision on Palestinian migrants' case, prompting questions about...\" (historical-hansard-and-provincial-records / ca-social-and-digest-channels): what earlier CA cases and upcoming indicators suggest: https://us-ca-agenda.pages.dev/ca/court-order-compels-ircc-decision-on-palestinian-migrants-case-p/",
+        "shortSocialNote": "[CA Regional] \"Court order compels IRCC decision on Palestinian migrants' case, prompting questions about...\" — precedents & evidence: https://us-ca-agenda.pages.dev/ca/court-order-compels-ircc-decision-on-palestinian-migrants-case-p/"
+      },
+      "gradualLevel": "level-2-gradual-expanded"
+    },
+    {
+      "rank": 8,
       "region": "US",
-      "distScore": 104,
+      "distScore": 107,
       "angle": "policy",
-      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-      "slug": "congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres",
-      "pageUrl": "https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/",
+      "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+      "slug": "supreme-court-leaves-in-place-laws-requiring-ten-commandments-in",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/",
       "loopStage": "find-bring-enrich-send-watch-read",
       "nicheSignalSource": "community-policy-digests",
       "multiPlatformChannels": [
@@ -397,19 +265,151 @@
         "community-policy-digests"
       ],
       "depthLoops": {
-        "cycle1_initialBrief": "Initial brief & core context for \"Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\" (US, policy).",
+        "cycle1_initialBrief": "Initial brief & core context for \"Supreme Court leaves in place laws requiring Ten Commandments in public schools\" (US, policy).",
         "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
         "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
       },
       "okxFreeAgentTask": {
         "budgetMode": "free-only-zero-spend",
-        "targetUrl": "https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/",
         "taskType": "free-discovery-and-brief-indexing"
       },
       "returnDrafts": {
-        "threadValueReply": "We compared \"Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/",
-        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/",
-        "shortSocialNote": "[US Policy] \"Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres/"
+        "threadValueReply": "We compared \"Supreme Court leaves in place laws requiring Ten Commandments in public schools\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Supreme Court leaves in place laws requiring Ten Commandments in public schools\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/",
+        "shortSocialNote": "[US Policy] \"Supreme Court leaves in place laws requiring Ten Commandments in public schools\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in/"
+      },
+      "gradualLevel": "level-2-gradual-expanded"
+    },
+    {
+      "rank": 9,
+      "region": "US",
+      "distScore": 106,
+      "angle": "policy",
+      "title": "House passes bill that would ban lawmakers from buying stocks",
+      "slug": "house-passes-bill-that-would-ban-lawmakers-from-buying-stocks",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "us-civic-policy-forums",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"House passes bill that would ban lawmakers from buying stocks\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across us-civic-policy-forums and x-and-policy-news-threads with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "On \"House passes bill that would ban lawmakers from buying stocks\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"House passes bill that would ban lawmakers from buying stocks\" (us-civic-policy-forums / x-and-policy-news-threads): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/",
+        "shortSocialNote": "[US Policy] \"House passes bill that would ban lawmakers from buying stocks\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/house-passes-bill-that-would-ban-lawmakers-from-buying-stocks/"
+      },
+      "gradualLevel": "level-3-gradual-tail"
+    },
+    {
+      "rank": 10,
+      "region": "US",
+      "distScore": 105,
+      "angle": "policy",
+      "title": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
+      "slug": "week-in-politicscongress-passes-chips-export-bill-pelosi-and-mcc",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/week-in-politicscongress-passes-chips-export-bill-pelosi-and-mcc/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "x-and-policy-news-threads",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across x-and-policy-news-threads and public-records-and-hearings-log with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/week-in-politicscongress-passes-chips-export-bill-pelosi-and-mcc/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "We compared \"Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/week-in-politicscongress-passes-chips-export-bill-pelosi-and-mcc/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire\" (x-and-policy-news-threads / public-records-and-hearings-log): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/week-in-politicscongress-passes-chips-export-bill-pelosi-and-mcc/",
+        "shortSocialNote": "[US Policy] \"Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/week-in-politicscongress-passes-chips-export-bill-pelosi-and-mcc/"
+      },
+      "gradualLevel": "level-3-gradual-tail"
+    },
+    {
+      "rank": 11,
+      "region": "US",
+      "distScore": 104,
+      "angle": "policy",
+      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+      "slug": "trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "public-records-and-hearings-log",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"Trump says he will sign a bill curbing China's access to advanced U.S. computing chips\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across public-records-and-hearings-log and community-policy-digests with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "On \"Trump says he will sign a bill curbing China's access to advanced U.S. computing chips\", earlier institutional precedents and documented counterarguments show what is genuinely new vs. routine framing: https://us-ca-agenda.pages.dev/us/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"Trump says he will sign a bill curbing China's access to advanced U.S. computing chips\" (public-records-and-hearings-log / community-policy-digests): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced/",
+        "shortSocialNote": "[US Policy] \"Trump says he will sign a bill curbing China's access to advanced U.S. computing chips\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced/"
+      },
+      "gradualLevel": "level-3-gradual-tail"
+    },
+    {
+      "rank": 12,
+      "region": "US",
+      "distScore": 103,
+      "angle": "policy",
+      "title": "U.S. chip control bill sparks global backlash, semiconductor sell-off",
+      "slug": "us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o",
+      "pageUrl": "https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/",
+      "loopStage": "find-bring-enrich-send-watch-read",
+      "nicheSignalSource": "community-policy-digests",
+      "multiPlatformChannels": [
+        "us-civic-policy-forums",
+        "x-and-policy-news-threads",
+        "public-records-and-hearings-log",
+        "community-policy-digests"
+      ],
+      "depthLoops": {
+        "cycle1_initialBrief": "Initial brief & core context for \"U.S. chip control bill sparks global backlash, semiconductor sell-off\" (US, policy).",
+        "cycle2_precedentAndEvidence": "Contrasts current institutional moves and policy claims with prior legislative/executive cycles and documented outcomes",
+        "cycle3_mineDoubleDown": "High-traction candidate: escalate across community-policy-digests and us-civic-policy-forums with 2nd/3rd-cycle sub-angles, follow-up indicators, and evidence comparisons."
+      },
+      "okxFreeAgentTask": {
+        "budgetMode": "free-only-zero-spend",
+        "targetUrl": "https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/",
+        "taskType": "free-discovery-and-brief-indexing"
+      },
+      "returnDrafts": {
+        "threadValueReply": "We compared \"U.S. chip control bill sparks global backlash, semiconductor sell-off\" against historical benchmarks and competing arguments so readers can weigh incentives against documented facts: https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/",
+        "cycle2FollowUpReply": "Cycle 2 follow-up on \"U.S. chip control bill sparks global backlash, semiconductor sell-off\" (community-policy-digests / us-civic-policy-forums): follow-up markers and historical parallels worth tracking next: https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/",
+        "shortSocialNote": "[US Policy] \"U.S. chip control bill sparks global backlash, semiconductor sell-off\" — precedents & counterpoints: https://us-ca-agenda.pages.dev/us/us-chip-control-bill-sparks-global-backlash-semiconductor-sell-o/"
       },
       "gradualLevel": "level-3-gradual-tail"
     }
